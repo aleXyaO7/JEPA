@@ -1,4 +1,4 @@
-# Hand-over: JEPA world-model study (status as of 2026-11-25)
+# Hand-over: JEPA world-model study (status as of 2026-11-26)
 
 This repository collects the scripts, launchers, logs, results and figures for a study of
 **where JEPA-style world models break** and of **distilling them into smaller models**.
@@ -21,7 +21,7 @@ Models used:
 | 5. LeWM trained on 15 new environments | trained, **not yet evaluated** | checkpoints off-repo |
 | 6. Failure mode 1: velocity/acceleration retention probes | done | `results/motion_probes/`, `figures/motion_probes/` |
 | 7. Distillation LeWM 18M → 2.8M student (PushT, TwoRoom) | done | `results/lewm/*student*`, `logs/distill_*` |
-| 8. **Layer-wise probing, DINO-WM vs LeWM on PushT** | **in progress** | see [In-progress run](#in-progress-run-layer-wise-probing) |
+| 8. **Layer-wise probing, DINO-WM vs LeWM on PushT** | **LeWM done; DINO-WM rerunning** | see [In-progress run](#in-progress-run-layer-wise-probing) |
 
 Research direction (distillation and its three failure modes): [`docs/distillation_direction.md`](docs/distillation_direction.md).
 
@@ -126,21 +126,28 @@ Results are R² on the 40% validation episodes.
 - acceleration: agent and block
 - the next model step (t+5): agent position, block position, block angle
 
-**Jobs** (`logs/layerwise_jobs.txt`):
+**LeWM: done.** Results, figures and interpretation are in
+[`docs/layerwise_probing_lewm.md`](docs/layerwise_probing_lewm.md) (probes: `results/layerwise/probes_lewm.json`).
+In short, the encoder extracts static state (positions immediately; block angle gradually across its 12 blocks), and
+velocity and acceleration are acquired in the predictor.
 
-| job | id | state at hand-over |
+**DINO-WM: rerunning.** Its first cache lost writes in three layers, so those results were deleted (see the doc's
+"Run history"). Jobs, in `logs/layerwise_jobs.txt`:
+
+| job | id | expected |
 |---|---|---|
-| DINO-WM cache | 23334866 | running, ~75% at 2 h; should finish inside its 3 h limit |
-| DINO-WM probe fit | 23334867 | waits for the cache job (`afterok`) |
-| LeWM cache (first attempt) | 23334864 | timed out at 117,760 / 149,480; the rows written are valid |
-| LeWM cache (resume) | 23486906 | queued, `--start 117760` |
-| LeWM probe fit | 23486907 | waits for the resume job (`afterok`) |
+| DINO-WM cache v2 | 23503799 | ~15–45 min once started (contiguous reads) |
+| DINO-WM probe fit v2 | 23503800 | ~40 min, starts after the cache (`afterok`) |
+
+When both finish, run the plot script (step 3 below); it then draws both models side by side.
+**Do not read the cache files while a cache job is still writing them.** On this filesystem that silently
+discarded the later writes.
 
 **How to finish:**
-1. **Check:** `sacct -j 23334866,23334867,23486906,23486907 -X -o JobName%30,State,Elapsed`
+1. **Check:** `sacct -j 23503799,23503800 -X -o JobName%30,State,Elapsed`
 2. **If a cache job times out:** find the first unwritten row (all-zero rows at the end of
    `results/layerwise/cache/<model>/enc_00.npy`; restart at a multiple of the batch size, 128 for DINO-WM and 256 for LeWM), then
-   `sbatch -J layerwise_cache_<model>_resume --time=02:00:00 slurm/layerwise_cache.sbatch <model> --start <row>`
+   `sbatch -J layerwise_cache_<model>_resume --time=00:45:00 slurm/layerwise_cache.sbatch <model> --start <row>`
    and resubmit `slurm/layerwise_fit.sbatch <model>` with `--dependency=afterok:<that job>`.
 3. **Plot** (CPU, seconds): `python scripts/layerwise/plot_layer_probes.py` → `figures/layerwise/{layer_r2.png, layer_gain.png, summary.json}`.
 4. **Sanity:** the first batch of each cache job writes `encode_max_abs_diff` / `enc12_vs_encode_obs_max_abs_diff`

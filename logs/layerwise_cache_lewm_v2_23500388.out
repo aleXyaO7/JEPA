@@ -1,0 +1,17 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB
+12:54:55 | INFO  | __init__.py | JAX version 0.10.2 available.
+12:54:55 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+12:54:55 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[cache-lewm] 256/149480  219 samples/s  eta 11.3 min
+[cache-lewm] 13056/149480  574 samples/s  eta 4.0 min
+[cache-lewm] 25856/149480  584 samples/s  eta 3.5 min
+[cache-lewm] 38656/149480  587 samples/s  eta 3.1 min
+[cache-lewm] 51456/149480  586 samples/s  eta 2.8 min
+[cache-lewm] 64256/149480  589 samples/s  eta 2.4 min
+[cache-lewm] 77056/149480  589 samples/s  eta 2.0 min
+[cache-lewm] 89856/149480  585 samples/s  eta 1.7 min
+[cache-lewm] 102656/149480  582 samples/s  eta 1.3 min
+[cache-lewm] 115456/149480  580 samples/s  eta 1.0 min
+[cache-lewm] 128256/149480  581 samples/s  eta 0.6 min
+[cache-lewm] 141056/149480  579 samples/s  eta 0.2 min
+[cache-lewm] done {"model": "lewm-pusht", "N": 149480, "dims": {"enc_00": 3264, "enc_01": 3264, "enc_02": 3264, "enc_03": 3264, "enc_04": 3264, "enc_05": 3264, "enc_06": 3264, "enc_07": 3264, "enc_08": 3264, "enc_09": 3264, "enc_10": 3264, "enc_11": 3264, "enc_12": 3264, "proj": 192, "pred_00": 576, "pred_01": 576, "pred_02": 576, "pred_03": 576, "pred_04": 576, "pred_05": 576, "pred_06": 576, "pred_out": 192}, "seconds": 257.97916531562805, "encode_max_abs_diff": 0.0}

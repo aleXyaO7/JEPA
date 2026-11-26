@@ -110,6 +110,9 @@ def main():
     for L in layers:
         t0 = time.time()
         X = torch.from_numpy(np.load(cache / f'{L}.npy', mmap_mode='r')[:N].astype(np.float32)).to(dev)
+        n_zero = int((X.abs().sum(1) == 0).sum())
+        if n_zero:  # unwritten/lost rows (e.g. the file was read from another node mid-write)
+            raise RuntimeError(f'{L}: {n_zero} all-zero rows in the cache; regenerate it before probing')
         mu, sd = X[m['tr']].mean(0), X[m['tr']].std(0).clamp_min(1e-4)
         X = (X - mu) / sd
         W, a = ridge(X[m['fit']], Yt[m['fit']], X[m['ho']], Yt[m['ho']], X[m['tr']], Yt[m['tr']])

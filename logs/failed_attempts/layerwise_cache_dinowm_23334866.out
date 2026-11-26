@@ -91,3 +91,9 @@ Resuming from epoch 2: /sfs/weka/scratch/qxe3fj/JEPA/checkpoints/dino_wm/outputs
 [cache-dinowm] 102528/149480  15 samples/s  eta 52.2 min
 [cache-dinowm] 108928/149480  15 samples/s  eta 45.1 min
 [cache-dinowm] 115328/149480  15 samples/s  eta 38.0 min
+[cache-dinowm] 121728/149480  15 samples/s  eta 30.9 min
+[cache-dinowm] 128128/149480  15 samples/s  eta 23.8 min
+[cache-dinowm] 134528/149480  15 samples/s  eta 16.6 min
+[cache-dinowm] 140928/149480  15 samples/s  eta 9.5 min
+[cache-dinowm] 147328/149480  15 samples/s  eta 2.4 min
+[cache-dinowm] done {"model": "dinowm-pusht", "N": 149480, "dims": {"enc_00": 6528, "enc_01": 6528, "enc_02": 6528, "enc_03": 6528, "enc_04": 6528, "enc_05": 6528, "enc_06": 6528, "enc_07": 6528, "enc_08": 6528, "enc_09": 6528, "enc_10": 6528, "enc_11": 6528, "enc_12": 6528, "pred_00": 6464, "pred_01": 6464, "pred_02": 6464, "pred_03": 6464, "pred_04": 6464, "pred_05": 6464, "pred_06": 6464}, "n_pred_layers": 6, "seconds": 9988.096518993378, "enc12_vs_encode_obs_max_abs_diff": 0.09939372539520264}

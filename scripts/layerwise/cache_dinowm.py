@@ -85,11 +85,9 @@ def main():
         b1 = min(N, b0 + args.batch)
         B = b1 - b0
         flat = rows[b0:b1].reshape(-1)
-        order = np.argsort(flat)
-        uniq, inv = np.unique(flat[order], return_inverse=True)
-        sel = inv[np.argsort(order)]
-        frames = pix_ds[uniq][sel]                                     # (B*3, 224, 224, 3)
-        st = state_ds[uniq][sel].reshape(B, 3, -1)
+        lo, hi = int(flat.min()), int(flat.max()) + 1      # contiguous read (~60x faster than fancy indexing)
+        frames = pix_ds[lo:hi][flat - lo]                              # (B*3, 224, 224, 3)
+        st = state_ds[lo:hi][flat - lo].reshape(B, 3, -1)
         x = tf(torch.from_numpy(frames).cuda().permute(0, 3, 1, 2).float() / 255.0)
         prop = (torch.from_numpy(st[..., [0, 1, 5, 6]]).float() - PROPRIO_MEAN) / PROPRIO_STD
 

@@ -11,7 +11,8 @@
 # PushT world model (one forward pass per sample; results/layerwise/index.npz).
 # Usage: sbatch -J layerwise_cache_lewm   --time=02:00:00 slurm/layerwise_cache.sbatch lewm
 #        sbatch -J layerwise_cache_dinowm --time=03:00:00 slurm/layerwise_cache.sbatch dinowm
-# Measured: ~15-17 samples/s (bound by decompressing 100-frame HDF5 chunks) ->
+# Measured (old fancy-indexed reads): ~16 samples/s -> ~2.5-2.8 h. Reads are now contiguous
+# blocks (~60x faster I/O); expect GPU-bound, well under 1 h.
 # ~2.5 h (LeWM) and ~2.8 h (DINO-WM) for 149,480 samples. Resume after a timeout with
 #   sbatch ... layerwise_cache.sbatch <model> --start <first unwritten sample, multiple of the batch>
 set -euo pipefail

@@ -1,3 +1,5 @@
 lewm cache=23334864 fit=23334865
 dinowm cache=23334866 fit=23334867
 lewm cache_resume=23486906 fit=23486907 (first cache 23334864 timed out at 117760/149480)
+lewm v2 (fixed post-LayerNorm latent + contiguous reads): cache=23500388 fit=23500389; previous LeWM cache/probes discarded
+dinowm v2 (rerun: mid-run reads from login node left zero rows in enc_00/enc_12/pred_06): cache=23503799 fit=23503800

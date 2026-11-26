@@ -4,7 +4,8 @@ One forward pass per sample (frames t-10, t-5, t from results/layerwise/index.np
 afterwards probes train on the cached arrays without touching the model again.
 
 Layers (feature per sample, float16):
-  enc_00 .. enc_12  ViT-tiny embeddings + 12 blocks, frame t:
+  enc_00 .. enc_12  ViT-tiny embeddings + 12 blocks (raw block outputs, before the
+                    encoder's final LayerNorm), frame t:
                     [CLS, 4x4 average-pooled patch grid] = 17 x 192 = 3264
   proj              projector(CLS) = the 192-d latent the planner uses
   pred_00           predictor input (3 latents + positional emb), 3 x 192 = 576
@@ -82,18 +83,21 @@ def main():
         b1 = min(N, b0 + args.batch)
         r = rows[b0:b1]
         flat = r.reshape(-1)
-        order = np.argsort(flat)                      # h5 fancy indexing needs increasing order
-        uniq, inv = np.unique(flat[order], return_inverse=True)
-        frames = pix_ds[uniq][inv][np.argsort(order)]          # (B*3, 224, 224, 3)
+        # One contiguous block read (~60x faster than h5py fancy indexing on
+        # this chunked/compressed file), then pick the needed frames in memory.
+        lo, hi = int(flat.min()), int(flat.max()) + 1
+        frames = pix_ds[lo:hi][flat - lo]                      # (B*3, 224, 224, 3)
         x = torch.from_numpy(frames).cuda().permute(0, 3, 1, 2).float() / 255.0
         x = (x - MEAN.cuda()) / STD.cuda()
         B = b1 - b0
 
-        hs = model.encoder(x, interpolate_pos_encoding=True, output_hidden_states=True).hidden_states
+        enc_out = model.encoder(x, interpolate_pos_encoding=True, output_hidden_states=True)
+        hs = enc_out.hidden_states      # NB: hidden_states[-1] is BEFORE the final LayerNorm
         hs_t = [h.view(B, 3, *h.shape[1:])[:, 2] for h in hs]           # frame t
         for i, h in enumerate(hs_t):
             mm[f'enc_{i:02d}'][b0:b1] = cls_grid(h).half().cpu().numpy()
-        emb = model.projector(hs[-1][:, 0]).view(B, 3, -1)               # (B, 3, 192)
+        # The model's latent uses the post-LayerNorm CLS (last_hidden_state), as in LeWM.encode
+        emb = model.projector(enc_out.last_hidden_state[:, 0]).view(B, 3, -1)   # (B, 3, 192)
         mm['proj'][b0:b1] = emb[:, 2].half().cpu().numpy()
 
         a = torch.from_numpy(acts[b0:b1]).cuda()

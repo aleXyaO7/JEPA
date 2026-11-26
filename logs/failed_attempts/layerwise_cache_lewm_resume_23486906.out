@@ -1,0 +1,7 @@
+NVIDIA A100-SXM4-80GB, 81920 MiB
+02:47:35 | INFO  | __init__.py | JAX version 0.10.2 available.
+02:47:35 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+02:47:39 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[cache-lewm] 128256/149480  17 samples/s  eta 20.9 min
+[cache-lewm] 141056/149480  17 samples/s  eta 8.4 min
+[cache-lewm] done {"model": "lewm-pusht", "N": 149480, "dims": {"enc_00": 3264, "enc_01": 3264, "enc_02": 3264, "enc_03": 3264, "enc_04": 3264, "enc_05": 3264, "enc_06": 3264, "enc_07": 3264, "enc_08": 3264, "enc_09": 3264, "enc_10": 3264, "enc_11": 3264, "enc_12": 3264, "proj": 192, "pred_00": 576, "pred_01": 576, "pred_02": 576, "pred_03": 576, "pred_04": 576, "pred_05": 576, "pred_06": 576, "pred_out": 192}, "seconds": 1891.3344476222992, "encode_max_abs_diff": 2.4536123275756836}
