@@ -1,0 +1,37 @@
+NVIDIA RTX A6000
+14:17:01 | INFO  | __init__.py | JAX version 0.10.2 available.
+14:17:02 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+14:17:02 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[sanity] 1-step latent MSE: true actions 0.0067 vs shuffled 0.8485
+k= 0 (+  0 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.94/0.94  acc 0.89/0.89   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.92/0.92
+k= 1 (+  5 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.91   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.93/0.94
+k= 2 (+ 10 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.96  acc 0.90/0.92   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.92/0.92
+k= 3 (+ 15 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.94/0.95  acc 0.90/0.92   MLP: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.91
+k= 4 (+ 20 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.96  acc 0.90/0.92   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.92/0.92
+k= 5 (+ 25 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.92/0.92
+k= 6 (+ 30 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.94/0.95  acc 0.90/0.91   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k= 7 (+ 35 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.90/0.91   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k= 8 (+ 40 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.94/0.95  acc 0.90/0.91   MLP: pos 1.00/1.00  vel 0.96/0.96  acc 0.93/0.92
+k= 9 (+ 45 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=10 (+ 50 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.90/0.92   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=11 (+ 55 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.96  acc 0.90/0.91   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=12 (+ 60 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=13 (+ 65 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.91   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=14 (+ 70 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/1.00  vel 0.96/0.95  acc 0.93/0.92
+k=15 (+ 75 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.92
+k=16 (+ 80 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.94/0.92
+k=17 (+ 85 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.90/0.91   MLP: pos 1.00/0.99  vel 0.97/0.96  acc 0.93/0.92
+k=18 (+ 90 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.94  acc 0.92/0.91
+k=19 (+ 95 env steps)  R2 true-window/rollout-window: pos 1.00/1.00  vel 0.95/0.95  acc 0.90/0.91   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.92
+k=20 (+100 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.91
+k=21 (+105 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.91   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.94/0.92
+k=22 (+110 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.94/0.95  acc 0.90/0.91   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.91
+k=23 (+115 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.91   MLP: pos 1.00/0.99  vel 0.96/0.94  acc 0.92/0.91
+k=24 (+120 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.91
+k=25 (+125 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.91
+k=26 (+130 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.90/0.91   MLP: pos 1.00/0.99  vel 0.96/0.94  acc 0.93/0.91
+k=27 (+135 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.91   MLP: pos 1.00/0.99  vel 0.96/0.95  acc 0.93/0.92
+k=28 (+140 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.91/0.92   MLP: pos 1.00/0.99  vel 0.97/0.95  acc 0.94/0.91
+k=29 (+145 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.94/0.94  acc 0.91/0.91   MLP: pos 1.00/0.99  vel 0.96/0.94  acc 0.93/0.91
+k=30 (+150 env steps)  R2 true-window/rollout-window: pos 1.00/0.99  vel 0.95/0.95  acc 0.90/0.92   MLP: pos 1.00/0.99  vel 0.96/0.94  acc 0.93/0.91
+[probe] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/motion_probes/lewm_reacher.json

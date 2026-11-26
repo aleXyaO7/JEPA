@@ -33,18 +33,40 @@ def pair_acc(df, col):
     return (100.0 * correct / total if total else float('nan')), total
 
 
+def tie_rate(df, col):
+    ties = total = 0
+    for _, g in df.groupby('scene'):
+        for p, i in itertools.product(g.loc[g.possible, col].values, g.loc[~g.possible, col].values):
+            total += 1
+            ties += int(np.isclose(p, i, rtol=0, atol=1e-7))
+    return 100.0 * ties / max(total, 1)
+
+
 def main(loss_path, meta_path, out_path=None):
     d = torch.load(loss_path, map_location='cpu', weights_only=False)
     losses = d['losses'].float().numpy()          # (N, C, T); padding is 0
     names = [Path(n).stem for n in d['names']]
     ctxts = list(d['context_lengths'])
-    surprise = losses.max(axis=2)                  # (N, C)
+    # eval.py (max_context_mode) prepends C//2 - 1 warm-up entries (contexts
+    # 2, 4, ..., C-2 frames) before the full-context sliding windows. The
+    # 2-frame warm-up has the largest error in every video and is identical
+    # within a matched pair (same opening frames), so a plain max over time
+    # yields ties (= chance). Score only the full-context windows.
+    T = losses.shape[2]
+    surprise = np.zeros(losses.shape[:2], dtype=np.float32)   # (N, C) max over full-context windows
+    mean_surp = np.zeros_like(surprise)
+    for j, c in enumerate(ctxts):
+        w = losses[:, j, c // 2 - 1:]
+        valid = w != 0                                        # 0 = padding
+        surprise[:, j] = np.where(valid, w, -np.inf).max(1)
+        mean_surp[:, j] = (w * valid).sum(1) / np.maximum(valid.sum(1), 1)
 
     meta = pd.read_csv(meta_path)
     meta['stem'] = meta['file_name'].map(lambda s: Path(s).stem)
     df = pd.DataFrame({'stem': names})
     for j, c in enumerate(ctxts):
         df[f'ctx{c}'] = surprise[:, j]
+        df[f'mean{c}'] = mean_surp[:, j]
     df = df.merge(meta, on='stem', how='inner')
     # Scenes are identified by game + environment + scene index.
     df['scene'] = df['game_name'].astype(str) + '|' + df['env'].astype(str) + '|' + df['SceneIndex'].astype(str)
@@ -55,7 +77,8 @@ def main(loss_path, meta_path, out_path=None):
     for c in ctxts:
         col = f'ctx{c}'
         acc, n = pair_acc(df, col)
-        r = {'all': acc, 'n_pairs': n}
+        r = {'all': acc, 'n_pairs': n, 'mean_surprise_acc': pair_acc(df, f'mean{c}')[0],
+             'tie_rate': tie_rate(df, col)}
         for key in ('Difficulty', 'cond', 'Camera'):
             if key in df:
                 for v, g in df.groupby(key):

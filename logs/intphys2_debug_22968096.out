@@ -8366,3 +8366,9 @@ AnticipativeWrapperNoAR(
 [INFO    ][2026-11-13 21:33:23][root                ][main                     ] Saving...
 [rank0]:[W1113 21:33:23.268819674 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
 eval seconds: 1486
+ctx= 12  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3
+ctx= 18  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3
+ctx= 24  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3
+ctx= 30  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3
+ctx= 36  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3
+ctx= 42  acc=53.3%  (pairs=60)  Difficulty=Easy:53.3  cond=permanence:45.8  cond=solidity:58.3  Camera=Fixed:53.3

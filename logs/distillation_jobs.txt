@@ -1,0 +1,4 @@
+pusht distill train=23197483 eval=23197484
+pusht scratch train=23197485 eval=23197486
+tworoom distill train=23197487 eval=23197488
+tworoom scratch train=23197489 eval=23197490

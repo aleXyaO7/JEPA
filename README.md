@@ -1,6 +1,11 @@
 # Where do JEPA world models break?
 
-We ran inference with two published JEPA-style latent world models on seven goal-reaching tasks. Each task was run at two difficulties: the goal distance used in the papers, and roughly twice that distance. No models were trained or fine-tuned. All numbers come from the authors' released checkpoints.
+> **Taking over this project? Start with [`HANDOFF.md`](HANDOFF.md).** It covers every study so far
+> (variations, IntPhys 2, trajectory figures, motion probes, distillation, layer-wise probing), the
+> runs still in progress, and where the checkpoints and datasets live. This README covers the first
+> study only: planning inference with the released checkpoints.
+
+We ran inference with two published JEPA-style latent world models on seven goal-reaching tasks. Each task was run at two difficulties: the goal distance used in the papers, and roughly twice that distance. No models were trained or fine-tuned for the results in the table below. All numbers come from the authors' released checkpoints.
 
 - **DINO-WM** ([Zhou et al.](https://arxiv.org/abs/2411.04983)): frozen DINOv2 patch features with a learned predictor. Checkpoints come from the authors' [OSF release](https://osf.io/bmw48/).
 - **LeWM / LeWorldModel** ([paper](https://arxiv.org/abs/2603.19312)): an end-to-end JEPA trained from pixels. Checkpoints are on Hugging Face: `quentinll/lewm-{pusht,tworooms,reacher,cube}`.

@@ -29,6 +29,10 @@ case "$ENVN" in
   cube)    CFG=cube;    CKPT=lewm-cube;     EXTRA=() ;;
   *) echo "unknown env $ENVN"; exit 1 ;;
 esac
+# Optional: evaluate another checkpoint (e.g. a distilled student) with the same
+# env config:  POLICY=lewm_pusht_student_distill sbatch ... lewm_eval.sbatch pusht
+TAG=""
+if [ -n "${POLICY:-}" ]; then CKPT="$POLICY"; TAG="_$POLICY"; fi
 
 unset VIRTUAL_ENV
 # Import stable_worldmodel from the cloned source: the PyPI 0.1.1 build lacks the
@@ -45,8 +49,8 @@ for G in $GOAL_OFFSETS; do
   echo "===== $ENVN  policy=$CKPT  goal_offset=$G  eval_budget=$B ====="
   "$PY" eval_wm.py --config-name "$CFG" policy="$CKPT" \
     eval.goal_offset_steps="$G" eval.eval_budget="$B" \
-    output.filename="${ENVN}_offset${G}_results.txt" \
-    hydra.run.dir="/sfs/weka/scratch/qxe3fj/JEPA/results/lewm/$ENVN/offset_$G" \
+    output.filename="${ENVN}${TAG}_offset${G}_results.txt" \
+    hydra.run.dir="/sfs/weka/scratch/qxe3fj/JEPA/results/lewm/$ENVN$TAG/offset_$G" \
     "${EXTRA[@]}" "$@"
 done
 echo "results: $STABLEWM_HOME/checkpoints/$CKPT/*_results.txt"

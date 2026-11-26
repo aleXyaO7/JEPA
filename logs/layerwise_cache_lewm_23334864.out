@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+17:50:50 | INFO  | __init__.py | JAX version 0.10.2 available.
+17:50:53 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+17:50:54 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[cache-lewm] 256/149480  16 samples/s  eta 152.6 min
+[cache-lewm] 13056/149480  17 samples/s  eta 135.0 min
+[cache-lewm] 25856/149480  17 samples/s  eta 122.7 min
+[cache-lewm] 38656/149480  17 samples/s  eta 110.5 min
+[cache-lewm] 51456/149480  17 samples/s  eta 98.0 min
+[cache-lewm] 64256/149480  17 samples/s  eta 85.4 min
+[cache-lewm] 77056/149480  17 samples/s  eta 72.7 min
+[cache-lewm] 89856/149480  17 samples/s  eta 60.1 min
+[cache-lewm] 102656/149480  17 samples/s  eta 47.2 min
+[cache-lewm] 115456/149480  17 samples/s  eta 34.3 min
+[2026-11-25T19:49:54.008] error: *** JOB 23334864 ON udc-an28-7 CANCELLED AT 2026-11-25T19:49:54 DUE TO TIME LIMIT ***

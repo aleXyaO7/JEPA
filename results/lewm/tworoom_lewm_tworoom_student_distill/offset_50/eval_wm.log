@@ -1,0 +1,4 @@
+[2026-11-20 12:46:19,973][datasets][INFO] - JAX version 0.10.2 available.
+[2026-11-20 12:46:22,951][root][INFO] - Cached 'action' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/tworoom.h5'
+[2026-11-20 12:46:22,958][root][INFO] - Cached 'proprio' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/tworoom.h5'
+[2026-11-20 12:46:23,286][stable_worldmodel.wm.utils][INFO] - Loading checkpoint from folder /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_tworoom_student_distill...

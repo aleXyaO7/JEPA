@@ -1,0 +1,187 @@
+NVIDIA A40
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/wandb/util.py:118: SentryHubDeprecationWarning: `sentry_sdk.Hub` is deprecated and will be removed in a future major release. Please consult our 1.x to 2.x migration guide for details on how to migrate `Hub` usage to the new API: https://docs.sentry.io/platforms/python/migration/1.x-to-2.x
+  sentry_hub = sentry_sdk.Hub(sentry_client)
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/wandb/sdk/internal/internal_api.py:30: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/pkg_resources/__init__.py:3148: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/pkg_resources/__init__.py:3148: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/Cython/Distutils/old_build_ext.py:15: DeprecationWarning: dep_util is Deprecated. Use functions from setuptools instead.
+  from distutils.dep_util import newer, newer_group
+<frozen importlib._bootstrap>:283: DeprecationWarning: the load_module() method is deprecated and slated for removal in Python 3.12; use exec_module() instead
+Warning: Mujoco-based envs failed to import. Set the environment variable D4RL_SUPPRESS_IMPORT_ERROR=1 to suppress this message.
+No module named 'mjrl'
+Warning: Flow failed to import. Set the environment variable D4RL_SUPPRESS_IMPORT_ERROR=1 to suppress this message.
+No module named 'flow'
+Warning: CARLA failed to import. Set the environment variable D4RL_SUPPRESS_IMPORT_ERROR=1 to suppress this message.
+No module named 'carla'
+pybullet build time: Jan 29 2025 23:16:28
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-open-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-umaze-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-medium-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-large-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-umaze-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-medium-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-large-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-umaze-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-medium-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-large-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-open-dense-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-umaze-dense-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-medium-dense-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-large-dense-v0[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-umaze-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-medium-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-large-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-umaze-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-medium-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/scratch/qxe3fj/.conda/envs/ts310/lib/python3.10/site-packages/gym/envs/registration.py:595: UserWarning: [33mWARN: Overriding environment maze2d-eval-large-dense-v1[0m
+  logger.warn(f"Overriding environment {id}")
+/sfs/weka/scratch/qxe3fj/temporal-straightening/custom_resolvers.py:4: UserWarning: 
+The version_base parameter is not specified.
+Please specify a compatability version level, or None.
+Will assume defaults for version 1.1
+  @hydra.main(config_path=None)
+Using cache found in /home/qxe3fj/.cache/torch/hub/facebookresearch_dinov2_81b2b6419385
+WARNING:models.dino:Unknown projector 'none' for patch tokens; proceeding without projector.
+Using cache found in /home/qxe3fj/.cache/torch/hub/facebookresearch_dinov2_81b2b6419385
+WARNING:models.dino:Unknown projector 'none' for patch tokens; proceeding without projector.
+Loaded 18685 rollouts
+Loaded 21 rollouts
+Resuming from epoch 2: /sfs/weka/scratch/qxe3fj/JEPA/checkpoints/dino_wm/outputs/pusht/checkpoints/model_latest.pth
+[extract] 32/3000
+[extract] 64/3000
+[extract] 96/3000
+[extract] 128/3000
+[extract] 160/3000
+[extract] 192/3000
+[extract] 224/3000
+[extract] 256/3000
+[extract] 288/3000
+[extract] 320/3000
+[extract] 352/3000
+[extract] 384/3000
+[extract] 416/3000
+[extract] 448/3000
+[extract] 480/3000
+[extract] 512/3000
+[extract] 544/3000
+[extract] 576/3000
+[extract] 608/3000
+[extract] 640/3000
+[extract] 672/3000
+[extract] 704/3000
+[extract] 736/3000
+[extract] 768/3000
+[extract] 800/3000
+[extract] 832/3000
+[extract] 864/3000
+[extract] 896/3000
+[extract] 928/3000
+[extract] 960/3000
+[extract] 992/3000
+[extract] 1024/3000
+[extract] 1056/3000
+[extract] 1088/3000
+[extract] 1120/3000
+[extract] 1152/3000
+[extract] 1184/3000
+[extract] 1216/3000
+[extract] 1248/3000
+[extract] 1280/3000
+[extract] 1312/3000
+[extract] 1344/3000
+[extract] 1376/3000
+[extract] 1408/3000
+[extract] 1440/3000
+[extract] 1472/3000
+[extract] 1504/3000
+[extract] 1536/3000
+[extract] 1568/3000
+[extract] 1600/3000
+[extract] 1632/3000
+[extract] 1664/3000
+[extract] 1696/3000
+[extract] 1728/3000
+[extract] 1760/3000
+[extract] 1792/3000
+[extract] 1824/3000
+[extract] 1856/3000
+[extract] 1888/3000
+[extract] 1920/3000
+[extract] 1952/3000
+[extract] 1984/3000
+[extract] 2016/3000
+[extract] 2048/3000
+[extract] 2080/3000
+[extract] 2112/3000
+[extract] 2144/3000
+[extract] 2176/3000
+[extract] 2208/3000
+[extract] 2240/3000
+[extract] 2272/3000
+[extract] 2304/3000
+[extract] 2336/3000
+[extract] 2368/3000
+[extract] 2400/3000
+[extract] 2432/3000
+[extract] 2464/3000
+[extract] 2496/3000
+[extract] 2528/3000
+[extract] 2560/3000
+[extract] 2592/3000
+[extract] 2624/3000
+[extract] 2656/3000
+[extract] 2688/3000
+[extract] 2720/3000
+[extract] 2752/3000
+[extract] 2784/3000
+[extract] 2816/3000
+[extract] 2848/3000
+[extract] 2880/3000
+[extract] 2912/3000
+[extract] 2944/3000
+[extract] 2976/3000
+[extract] 3000/3000
+[sanity] 1-step visual-latent MSE: true actions 0.0524 vs shuffled 0.3607
+[extract] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/motion_probes/features_dinowm_pusht.npz
+[sanity] pusht: 1-step MSE true 0.0524 vs shuffled 0.3607
+k= 0 (+  0 env steps)  visual R2 true/rollout: pos 0.97/0.97  vel 0.67/0.67  acc 0.31/0.31   +proprio: pos 0.99/0.99  vel 0.78/0.78  acc 0.32/0.32
+k= 1 (+  5 env steps)  visual R2 true/rollout: pos 0.97/0.98  vel 0.67/0.73  acc 0.30/0.34   +proprio: pos 0.99/0.99  vel 0.81/0.82  acc 0.42/0.40
+k= 2 (+ 10 env steps)  visual R2 true/rollout: pos 0.96/0.98  vel 0.68/0.80  acc 0.30/0.43   +proprio: pos 0.99/0.99  vel 0.84/0.88  acc 0.49/0.60
+k= 3 (+ 15 env steps)  visual R2 true/rollout: pos 0.95/0.97  vel 0.70/0.76  acc 0.27/0.41   +proprio: pos 0.99/0.98  vel 0.85/0.84  acc 0.56/0.58
+k= 4 (+ 20 env steps)  visual R2 true/rollout: pos 0.95/0.97  vel 0.66/0.72  acc 0.21/0.38   +proprio: pos 0.98/0.98  vel 0.84/0.80  acc 0.53/0.56
+k= 5 (+ 25 env steps)  visual R2 true/rollout: pos 0.95/0.96  vel 0.67/0.72  acc 0.19/0.29   +proprio: pos 0.98/0.98  vel 0.86/0.79  acc 0.44/0.44
+k= 6 (+ 30 env steps)  visual R2 true/rollout: pos 0.95/0.95  vel 0.66/0.65  acc 0.21/0.30   +proprio: pos 0.98/0.97  vel 0.84/0.74  acc 0.51/0.45
+k= 7 (+ 35 env steps)  visual R2 true/rollout: pos 0.94/0.93  vel 0.65/0.67  acc 0.18/0.31   +proprio: pos 0.98/0.95  vel 0.85/0.77  acc 0.53/0.45
+k= 8 (+ 40 env steps)  visual R2 true/rollout: pos 0.93/0.92  vel 0.65/0.59  acc 0.23/0.36   +proprio: pos 0.98/0.94  vel 0.82/0.71  acc 0.53/0.47
+k= 9 (+ 45 env steps)  visual R2 true/rollout: pos 0.94/0.91  vel 0.68/0.58  acc 0.25/0.33   +proprio: pos 0.97/0.93  vel 0.82/0.68  acc 0.51/0.45
+k=10 (+ 50 env steps)  visual R2 true/rollout: pos 0.94/0.89  vel 0.64/0.58  acc 0.26/0.34   +proprio: pos 0.97/0.92  vel 0.80/0.68  acc 0.56/0.44
+k=11 (+ 55 env steps)  visual R2 true/rollout: pos 0.93/0.88  vel 0.64/0.53  acc 0.21/0.30   +proprio: pos 0.97/0.91  vel 0.80/0.63  acc 0.54/0.41
+k=12 (+ 60 env steps)  visual R2 true/rollout: pos 0.93/0.85  vel 0.64/0.55  acc 0.30/0.32   +proprio: pos 0.96/0.88  vel 0.82/0.67  acc 0.57/0.46
+[probe] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/motion_probes/dinowm_pusht.json

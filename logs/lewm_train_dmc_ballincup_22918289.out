@@ -6028,3 +6028,2633 @@ Total FLOPs: 0
 [Epoch 67/100] step 800/2559 (3.5 it/s)
 [Epoch 67/100] step 850/2559 (3.5 it/s)
 [Epoch 67/100] step 900/2559 (3.5 it/s)
+[Epoch 67/100] step 950/2559 (3.6 it/s)
+[Epoch 67/100] step 1000/2559 (3.6 it/s)
+[Epoch 67/100] step 1050/2559 (3.6 it/s)
+[Epoch 67/100] step 1100/2559 (3.6 it/s)
+[Epoch 67/100] step 1150/2559 (3.6 it/s)
+[Epoch 67/100] step 1200/2559 (3.6 it/s)
+[Epoch 67/100] step 1250/2559 (3.6 it/s)
+[Epoch 67/100] step 1300/2559 (3.6 it/s)
+[Epoch 67/100] step 1350/2559 (3.6 it/s)
+[Epoch 67/100] step 1400/2559 (3.6 it/s)
+[Epoch 67/100] step 1450/2559 (3.6 it/s)
+[Epoch 67/100] step 1500/2559 (3.6 it/s)
+[Epoch 67/100] step 1550/2559 (3.6 it/s)
+[Epoch 67/100] step 1600/2559 (3.6 it/s)
+[Epoch 67/100] step 1650/2559 (3.6 it/s)
+[Epoch 67/100] step 1700/2559 (3.6 it/s)
+[Epoch 67/100] step 1750/2559 (3.6 it/s)
+[Epoch 67/100] step 1800/2559 (3.6 it/s)
+[Epoch 67/100] step 1850/2559 (3.6 it/s)
+[Epoch 67/100] step 1900/2559 (3.6 it/s)
+[Epoch 67/100] step 1950/2559 (3.6 it/s)
+[Epoch 67/100] step 2000/2559 (3.6 it/s)
+[Epoch 67/100] step 2050/2559 (3.6 it/s)
+[Epoch 67/100] step 2100/2559 (3.6 it/s)
+[Epoch 67/100] step 2150/2559 (3.6 it/s)
+[Epoch 67/100] step 2200/2559 (3.6 it/s)
+[Epoch 67/100] step 2250/2559 (3.6 it/s)
+[Epoch 67/100] step 2300/2559 (3.6 it/s)
+[Epoch 67/100] step 2350/2559 (3.6 it/s)
+[Epoch 67/100] step 2400/2559 (3.6 it/s)
+[Epoch 67/100] step 2450/2559 (3.6 it/s)
+[Epoch 67/100] step 2500/2559 (3.6 it/s)
+[Epoch 67/100] step 2550/2559 (3.6 it/s)
+21:41:48 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23573675751686096[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09315863251686096[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5859375[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m42.29999923706055[0m    |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1797505617141724[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.19461187720298767[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3590996265411377[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m527.1541137695312[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.900001525878906[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.1819362953247037e-05[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2734321653842926[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2734321653842926[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11386934667825699[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11386934667825699[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7729779481887817[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7729779481887817[0m   |
++----------------------------+------------------------+
+[2026-11-13 21:41:48,664][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_68.pt 📦📦📦
+[Epoch 67/100] done in 765.0s
+21:41:48 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+21:41:48 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=67-step=174012.ckpt
+21:41:49 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=67-step=174012.ckpt saved (206.8 MiB, serialise=0.21s write=0.15s rename=14.1ms)
+21:41:49 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+21:41:49 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+21:41:49 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.16s rename=1.8ms)
+[Epoch 68/100] step 50/2559 (3.1 it/s)
+[Epoch 68/100] step 100/2559 (3.3 it/s)
+[Epoch 68/100] step 150/2559 (3.4 it/s)
+[Epoch 68/100] step 200/2559 (3.5 it/s)
+[Epoch 68/100] step 250/2559 (3.5 it/s)
+[Epoch 68/100] step 300/2559 (3.5 it/s)
+[Epoch 68/100] step 350/2559 (3.5 it/s)
+[Epoch 68/100] step 400/2559 (3.5 it/s)
+[Epoch 68/100] step 450/2559 (3.5 it/s)
+[Epoch 68/100] step 500/2559 (3.5 it/s)
+[Epoch 68/100] step 550/2559 (3.5 it/s)
+[Epoch 68/100] step 600/2559 (3.5 it/s)
+[Epoch 68/100] step 650/2559 (3.6 it/s)
+[Epoch 68/100] step 700/2559 (3.6 it/s)
+[Epoch 68/100] step 750/2559 (3.6 it/s)
+[Epoch 68/100] step 800/2559 (3.6 it/s)
+[Epoch 68/100] step 850/2559 (3.6 it/s)
+[Epoch 68/100] step 900/2559 (3.6 it/s)
+[Epoch 68/100] step 950/2559 (3.6 it/s)
+[Epoch 68/100] step 1000/2559 (3.6 it/s)
+[Epoch 68/100] step 1050/2559 (3.6 it/s)
+[Epoch 68/100] step 1100/2559 (3.6 it/s)
+[Epoch 68/100] step 1150/2559 (3.6 it/s)
+[Epoch 68/100] step 1200/2559 (3.6 it/s)
+[Epoch 68/100] step 1250/2559 (3.6 it/s)
+[Epoch 68/100] step 1300/2559 (3.6 it/s)
+[Epoch 68/100] step 1350/2559 (3.6 it/s)
+[Epoch 68/100] step 1400/2559 (3.6 it/s)
+[Epoch 68/100] step 1450/2559 (3.6 it/s)
+[Epoch 68/100] step 1500/2559 (3.6 it/s)
+[Epoch 68/100] step 1550/2559 (3.6 it/s)
+[Epoch 68/100] step 1600/2559 (3.6 it/s)
+[Epoch 68/100] step 1650/2559 (3.6 it/s)
+[Epoch 68/100] step 1700/2559 (3.6 it/s)
+[Epoch 68/100] step 1750/2559 (3.6 it/s)
+[Epoch 68/100] step 1800/2559 (3.6 it/s)
+[Epoch 68/100] step 1850/2559 (3.6 it/s)
+[Epoch 68/100] step 1900/2559 (3.6 it/s)
+[Epoch 68/100] step 1950/2559 (3.6 it/s)
+[Epoch 68/100] step 2000/2559 (3.6 it/s)
+[Epoch 68/100] step 2050/2559 (3.6 it/s)
+[Epoch 68/100] step 2100/2559 (3.6 it/s)
+[Epoch 68/100] step 2150/2559 (3.6 it/s)
+[Epoch 68/100] step 2200/2559 (3.6 it/s)
+[Epoch 68/100] step 2250/2559 (3.6 it/s)
+[Epoch 68/100] step 2300/2559 (3.6 it/s)
+[Epoch 68/100] step 2350/2559 (3.6 it/s)
+[Epoch 68/100] step 2400/2559 (3.6 it/s)
+[Epoch 68/100] step 2450/2559 (3.6 it/s)
+[Epoch 68/100] step 2500/2559 (3.6 it/s)
+[Epoch 68/100] step 2550/2559 (3.6 it/s)
+21:54:32 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23310068249702454[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09149911999702454[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5703125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m43.20000076293945[0m    |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.181239366531372[0m    |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.629950761795044[0m    |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.39565804600715637[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |    [0;32;40m518.319580078125[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.29999923706055[0m    |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.1151998478453606e-05[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27303585410118103[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27303585410118103[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11422359198331833[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11422359198331833[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7646361589431763[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7646361589431763[0m   |
++----------------------------+------------------------+
+[2026-11-13 21:54:33,049][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_69.pt 📦📦📦
+[Epoch 68/100] done in 763.7s
+21:54:33 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+21:54:33 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=68-step=176571.ckpt
+21:54:33 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=68-step=176571.ckpt saved (206.8 MiB, serialise=0.21s write=0.15s rename=0.6ms)
+21:54:33 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+21:54:33 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+21:54:33 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.21s rename=1.2ms)
+[Epoch 69/100] step 50/2559 (3.1 it/s)
+[Epoch 69/100] step 100/2559 (3.3 it/s)
+[Epoch 69/100] step 150/2559 (3.4 it/s)
+[Epoch 69/100] step 200/2559 (3.4 it/s)
+[Epoch 69/100] step 250/2559 (3.5 it/s)
+[Epoch 69/100] step 300/2559 (3.5 it/s)
+[Epoch 69/100] step 350/2559 (3.5 it/s)
+[Epoch 69/100] step 400/2559 (3.5 it/s)
+[Epoch 69/100] step 450/2559 (3.5 it/s)
+[Epoch 69/100] step 500/2559 (3.5 it/s)
+[Epoch 69/100] step 550/2559 (3.5 it/s)
+[Epoch 69/100] step 600/2559 (3.5 it/s)
+[Epoch 69/100] step 650/2559 (3.5 it/s)
+[Epoch 69/100] step 700/2559 (3.5 it/s)
+[Epoch 69/100] step 750/2559 (3.6 it/s)
+[Epoch 69/100] step 800/2559 (3.6 it/s)
+[Epoch 69/100] step 850/2559 (3.6 it/s)
+[Epoch 69/100] step 900/2559 (3.6 it/s)
+[Epoch 69/100] step 950/2559 (3.6 it/s)
+[Epoch 69/100] step 1000/2559 (3.6 it/s)
+[Epoch 69/100] step 1050/2559 (3.6 it/s)
+[Epoch 69/100] step 1100/2559 (3.6 it/s)
+[Epoch 69/100] step 1150/2559 (3.6 it/s)
+[Epoch 69/100] step 1200/2559 (3.6 it/s)
+[Epoch 69/100] step 1250/2559 (3.6 it/s)
+[Epoch 69/100] step 1300/2559 (3.6 it/s)
+[Epoch 69/100] step 1350/2559 (3.6 it/s)
+[Epoch 69/100] step 1400/2559 (3.6 it/s)
+[Epoch 69/100] step 1450/2559 (3.6 it/s)
+[Epoch 69/100] step 1500/2559 (3.6 it/s)
+[Epoch 69/100] step 1550/2559 (3.6 it/s)
+[Epoch 69/100] step 1600/2559 (3.6 it/s)
+[Epoch 69/100] step 1650/2559 (3.6 it/s)
+[Epoch 69/100] step 1700/2559 (3.6 it/s)
+[Epoch 69/100] step 1750/2559 (3.6 it/s)
+[Epoch 69/100] step 1800/2559 (3.6 it/s)
+[Epoch 69/100] step 1850/2559 (3.6 it/s)
+[Epoch 69/100] step 1900/2559 (3.6 it/s)
+[Epoch 69/100] step 1950/2559 (3.6 it/s)
+[Epoch 69/100] step 2000/2559 (3.6 it/s)
+[Epoch 69/100] step 2050/2559 (3.6 it/s)
+[Epoch 69/100] step 2100/2559 (3.6 it/s)
+[Epoch 69/100] step 2150/2559 (3.6 it/s)
+[Epoch 69/100] step 2200/2559 (3.6 it/s)
+[Epoch 69/100] step 2250/2559 (3.6 it/s)
+[Epoch 69/100] step 2300/2559 (3.6 it/s)
+[Epoch 69/100] step 2350/2559 (3.6 it/s)
+[Epoch 69/100] step 2400/2559 (3.6 it/s)
+[Epoch 69/100] step 2450/2559 (3.6 it/s)
+[Epoch 69/100] step 2500/2559 (3.6 it/s)
+[Epoch 69/100] step 2550/2559 (3.6 it/s)
+22:07:21 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23823325335979462[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08588950335979462[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.6953125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m42.20000076293945[0m    |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1785746812820435[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m1.0301200151443481[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3248671293258667[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m514.5906372070312[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m34.0[0m          |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.0498577466933057e-05[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27154019474983215[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27154019474983215[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11259698122739792[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11259698122739792[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.765910029411316[0m    |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.765910029411316[0m    |
++----------------------------+------------------------+
+[2026-11-13 22:07:21,862][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_70.pt 📦📦📦
+[Epoch 69/100] done in 768.1s
+22:07:21 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:07:21 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=69-step=179130.ckpt
+22:07:22 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=69-step=179130.ckpt saved (206.8 MiB, serialise=0.25s write=0.19s rename=1.9ms)
+22:07:22 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:07:22 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+22:07:22 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.40s rename=14.4ms)
+[Epoch 70/100] step 50/2559 (3.0 it/s)
+[Epoch 70/100] step 100/2559 (3.3 it/s)
+[Epoch 70/100] step 150/2559 (3.4 it/s)
+[Epoch 70/100] step 200/2559 (3.4 it/s)
+[Epoch 70/100] step 250/2559 (3.5 it/s)
+[Epoch 70/100] step 300/2559 (3.5 it/s)
+[Epoch 70/100] step 350/2559 (3.5 it/s)
+[Epoch 70/100] step 400/2559 (3.5 it/s)
+[Epoch 70/100] step 450/2559 (3.5 it/s)
+[Epoch 70/100] step 500/2559 (3.5 it/s)
+[Epoch 70/100] step 550/2559 (3.5 it/s)
+[Epoch 70/100] step 600/2559 (3.5 it/s)
+[Epoch 70/100] step 650/2559 (3.5 it/s)
+[Epoch 70/100] step 700/2559 (3.5 it/s)
+[Epoch 70/100] step 750/2559 (3.5 it/s)
+[Epoch 70/100] step 800/2559 (3.5 it/s)
+[Epoch 70/100] step 850/2559 (3.6 it/s)
+[Epoch 70/100] step 900/2559 (3.6 it/s)
+[Epoch 70/100] step 950/2559 (3.6 it/s)
+[Epoch 70/100] step 1000/2559 (3.6 it/s)
+[Epoch 70/100] step 1050/2559 (3.6 it/s)
+[Epoch 70/100] step 1100/2559 (3.6 it/s)
+[Epoch 70/100] step 1150/2559 (3.6 it/s)
+[Epoch 70/100] step 1200/2559 (3.6 it/s)
+[Epoch 70/100] step 1250/2559 (3.6 it/s)
+[Epoch 70/100] step 1300/2559 (3.6 it/s)
+[Epoch 70/100] step 1350/2559 (3.6 it/s)
+[Epoch 70/100] step 1400/2559 (3.6 it/s)
+[Epoch 70/100] step 1450/2559 (3.6 it/s)
+[Epoch 70/100] step 1500/2559 (3.6 it/s)
+[Epoch 70/100] step 1550/2559 (3.6 it/s)
+[Epoch 70/100] step 1600/2559 (3.6 it/s)
+[Epoch 70/100] step 1650/2559 (3.6 it/s)
+[Epoch 70/100] step 1700/2559 (3.6 it/s)
+[Epoch 70/100] step 1750/2559 (3.6 it/s)
+[Epoch 70/100] step 1800/2559 (3.6 it/s)
+[Epoch 70/100] step 1850/2559 (3.6 it/s)
+[Epoch 70/100] step 1900/2559 (3.6 it/s)
+[Epoch 70/100] step 1950/2559 (3.6 it/s)
+[Epoch 70/100] step 2000/2559 (3.6 it/s)
+[Epoch 70/100] step 2050/2559 (3.6 it/s)
+[Epoch 70/100] step 2100/2559 (3.6 it/s)
+[Epoch 70/100] step 2150/2559 (3.6 it/s)
+[Epoch 70/100] step 2200/2559 (3.6 it/s)
+[Epoch 70/100] step 2250/2559 (3.6 it/s)
+[Epoch 70/100] step 2300/2559 (3.6 it/s)
+[Epoch 70/100] step 2350/2559 (3.6 it/s)
+[Epoch 70/100] step 2400/2559 (3.6 it/s)
+[Epoch 70/100] step 2450/2559 (3.6 it/s)
+[Epoch 70/100] step 2500/2559 (3.6 it/s)
+[Epoch 70/100] step 2550/2559 (3.6 it/s)
+22:20:07 | INFO  | trainer_inf~| \n+----------------------------+----------------------+
+|           Metric           |        Value         |
++----------------------------+----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.2506549656391144[0m  |
+|       [0;34;40mfit/pred_loss[0m        | [0;32;40m0.10221747308969498[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |      [0;32;40m1.6484375[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |  [0;32;40m41.599998474121094[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |         [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |  [0;32;40m1.183387279510498[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.5328571796417236[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   | [0;32;40m0.32713833451271057[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |  [0;32;40m523.7572631835938[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |  [0;32;40m34.70000076293945[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m9.85975748335477e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.2797048091888428[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.2797048091888428[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     | [0;32;40m0.12183865159749985[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  | [0;32;40m0.12183865159749985[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |  [0;32;40m1.7538594007492065[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |  [0;32;40m1.7538594007492065[0m  |
++----------------------------+----------------------+
+[2026-11-13 22:20:07,804][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_71.pt 📦📦📦
+[Epoch 70/100] done in 764.9s
+22:20:07 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:20:07 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=70-step=181689.ckpt
+22:20:08 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=70-step=181689.ckpt saved (206.8 MiB, serialise=0.18s write=0.16s rename=0.6ms)
+22:20:08 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:20:08 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+22:20:08 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.15s write=0.24s rename=1.5ms)
+[Epoch 71/100] step 50/2559 (3.1 it/s)
+[Epoch 71/100] step 100/2559 (3.3 it/s)
+[Epoch 71/100] step 150/2559 (3.4 it/s)
+[Epoch 71/100] step 200/2559 (3.5 it/s)
+[Epoch 71/100] step 250/2559 (3.5 it/s)
+[Epoch 71/100] step 300/2559 (3.5 it/s)
+[Epoch 71/100] step 350/2559 (3.5 it/s)
+[Epoch 71/100] step 400/2559 (3.5 it/s)
+[Epoch 71/100] step 450/2559 (3.5 it/s)
+[Epoch 71/100] step 500/2559 (3.5 it/s)
+[Epoch 71/100] step 550/2559 (3.5 it/s)
+[Epoch 71/100] step 600/2559 (3.5 it/s)
+[Epoch 71/100] step 650/2559 (3.5 it/s)
+[Epoch 71/100] step 700/2559 (3.5 it/s)
+[Epoch 71/100] step 750/2559 (3.6 it/s)
+[Epoch 71/100] step 800/2559 (3.6 it/s)
+[Epoch 71/100] step 850/2559 (3.6 it/s)
+[Epoch 71/100] step 900/2559 (3.6 it/s)
+[Epoch 71/100] step 950/2559 (3.6 it/s)
+[Epoch 71/100] step 1000/2559 (3.6 it/s)
+[Epoch 71/100] step 1050/2559 (3.6 it/s)
+[Epoch 71/100] step 1100/2559 (3.6 it/s)
+[Epoch 71/100] step 1150/2559 (3.6 it/s)
+[Epoch 71/100] step 1200/2559 (3.6 it/s)
+[Epoch 71/100] step 1250/2559 (3.6 it/s)
+[Epoch 71/100] step 1300/2559 (3.6 it/s)
+[Epoch 71/100] step 1350/2559 (3.6 it/s)
+[Epoch 71/100] step 1400/2559 (3.6 it/s)
+[Epoch 71/100] step 1450/2559 (3.6 it/s)
+[Epoch 71/100] step 1500/2559 (3.6 it/s)
+[Epoch 71/100] step 1550/2559 (3.6 it/s)
+[Epoch 71/100] step 1600/2559 (3.6 it/s)
+[Epoch 71/100] step 1650/2559 (3.6 it/s)
+[Epoch 71/100] step 1700/2559 (3.6 it/s)
+[Epoch 71/100] step 1750/2559 (3.6 it/s)
+[Epoch 71/100] step 1800/2559 (3.6 it/s)
+[Epoch 71/100] step 1850/2559 (3.6 it/s)
+[Epoch 71/100] step 1900/2559 (3.6 it/s)
+[Epoch 71/100] step 1950/2559 (3.6 it/s)
+[Epoch 71/100] step 2000/2559 (3.6 it/s)
+[Epoch 71/100] step 2050/2559 (3.6 it/s)
+[Epoch 71/100] step 2100/2559 (3.6 it/s)
+[Epoch 71/100] step 2150/2559 (3.6 it/s)
+[Epoch 71/100] step 2200/2559 (3.6 it/s)
+[Epoch 71/100] step 2250/2559 (3.6 it/s)
+[Epoch 71/100] step 2300/2559 (3.6 it/s)
+[Epoch 71/100] step 2350/2559 (3.6 it/s)
+[Epoch 71/100] step 2400/2559 (3.6 it/s)
+[Epoch 71/100] step 2450/2559 (3.6 it/s)
+[Epoch 71/100] step 2500/2559 (3.6 it/s)
+[Epoch 71/100] step 2550/2559 (3.6 it/s)
+22:32:53 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23691290616989136[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09726446121931076[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5546875[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m44.20000076293945[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.5716891288757324[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.5132746696472168[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.2814408242702484[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m513.6586303710938[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m34.0[0m         |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m9.236183359462302e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27368679642677307[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27368679642677307[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11542927473783493[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11542927473783493[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7584474086761475[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7584474086761475[0m  |
++----------------------------+-----------------------+
+[2026-11-13 22:32:53,206][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_72.pt 📦📦📦
+[Epoch 71/100] done in 764.6s
+22:32:53 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:32:53 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=71-step=184248.ckpt
+22:32:53 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=71-step=184248.ckpt saved (206.8 MiB, serialise=0.43s write=0.13s rename=1.3ms)
+22:32:53 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:32:53 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+22:32:54 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.14s rename=1.9ms)
+[Epoch 72/100] step 50/2559 (3.1 it/s)
+[Epoch 72/100] step 100/2559 (3.3 it/s)
+[Epoch 72/100] step 150/2559 (3.4 it/s)
+[Epoch 72/100] step 200/2559 (3.4 it/s)
+[Epoch 72/100] step 250/2559 (3.5 it/s)
+[Epoch 72/100] step 300/2559 (3.5 it/s)
+[Epoch 72/100] step 350/2559 (3.5 it/s)
+[Epoch 72/100] step 400/2559 (3.5 it/s)
+[Epoch 72/100] step 450/2559 (3.5 it/s)
+[Epoch 72/100] step 500/2559 (3.5 it/s)
+[Epoch 72/100] step 550/2559 (3.5 it/s)
+[Epoch 72/100] step 600/2559 (3.5 it/s)
+[Epoch 72/100] step 650/2559 (3.5 it/s)
+[Epoch 72/100] step 700/2559 (3.5 it/s)
+[Epoch 72/100] step 750/2559 (3.6 it/s)
+[Epoch 72/100] step 800/2559 (3.6 it/s)
+[Epoch 72/100] step 850/2559 (3.6 it/s)
+[Epoch 72/100] step 900/2559 (3.6 it/s)
+[Epoch 72/100] step 950/2559 (3.6 it/s)
+[Epoch 72/100] step 1000/2559 (3.6 it/s)
+[Epoch 72/100] step 1050/2559 (3.6 it/s)
+[Epoch 72/100] step 1100/2559 (3.6 it/s)
+[Epoch 72/100] step 1150/2559 (3.6 it/s)
+[Epoch 72/100] step 1200/2559 (3.6 it/s)
+[Epoch 72/100] step 1250/2559 (3.6 it/s)
+[Epoch 72/100] step 1300/2559 (3.6 it/s)
+[Epoch 72/100] step 1350/2559 (3.6 it/s)
+[Epoch 72/100] step 1400/2559 (3.6 it/s)
+[Epoch 72/100] step 1450/2559 (3.6 it/s)
+[Epoch 72/100] step 1500/2559 (3.6 it/s)
+[Epoch 72/100] step 1550/2559 (3.6 it/s)
+[Epoch 72/100] step 1600/2559 (3.6 it/s)
+[Epoch 72/100] step 1650/2559 (3.6 it/s)
+[Epoch 72/100] step 1700/2559 (3.6 it/s)
+[Epoch 72/100] step 1750/2559 (3.6 it/s)
+[Epoch 72/100] step 1800/2559 (3.6 it/s)
+[Epoch 72/100] step 1850/2559 (3.6 it/s)
+[Epoch 72/100] step 1900/2559 (3.6 it/s)
+[Epoch 72/100] step 1950/2559 (3.6 it/s)
+[Epoch 72/100] step 2000/2559 (3.6 it/s)
+[Epoch 72/100] step 2050/2559 (3.6 it/s)
+[Epoch 72/100] step 2100/2559 (3.6 it/s)
+[Epoch 72/100] step 2150/2559 (3.6 it/s)
+[Epoch 72/100] step 2200/2559 (3.6 it/s)
+[Epoch 72/100] step 2250/2559 (3.6 it/s)
+[Epoch 72/100] step 2300/2559 (3.6 it/s)
+[Epoch 72/100] step 2350/2559 (3.6 it/s)
+[Epoch 72/100] step 2400/2559 (3.6 it/s)
+[Epoch 72/100] step 2450/2559 (3.6 it/s)
+[Epoch 72/100] step 2500/2559 (3.6 it/s)
+[Epoch 72/100] step 2550/2559 (3.6 it/s)
+22:45:39 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.24640926718711853[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09211238473653793[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.71875[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m39.900001525878906[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1798306703567505[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.2071041613817215[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.32715123891830444[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m521.7374267578125[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m34.5[0m         |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m8.628481737105176e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2735961675643921[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2735961675643921[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11315566301345825[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11315566301345825[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7825038433074951[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7825038433074951[0m  |
++----------------------------+-----------------------+
+[2026-11-13 22:45:40,036][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_73.pt 📦📦📦
+[Epoch 72/100] done in 766.0s
+22:45:40 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:45:40 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=72-step=186807.ckpt
+22:45:40 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=72-step=186807.ckpt saved (206.8 MiB, serialise=0.26s write=0.15s rename=0.6ms)
+22:45:40 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:45:40 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+22:45:40 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.16s rename=10.7ms)
+[Epoch 73/100] step 50/2559 (3.1 it/s)
+[Epoch 73/100] step 100/2559 (3.3 it/s)
+[Epoch 73/100] step 150/2559 (3.4 it/s)
+[Epoch 73/100] step 200/2559 (3.5 it/s)
+[Epoch 73/100] step 250/2559 (3.5 it/s)
+[Epoch 73/100] step 300/2559 (3.5 it/s)
+[Epoch 73/100] step 350/2559 (3.5 it/s)
+[Epoch 73/100] step 400/2559 (3.5 it/s)
+[Epoch 73/100] step 450/2559 (3.5 it/s)
+[Epoch 73/100] step 500/2559 (3.5 it/s)
+[Epoch 73/100] step 550/2559 (3.5 it/s)
+[Epoch 73/100] step 600/2559 (3.5 it/s)
+[Epoch 73/100] step 650/2559 (3.6 it/s)
+[Epoch 73/100] step 700/2559 (3.6 it/s)
+[Epoch 73/100] step 750/2559 (3.6 it/s)
+[Epoch 73/100] step 800/2559 (3.6 it/s)
+[Epoch 73/100] step 850/2559 (3.6 it/s)
+[Epoch 73/100] step 900/2559 (3.6 it/s)
+[Epoch 73/100] step 950/2559 (3.6 it/s)
+[Epoch 73/100] step 1000/2559 (3.6 it/s)
+[Epoch 73/100] step 1050/2559 (3.6 it/s)
+[Epoch 73/100] step 1100/2559 (3.6 it/s)
+[Epoch 73/100] step 1150/2559 (3.6 it/s)
+[Epoch 73/100] step 1200/2559 (3.6 it/s)
+[Epoch 73/100] step 1250/2559 (3.6 it/s)
+[Epoch 73/100] step 1300/2559 (3.6 it/s)
+[Epoch 73/100] step 1350/2559 (3.6 it/s)
+[Epoch 73/100] step 1400/2559 (3.6 it/s)
+[Epoch 73/100] step 1450/2559 (3.6 it/s)
+[Epoch 73/100] step 1500/2559 (3.6 it/s)
+[Epoch 73/100] step 1550/2559 (3.6 it/s)
+[Epoch 73/100] step 1600/2559 (3.6 it/s)
+[Epoch 73/100] step 1650/2559 (3.6 it/s)
+[Epoch 73/100] step 1700/2559 (3.6 it/s)
+[Epoch 73/100] step 1750/2559 (3.6 it/s)
+[Epoch 73/100] step 1800/2559 (3.6 it/s)
+[Epoch 73/100] step 1850/2559 (3.6 it/s)
+[Epoch 73/100] step 1900/2559 (3.6 it/s)
+[Epoch 73/100] step 1950/2559 (3.6 it/s)
+[Epoch 73/100] step 2000/2559 (3.6 it/s)
+[Epoch 73/100] step 2050/2559 (3.6 it/s)
+[Epoch 73/100] step 2100/2559 (3.6 it/s)
+[Epoch 73/100] step 2150/2559 (3.6 it/s)
+[Epoch 73/100] step 2200/2559 (3.6 it/s)
+[Epoch 73/100] step 2250/2559 (3.6 it/s)
+[Epoch 73/100] step 2300/2559 (3.6 it/s)
+[Epoch 73/100] step 2350/2559 (3.6 it/s)
+[Epoch 73/100] step 2400/2559 (3.6 it/s)
+[Epoch 73/100] step 2450/2559 (3.6 it/s)
+[Epoch 73/100] step 2500/2559 (3.6 it/s)
+[Epoch 73/100] step 2550/2559 (3.6 it/s)
+22:58:23 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22750765085220337[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08395295590162277[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.59375[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m39.900001525878906[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1796234846115112[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.46506980061531067[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.29799315333366394[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m517.8814697265625[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.29999923706055[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m8.037264706217684e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27680256962776184[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27680256962776184[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11546788364648819[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11546788364648819[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7924044132232666[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7924044132232666[0m  |
++----------------------------+-----------------------+
+[2026-11-13 22:58:24,003][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_74.pt 📦📦📦
+[Epoch 73/100] done in 763.1s
+22:58:24 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:58:24 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=73-step=189366.ckpt
+22:58:24 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=73-step=189366.ckpt saved (206.8 MiB, serialise=0.44s write=0.16s rename=0.9ms)
+22:58:24 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+22:58:24 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+22:58:24 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.17s rename=1.2ms)
+[Epoch 74/100] step 50/2559 (3.1 it/s)
+[Epoch 74/100] step 100/2559 (3.3 it/s)
+[Epoch 74/100] step 150/2559 (3.4 it/s)
+[Epoch 74/100] step 200/2559 (3.5 it/s)
+[Epoch 74/100] step 250/2559 (3.5 it/s)
+[Epoch 74/100] step 300/2559 (3.5 it/s)
+[Epoch 74/100] step 350/2559 (3.5 it/s)
+[Epoch 74/100] step 400/2559 (3.5 it/s)
+[Epoch 74/100] step 450/2559 (3.5 it/s)
+[Epoch 74/100] step 500/2559 (3.5 it/s)
+[Epoch 74/100] step 550/2559 (3.5 it/s)
+[Epoch 74/100] step 600/2559 (3.5 it/s)
+[Epoch 74/100] step 650/2559 (3.6 it/s)
+[Epoch 74/100] step 700/2559 (3.6 it/s)
+[Epoch 74/100] step 750/2559 (3.6 it/s)
+[Epoch 74/100] step 800/2559 (3.6 it/s)
+[Epoch 74/100] step 850/2559 (3.6 it/s)
+[Epoch 74/100] step 900/2559 (3.6 it/s)
+[Epoch 74/100] step 950/2559 (3.6 it/s)
+[Epoch 74/100] step 1000/2559 (3.6 it/s)
+[Epoch 74/100] step 1050/2559 (3.6 it/s)
+[Epoch 74/100] step 1100/2559 (3.6 it/s)
+[Epoch 74/100] step 1150/2559 (3.6 it/s)
+[Epoch 74/100] step 1200/2559 (3.6 it/s)
+[Epoch 74/100] step 1250/2559 (3.6 it/s)
+[Epoch 74/100] step 1300/2559 (3.6 it/s)
+[Epoch 74/100] step 1350/2559 (3.6 it/s)
+[Epoch 74/100] step 1400/2559 (3.6 it/s)
+[Epoch 74/100] step 1450/2559 (3.6 it/s)
+[Epoch 74/100] step 1500/2559 (3.6 it/s)
+[Epoch 74/100] step 1550/2559 (3.6 it/s)
+[Epoch 74/100] step 1600/2559 (3.6 it/s)
+[Epoch 74/100] step 1650/2559 (3.6 it/s)
+[Epoch 74/100] step 1700/2559 (3.6 it/s)
+[Epoch 74/100] step 1750/2559 (3.6 it/s)
+[Epoch 74/100] step 1800/2559 (3.6 it/s)
+[Epoch 74/100] step 1850/2559 (3.6 it/s)
+[Epoch 74/100] step 1900/2559 (3.6 it/s)
+[Epoch 74/100] step 1950/2559 (3.6 it/s)
+[Epoch 74/100] step 2000/2559 (3.6 it/s)
+[Epoch 74/100] step 2050/2559 (3.6 it/s)
+[Epoch 74/100] step 2100/2559 (3.6 it/s)
+[Epoch 74/100] step 2150/2559 (3.6 it/s)
+[Epoch 74/100] step 2200/2559 (3.6 it/s)
+[Epoch 74/100] step 2250/2559 (3.6 it/s)
+[Epoch 74/100] step 2300/2559 (3.6 it/s)
+[Epoch 74/100] step 2350/2559 (3.6 it/s)
+[Epoch 74/100] step 2400/2559 (3.6 it/s)
+[Epoch 74/100] step 2450/2559 (3.6 it/s)
+[Epoch 74/100] step 2500/2559 (3.6 it/s)
+[Epoch 74/100] step 2550/2559 (3.6 it/s)
+23:11:08 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23777204751968384[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08445172756910324[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.703125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m38.599998474121094[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.5730986595153809[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.40680259466171265[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.33262699842453003[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m523.5565795898438[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.599998474121094[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m7.4631279858294874e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2708306908607483[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2708306908607483[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |   [0;32;40m0.1127740815281868[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |   [0;32;40m0.1127740815281868[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7565590143203735[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7565590143203735[0m   |
++----------------------------+------------------------+
+[2026-11-13 23:11:08,830][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_75.pt 📦📦📦
+[Epoch 74/100] done in 763.8s
+23:11:08 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:11:08 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=74-step=191925.ckpt
+23:11:09 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=74-step=191925.ckpt saved (206.8 MiB, serialise=0.19s write=0.27s rename=0.5ms)
+23:11:09 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:11:09 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+23:11:09 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.32s rename=2.9ms)
+[Epoch 75/100] step 50/2559 (3.1 it/s)
+[Epoch 75/100] step 100/2559 (3.3 it/s)
+[Epoch 75/100] step 150/2559 (3.4 it/s)
+[Epoch 75/100] step 200/2559 (3.4 it/s)
+[Epoch 75/100] step 250/2559 (3.5 it/s)
+[Epoch 75/100] step 300/2559 (3.5 it/s)
+[Epoch 75/100] step 350/2559 (3.5 it/s)
+[Epoch 75/100] step 400/2559 (3.5 it/s)
+[Epoch 75/100] step 450/2559 (3.5 it/s)
+[Epoch 75/100] step 500/2559 (3.5 it/s)
+[Epoch 75/100] step 550/2559 (3.5 it/s)
+[Epoch 75/100] step 600/2559 (3.5 it/s)
+[Epoch 75/100] step 650/2559 (3.5 it/s)
+[Epoch 75/100] step 700/2559 (3.5 it/s)
+[Epoch 75/100] step 750/2559 (3.5 it/s)
+[Epoch 75/100] step 800/2559 (3.6 it/s)
+[Epoch 75/100] step 850/2559 (3.6 it/s)
+[Epoch 75/100] step 900/2559 (3.6 it/s)
+[Epoch 75/100] step 950/2559 (3.6 it/s)
+[Epoch 75/100] step 1000/2559 (3.6 it/s)
+[Epoch 75/100] step 1050/2559 (3.6 it/s)
+[Epoch 75/100] step 1100/2559 (3.6 it/s)
+[Epoch 75/100] step 1150/2559 (3.6 it/s)
+[Epoch 75/100] step 1200/2559 (3.6 it/s)
+[Epoch 75/100] step 1250/2559 (3.6 it/s)
+[Epoch 75/100] step 1300/2559 (3.6 it/s)
+[Epoch 75/100] step 1350/2559 (3.6 it/s)
+[Epoch 75/100] step 1400/2559 (3.6 it/s)
+[Epoch 75/100] step 1450/2559 (3.6 it/s)
+[Epoch 75/100] step 1500/2559 (3.6 it/s)
+[Epoch 75/100] step 1550/2559 (3.6 it/s)
+[Epoch 75/100] step 1600/2559 (3.6 it/s)
+[Epoch 75/100] step 1650/2559 (3.6 it/s)
+[Epoch 75/100] step 1700/2559 (3.6 it/s)
+[Epoch 75/100] step 1750/2559 (3.6 it/s)
+[Epoch 75/100] step 1800/2559 (3.6 it/s)
+[Epoch 75/100] step 1850/2559 (3.6 it/s)
+[Epoch 75/100] step 1900/2559 (3.6 it/s)
+[Epoch 75/100] step 1950/2559 (3.6 it/s)
+[Epoch 75/100] step 2000/2559 (3.6 it/s)
+[Epoch 75/100] step 2050/2559 (3.6 it/s)
+[Epoch 75/100] step 2100/2559 (3.6 it/s)
+[Epoch 75/100] step 2150/2559 (3.6 it/s)
+[Epoch 75/100] step 2200/2559 (3.6 it/s)
+[Epoch 75/100] step 2250/2559 (3.6 it/s)
+[Epoch 75/100] step 2300/2559 (3.6 it/s)
+[Epoch 75/100] step 2350/2559 (3.6 it/s)
+[Epoch 75/100] step 2400/2559 (3.6 it/s)
+[Epoch 75/100] step 2450/2559 (3.6 it/s)
+[Epoch 75/100] step 2500/2559 (3.6 it/s)
+[Epoch 75/100] step 2550/2559 (3.6 it/s)
+23:23:55 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23519113659858704[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08870676904916763[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |         [0;32;40m1.625[0m          |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m39.400001525878906[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1805745363235474[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.6425939798355103[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.6273638606071472[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m522.3799438476562[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.599998474121094[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m6.9066491050762124e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27161094546318054[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27161094546318054[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11621767282485962[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11621767282485962[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7267853021621704[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7267853021621704[0m   |
++----------------------------+------------------------+
+[2026-11-13 23:23:55,649][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_76.pt 📦📦📦
+[Epoch 75/100] done in 765.8s
+23:23:55 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:23:55 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=75-step=194484.ckpt
+23:23:56 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=75-step=194484.ckpt saved (206.8 MiB, serialise=0.19s write=0.20s rename=0.5ms)
+23:23:56 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:23:56 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+23:23:56 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.31s rename=16.7ms)
+[Epoch 76/100] step 50/2559 (3.1 it/s)
+[Epoch 76/100] step 100/2559 (3.3 it/s)
+[Epoch 76/100] step 150/2559 (3.4 it/s)
+[Epoch 76/100] step 200/2559 (3.5 it/s)
+[Epoch 76/100] step 250/2559 (3.5 it/s)
+[Epoch 76/100] step 300/2559 (3.5 it/s)
+[Epoch 76/100] step 350/2559 (3.5 it/s)
+[Epoch 76/100] step 400/2559 (3.5 it/s)
+[Epoch 76/100] step 450/2559 (3.5 it/s)
+[Epoch 76/100] step 500/2559 (3.5 it/s)
+[Epoch 76/100] step 550/2559 (3.5 it/s)
+[Epoch 76/100] step 600/2559 (3.5 it/s)
+[Epoch 76/100] step 650/2559 (3.6 it/s)
+[Epoch 76/100] step 700/2559 (3.6 it/s)
+[Epoch 76/100] step 750/2559 (3.6 it/s)
+[Epoch 76/100] step 800/2559 (3.6 it/s)
+[Epoch 76/100] step 850/2559 (3.6 it/s)
+[Epoch 76/100] step 900/2559 (3.6 it/s)
+[Epoch 76/100] step 950/2559 (3.6 it/s)
+[Epoch 76/100] step 1000/2559 (3.6 it/s)
+[Epoch 76/100] step 1050/2559 (3.6 it/s)
+[Epoch 76/100] step 1100/2559 (3.6 it/s)
+[Epoch 76/100] step 1150/2559 (3.6 it/s)
+[Epoch 76/100] step 1200/2559 (3.6 it/s)
+[Epoch 76/100] step 1250/2559 (3.6 it/s)
+[Epoch 76/100] step 1300/2559 (3.6 it/s)
+[Epoch 76/100] step 1350/2559 (3.6 it/s)
+[Epoch 76/100] step 1400/2559 (3.6 it/s)
+[Epoch 76/100] step 1450/2559 (3.6 it/s)
+[Epoch 76/100] step 1500/2559 (3.6 it/s)
+[Epoch 76/100] step 1550/2559 (3.6 it/s)
+[Epoch 76/100] step 1600/2559 (3.6 it/s)
+[Epoch 76/100] step 1650/2559 (3.6 it/s)
+[Epoch 76/100] step 1700/2559 (3.6 it/s)
+[Epoch 76/100] step 1750/2559 (3.6 it/s)
+[Epoch 76/100] step 1800/2559 (3.6 it/s)
+[Epoch 76/100] step 1850/2559 (3.6 it/s)
+[Epoch 76/100] step 1900/2559 (3.6 it/s)
+[Epoch 76/100] step 1950/2559 (3.6 it/s)
+[Epoch 76/100] step 2000/2559 (3.6 it/s)
+[Epoch 76/100] step 2050/2559 (3.6 it/s)
+[Epoch 76/100] step 2100/2559 (3.6 it/s)
+[Epoch 76/100] step 2150/2559 (3.6 it/s)
+[Epoch 76/100] step 2200/2559 (3.6 it/s)
+[Epoch 76/100] step 2250/2559 (3.6 it/s)
+[Epoch 76/100] step 2300/2559 (3.6 it/s)
+[Epoch 76/100] step 2350/2559 (3.6 it/s)
+[Epoch 76/100] step 2400/2559 (3.6 it/s)
+[Epoch 76/100] step 2450/2559 (3.6 it/s)
+[Epoch 76/100] step 2500/2559 (3.6 it/s)
+[Epoch 76/100] step 2550/2559 (3.6 it/s)
+23:36:42 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2169177532196045[0m  |
+|       [0;34;40mfit/pred_loss[0m        |   [0;32;40m0.0772693082690239[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5546875[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m39.599998474121094[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1806604862213135[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.40282389521598816[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.38235655426979065[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m526.8506469726562[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.900001525878906[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m6.368388767441502e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2698160409927368[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2698160409927368[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11321710050106049[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11321710050106049[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.740122675895691[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.740122675895691[0m   |
++----------------------------+-----------------------+
+[2026-11-13 23:36:42,223][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_77.pt 📦📦📦
+[Epoch 76/100] done in 765.7s
+23:36:42 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:36:42 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=76-step=197043.ckpt
+23:36:42 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=76-step=197043.ckpt saved (206.8 MiB, serialise=0.19s write=0.28s rename=0.9ms)
+23:36:43 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:36:43 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+23:36:43 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.32s rename=1.5ms)
+[Epoch 77/100] step 50/2559 (3.0 it/s)
+[Epoch 77/100] step 100/2559 (3.3 it/s)
+[Epoch 77/100] step 150/2559 (3.4 it/s)
+[Epoch 77/100] step 200/2559 (3.4 it/s)
+[Epoch 77/100] step 250/2559 (3.5 it/s)
+[Epoch 77/100] step 300/2559 (3.5 it/s)
+[Epoch 77/100] step 350/2559 (3.5 it/s)
+[Epoch 77/100] step 400/2559 (3.5 it/s)
+[Epoch 77/100] step 450/2559 (3.5 it/s)
+[Epoch 77/100] step 500/2559 (3.5 it/s)
+[Epoch 77/100] step 550/2559 (3.5 it/s)
+[Epoch 77/100] step 600/2559 (3.5 it/s)
+[Epoch 77/100] step 650/2559 (3.5 it/s)
+[Epoch 77/100] step 700/2559 (3.5 it/s)
+[Epoch 77/100] step 750/2559 (3.5 it/s)
+[Epoch 77/100] step 800/2559 (3.5 it/s)
+[Epoch 77/100] step 850/2559 (3.5 it/s)
+[Epoch 77/100] step 900/2559 (3.5 it/s)
+[Epoch 77/100] step 950/2559 (3.5 it/s)
+[Epoch 77/100] step 1000/2559 (3.6 it/s)
+[Epoch 77/100] step 1050/2559 (3.6 it/s)
+[Epoch 77/100] step 1100/2559 (3.6 it/s)
+[Epoch 77/100] step 1150/2559 (3.6 it/s)
+[Epoch 77/100] step 1200/2559 (3.6 it/s)
+[Epoch 77/100] step 1250/2559 (3.6 it/s)
+[Epoch 77/100] step 1300/2559 (3.6 it/s)
+[Epoch 77/100] step 1350/2559 (3.6 it/s)
+[Epoch 77/100] step 1400/2559 (3.6 it/s)
+[Epoch 77/100] step 1450/2559 (3.6 it/s)
+[Epoch 77/100] step 1500/2559 (3.6 it/s)
+[Epoch 77/100] step 1550/2559 (3.6 it/s)
+[Epoch 77/100] step 1600/2559 (3.6 it/s)
+[Epoch 77/100] step 1650/2559 (3.6 it/s)
+[Epoch 77/100] step 1700/2559 (3.6 it/s)
+[Epoch 77/100] step 1750/2559 (3.6 it/s)
+[Epoch 77/100] step 1800/2559 (3.6 it/s)
+[Epoch 77/100] step 1850/2559 (3.6 it/s)
+[Epoch 77/100] step 1900/2559 (3.6 it/s)
+[Epoch 77/100] step 1950/2559 (3.6 it/s)
+[Epoch 77/100] step 2000/2559 (3.6 it/s)
+[Epoch 77/100] step 2050/2559 (3.6 it/s)
+[Epoch 77/100] step 2100/2559 (3.6 it/s)
+[Epoch 77/100] step 2150/2559 (3.6 it/s)
+[Epoch 77/100] step 2200/2559 (3.6 it/s)
+[Epoch 77/100] step 2250/2559 (3.6 it/s)
+[Epoch 77/100] step 2300/2559 (3.6 it/s)
+[Epoch 77/100] step 2350/2559 (3.6 it/s)
+[Epoch 77/100] step 2400/2559 (3.6 it/s)
+[Epoch 77/100] step 2450/2559 (3.6 it/s)
+[Epoch 77/100] step 2500/2559 (3.6 it/s)
+[Epoch 77/100] step 2550/2559 (3.6 it/s)
+23:49:34 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23063567280769348[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09684661775827408[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.484375[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |          [0;32;40m39.5[0m         |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1814005374908447[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.2267971783876419[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.37447530031204224[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m529.9352416992188[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m35.099998474121094[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m5.848889031767612e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27209341526031494[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27209341526031494[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11632169038057327[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11632169038057327[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.730559229850769[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.730559229850769[0m   |
++----------------------------+-----------------------+
+[2026-11-13 23:49:35,058][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_78.pt 📦📦📦
+[Epoch 77/100] done in 771.2s
+23:49:35 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:49:35 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=77-step=199602.ckpt
+23:49:35 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=77-step=199602.ckpt saved (206.8 MiB, serialise=0.19s write=0.22s rename=38.4ms)
+23:49:35 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+23:49:35 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+23:49:36 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.31s rename=1.5ms)
+[Epoch 78/100] step 50/2559 (3.0 it/s)
+[Epoch 78/100] step 100/2559 (3.3 it/s)
+[Epoch 78/100] step 150/2559 (3.4 it/s)
+[Epoch 78/100] step 200/2559 (3.4 it/s)
+[Epoch 78/100] step 250/2559 (3.5 it/s)
+[Epoch 78/100] step 300/2559 (3.5 it/s)
+[Epoch 78/100] step 350/2559 (3.5 it/s)
+[Epoch 78/100] step 400/2559 (3.5 it/s)
+[Epoch 78/100] step 450/2559 (3.5 it/s)
+[Epoch 78/100] step 500/2559 (3.5 it/s)
+[Epoch 78/100] step 550/2559 (3.5 it/s)
+[Epoch 78/100] step 600/2559 (3.5 it/s)
+[Epoch 78/100] step 650/2559 (3.5 it/s)
+[Epoch 78/100] step 700/2559 (3.5 it/s)
+[Epoch 78/100] step 750/2559 (3.5 it/s)
+[Epoch 78/100] step 800/2559 (3.6 it/s)
+[Epoch 78/100] step 850/2559 (3.6 it/s)
+[Epoch 78/100] step 900/2559 (3.6 it/s)
+[Epoch 78/100] step 950/2559 (3.6 it/s)
+[Epoch 78/100] step 1000/2559 (3.6 it/s)
+[Epoch 78/100] step 1050/2559 (3.6 it/s)
+[Epoch 78/100] step 1100/2559 (3.6 it/s)
+[Epoch 78/100] step 1150/2559 (3.6 it/s)
+[Epoch 78/100] step 1200/2559 (3.6 it/s)
+[Epoch 78/100] step 1250/2559 (3.6 it/s)
+[Epoch 78/100] step 1300/2559 (3.6 it/s)
+[Epoch 78/100] step 1350/2559 (3.6 it/s)
+[Epoch 78/100] step 1400/2559 (3.6 it/s)
+[Epoch 78/100] step 1450/2559 (3.6 it/s)
+[Epoch 78/100] step 1500/2559 (3.6 it/s)
+[Epoch 78/100] step 1550/2559 (3.6 it/s)
+[Epoch 78/100] step 1600/2559 (3.6 it/s)
+[Epoch 78/100] step 1650/2559 (3.6 it/s)
+[Epoch 78/100] step 1700/2559 (3.6 it/s)
+[Epoch 78/100] step 1750/2559 (3.6 it/s)
+[Epoch 78/100] step 1800/2559 (3.6 it/s)
+[Epoch 78/100] step 1850/2559 (3.6 it/s)
+[Epoch 78/100] step 1900/2559 (3.6 it/s)
+[Epoch 78/100] step 1950/2559 (3.6 it/s)
+[Epoch 78/100] step 2000/2559 (3.6 it/s)
+[Epoch 78/100] step 2050/2559 (3.6 it/s)
+[Epoch 78/100] step 2100/2559 (3.6 it/s)
+[Epoch 78/100] step 2150/2559 (3.6 it/s)
+[Epoch 78/100] step 2200/2559 (3.6 it/s)
+[Epoch 78/100] step 2250/2559 (3.6 it/s)
+[Epoch 78/100] step 2300/2559 (3.6 it/s)
+[Epoch 78/100] step 2350/2559 (3.6 it/s)
+[Epoch 78/100] step 2400/2559 (3.6 it/s)
+[Epoch 78/100] step 2450/2559 (3.6 it/s)
+[Epoch 78/100] step 2500/2559 (3.6 it/s)
+[Epoch 78/100] step 2550/2559 (3.6 it/s)
+00:02:22 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22386692464351654[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08421848714351654[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5546875[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m40.70000076293945[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1790556907653809[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.227525994181633[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.40316593647003174[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m526.1969604492188[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.79999923706055[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m5.348672857508063e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27123647928237915[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27123647928237915[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11539488285779953[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11539488285779953[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |    [0;32;40m1.73166823387146[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |    [0;32;40m1.73166823387146[0m   |
++----------------------------+-----------------------+
+[2026-11-14 00:02:22,561][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_79.pt 📦📦📦
+[Epoch 78/100] done in 766.6s
+00:02:22 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:02:22 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=78-step=202161.ckpt
+00:02:23 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=78-step=202161.ckpt saved (206.8 MiB, serialise=0.18s write=0.31s rename=0.7ms)
+00:02:23 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:02:23 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+00:02:23 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.31s rename=2.6ms)
+[Epoch 79/100] step 50/2559 (3.1 it/s)
+[Epoch 79/100] step 100/2559 (3.3 it/s)
+[Epoch 79/100] step 150/2559 (3.4 it/s)
+[Epoch 79/100] step 200/2559 (3.4 it/s)
+[Epoch 79/100] step 250/2559 (3.5 it/s)
+[Epoch 79/100] step 300/2559 (3.5 it/s)
+[Epoch 79/100] step 350/2559 (3.5 it/s)
+[Epoch 79/100] step 400/2559 (3.5 it/s)
+[Epoch 79/100] step 450/2559 (3.5 it/s)
+[Epoch 79/100] step 500/2559 (3.5 it/s)
+[Epoch 79/100] step 550/2559 (3.5 it/s)
+[Epoch 79/100] step 600/2559 (3.5 it/s)
+[Epoch 79/100] step 650/2559 (3.5 it/s)
+[Epoch 79/100] step 700/2559 (3.5 it/s)
+[Epoch 79/100] step 750/2559 (3.5 it/s)
+[Epoch 79/100] step 800/2559 (3.5 it/s)
+[Epoch 79/100] step 850/2559 (3.5 it/s)
+[Epoch 79/100] step 900/2559 (3.5 it/s)
+[Epoch 79/100] step 950/2559 (3.6 it/s)
+[Epoch 79/100] step 1000/2559 (3.6 it/s)
+[Epoch 79/100] step 1050/2559 (3.6 it/s)
+[Epoch 79/100] step 1100/2559 (3.6 it/s)
+[Epoch 79/100] step 1150/2559 (3.6 it/s)
+[Epoch 79/100] step 1200/2559 (3.6 it/s)
+[Epoch 79/100] step 1250/2559 (3.6 it/s)
+[Epoch 79/100] step 1300/2559 (3.6 it/s)
+[Epoch 79/100] step 1350/2559 (3.6 it/s)
+[Epoch 79/100] step 1400/2559 (3.6 it/s)
+[Epoch 79/100] step 1450/2559 (3.6 it/s)
+[Epoch 79/100] step 1500/2559 (3.6 it/s)
+[Epoch 79/100] step 1550/2559 (3.6 it/s)
+[Epoch 79/100] step 1600/2559 (3.6 it/s)
+[Epoch 79/100] step 1650/2559 (3.6 it/s)
+[Epoch 79/100] step 1700/2559 (3.6 it/s)
+[Epoch 79/100] step 1750/2559 (3.6 it/s)
+[Epoch 79/100] step 1800/2559 (3.6 it/s)
+[Epoch 79/100] step 1850/2559 (3.6 it/s)
+[Epoch 79/100] step 1900/2559 (3.6 it/s)
+[Epoch 79/100] step 1950/2559 (3.6 it/s)
+[Epoch 79/100] step 2000/2559 (3.6 it/s)
+[Epoch 79/100] step 2050/2559 (3.6 it/s)
+[Epoch 79/100] step 2100/2559 (3.6 it/s)
+[Epoch 79/100] step 2150/2559 (3.6 it/s)
+[Epoch 79/100] step 2200/2559 (3.6 it/s)
+[Epoch 79/100] step 2250/2559 (3.6 it/s)
+[Epoch 79/100] step 2300/2559 (3.6 it/s)
+[Epoch 79/100] step 2350/2559 (3.6 it/s)
+[Epoch 79/100] step 2400/2559 (3.6 it/s)
+[Epoch 79/100] step 2450/2559 (3.6 it/s)
+[Epoch 79/100] step 2500/2559 (3.6 it/s)
+[Epoch 79/100] step 2550/2559 (3.6 it/s)
+00:15:11 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.24098370969295502[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09645245969295502[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.6015625[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m41.099998474121094[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1802259683609009[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.792304515838623[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3515061140060425[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |    [0;32;40m534.616943359375[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m35.400001525878906[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m4.868243649980286e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2705336809158325[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2705336809158325[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11472992599010468[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11472992599010468[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7310363054275513[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7310363054275513[0m  |
++----------------------------+-----------------------+
+[2026-11-14 00:15:12,026][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_80.pt 📦📦📦
+[Epoch 79/100] done in 768.5s
+00:15:12 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:15:12 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=79-step=204720.ckpt
+00:15:12 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=79-step=204720.ckpt saved (206.8 MiB, serialise=0.18s write=0.22s rename=0.6ms)
+00:15:12 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:15:12 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+00:15:12 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.30s rename=2.4ms)
+[Epoch 80/100] step 50/2559 (3.1 it/s)
+[Epoch 80/100] step 100/2559 (3.3 it/s)
+[Epoch 80/100] step 150/2559 (3.4 it/s)
+[Epoch 80/100] step 200/2559 (3.5 it/s)
+[Epoch 80/100] step 250/2559 (3.5 it/s)
+[Epoch 80/100] step 300/2559 (3.5 it/s)
+[Epoch 80/100] step 350/2559 (3.5 it/s)
+[Epoch 80/100] step 400/2559 (3.5 it/s)
+[Epoch 80/100] step 450/2559 (3.5 it/s)
+[Epoch 80/100] step 500/2559 (3.5 it/s)
+[Epoch 80/100] step 550/2559 (3.5 it/s)
+[Epoch 80/100] step 600/2559 (3.5 it/s)
+[Epoch 80/100] step 650/2559 (3.6 it/s)
+[Epoch 80/100] step 700/2559 (3.6 it/s)
+[Epoch 80/100] step 750/2559 (3.6 it/s)
+[Epoch 80/100] step 800/2559 (3.6 it/s)
+[Epoch 80/100] step 850/2559 (3.6 it/s)
+[Epoch 80/100] step 900/2559 (3.6 it/s)
+[Epoch 80/100] step 950/2559 (3.6 it/s)
+[Epoch 80/100] step 1000/2559 (3.6 it/s)
+[Epoch 80/100] step 1050/2559 (3.6 it/s)
+[Epoch 80/100] step 1100/2559 (3.6 it/s)
+[Epoch 80/100] step 1150/2559 (3.6 it/s)
+[Epoch 80/100] step 1200/2559 (3.6 it/s)
+[Epoch 80/100] step 1250/2559 (3.6 it/s)
+[Epoch 80/100] step 1300/2559 (3.6 it/s)
+[Epoch 80/100] step 1350/2559 (3.6 it/s)
+[Epoch 80/100] step 1400/2559 (3.6 it/s)
+[Epoch 80/100] step 1450/2559 (3.6 it/s)
+[Epoch 80/100] step 1500/2559 (3.6 it/s)
+[Epoch 80/100] step 1550/2559 (3.6 it/s)
+[Epoch 80/100] step 1600/2559 (3.6 it/s)
+[Epoch 80/100] step 1650/2559 (3.6 it/s)
+[Epoch 80/100] step 1700/2559 (3.6 it/s)
+[Epoch 80/100] step 1750/2559 (3.6 it/s)
+[Epoch 80/100] step 1800/2559 (3.6 it/s)
+[Epoch 80/100] step 1850/2559 (3.6 it/s)
+[Epoch 80/100] step 1900/2559 (3.6 it/s)
+[Epoch 80/100] step 1950/2559 (3.6 it/s)
+[Epoch 80/100] step 2000/2559 (3.6 it/s)
+[Epoch 80/100] step 2050/2559 (3.6 it/s)
+[Epoch 80/100] step 2100/2559 (3.6 it/s)
+[Epoch 80/100] step 2150/2559 (3.6 it/s)
+[Epoch 80/100] step 2200/2559 (3.6 it/s)
+[Epoch 80/100] step 2250/2559 (3.6 it/s)
+[Epoch 80/100] step 2300/2559 (3.6 it/s)
+[Epoch 80/100] step 2350/2559 (3.6 it/s)
+[Epoch 80/100] step 2400/2559 (3.6 it/s)
+[Epoch 80/100] step 2450/2559 (3.6 it/s)
+[Epoch 80/100] step 2500/2559 (3.6 it/s)
+[Epoch 80/100] step 2550/2559 (3.6 it/s)
+00:27:58 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2200699746608734[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09116371721029282[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.4296875[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m36.20000076293945[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1802047491073608[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.8095428943634033[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.7200632095336914[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m518.2937622070312[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.29999923706055[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m4.408085260365624e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2709578275680542[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2709578275680542[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11389487981796265[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11389487981796265[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7454771995544434[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7454771995544434[0m  |
++----------------------------+-----------------------+
+[2026-11-14 00:27:58,965][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_81.pt 📦📦📦
+[Epoch 80/100] done in 766.1s
+00:27:58 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:27:58 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=80-step=207279.ckpt
+00:27:59 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=80-step=207279.ckpt saved (206.8 MiB, serialise=0.18s write=0.23s rename=2.6ms)
+00:27:59 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:27:59 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+00:27:59 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.32s rename=3.2ms)
+[Epoch 81/100] step 50/2559 (3.1 it/s)
+[Epoch 81/100] step 100/2559 (3.3 it/s)
+[Epoch 81/100] step 150/2559 (3.4 it/s)
+[Epoch 81/100] step 200/2559 (3.4 it/s)
+[Epoch 81/100] step 250/2559 (3.5 it/s)
+[Epoch 81/100] step 300/2559 (3.5 it/s)
+[Epoch 81/100] step 350/2559 (3.5 it/s)
+[Epoch 81/100] step 400/2559 (3.5 it/s)
+[Epoch 81/100] step 450/2559 (3.5 it/s)
+[Epoch 81/100] step 500/2559 (3.5 it/s)
+[Epoch 81/100] step 550/2559 (3.5 it/s)
+[Epoch 81/100] step 600/2559 (3.5 it/s)
+[Epoch 81/100] step 650/2559 (3.5 it/s)
+[Epoch 81/100] step 700/2559 (3.6 it/s)
+[Epoch 81/100] step 750/2559 (3.6 it/s)
+[Epoch 81/100] step 800/2559 (3.6 it/s)
+[Epoch 81/100] step 850/2559 (3.6 it/s)
+[Epoch 81/100] step 900/2559 (3.6 it/s)
+[Epoch 81/100] step 950/2559 (3.6 it/s)
+[Epoch 81/100] step 1000/2559 (3.6 it/s)
+[Epoch 81/100] step 1050/2559 (3.6 it/s)
+[Epoch 81/100] step 1100/2559 (3.6 it/s)
+[Epoch 81/100] step 1150/2559 (3.6 it/s)
+[Epoch 81/100] step 1200/2559 (3.6 it/s)
+[Epoch 81/100] step 1250/2559 (3.6 it/s)
+[Epoch 81/100] step 1300/2559 (3.6 it/s)
+[Epoch 81/100] step 1350/2559 (3.6 it/s)
+[Epoch 81/100] step 1400/2559 (3.6 it/s)
+[Epoch 81/100] step 1450/2559 (3.6 it/s)
+[Epoch 81/100] step 1500/2559 (3.6 it/s)
+[Epoch 81/100] step 1550/2559 (3.6 it/s)
+[Epoch 81/100] step 1600/2559 (3.6 it/s)
+[Epoch 81/100] step 1650/2559 (3.6 it/s)
+[Epoch 81/100] step 1700/2559 (3.6 it/s)
+[Epoch 81/100] step 1750/2559 (3.6 it/s)
+[Epoch 81/100] step 1800/2559 (3.6 it/s)
+[Epoch 81/100] step 1850/2559 (3.6 it/s)
+[Epoch 81/100] step 1900/2559 (3.6 it/s)
+[Epoch 81/100] step 1950/2559 (3.6 it/s)
+[Epoch 81/100] step 2000/2559 (3.6 it/s)
+[Epoch 81/100] step 2050/2559 (3.6 it/s)
+[Epoch 81/100] step 2100/2559 (3.6 it/s)
+[Epoch 81/100] step 2150/2559 (3.6 it/s)
+[Epoch 81/100] step 2200/2559 (3.6 it/s)
+[Epoch 81/100] step 2250/2559 (3.6 it/s)
+[Epoch 81/100] step 2300/2559 (3.6 it/s)
+[Epoch 81/100] step 2350/2559 (3.6 it/s)
+[Epoch 81/100] step 2400/2559 (3.6 it/s)
+[Epoch 81/100] step 2450/2559 (3.6 it/s)
+[Epoch 81/100] step 2500/2559 (3.6 it/s)
+[Epoch 81/100] step 2550/2559 (3.6 it/s)
+00:40:47 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22377391159534454[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08314891159534454[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |         [0;32;40m1.5625[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m37.599998474121094[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1775208711624146[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.7723337411880493[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.30629417300224304[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |    [0;32;40m529.151123046875[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m35.0[0m         |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m3.968661530961981e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27097025513648987[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27097025513648987[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11443774402141571[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11443774402141571[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7391510009765625[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7391510009765625[0m  |
++----------------------------+-----------------------+
+[2026-11-14 00:40:48,111][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_82.pt 📦📦📦
+[Epoch 81/100] done in 768.2s
+00:40:48 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:40:48 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=81-step=209838.ckpt
+00:40:48 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=81-step=209838.ckpt saved (206.8 MiB, serialise=0.18s write=0.32s rename=1.3ms)
+00:40:48 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:40:48 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+00:40:49 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.32s rename=2.6ms)
+[Epoch 82/100] step 50/2559 (3.1 it/s)
+[Epoch 82/100] step 100/2559 (3.3 it/s)
+[Epoch 82/100] step 150/2559 (3.4 it/s)
+[Epoch 82/100] step 200/2559 (3.4 it/s)
+[Epoch 82/100] step 250/2559 (3.5 it/s)
+[Epoch 82/100] step 300/2559 (3.5 it/s)
+[Epoch 82/100] step 350/2559 (3.5 it/s)
+[Epoch 82/100] step 400/2559 (3.5 it/s)
+[Epoch 82/100] step 450/2559 (3.5 it/s)
+[Epoch 82/100] step 500/2559 (3.5 it/s)
+[Epoch 82/100] step 550/2559 (3.5 it/s)
+[Epoch 82/100] step 600/2559 (3.5 it/s)
+[Epoch 82/100] step 650/2559 (3.5 it/s)
+[Epoch 82/100] step 700/2559 (3.6 it/s)
+[Epoch 82/100] step 750/2559 (3.6 it/s)
+[Epoch 82/100] step 800/2559 (3.6 it/s)
+[Epoch 82/100] step 850/2559 (3.6 it/s)
+[Epoch 82/100] step 900/2559 (3.6 it/s)
+[Epoch 82/100] step 950/2559 (3.6 it/s)
+[Epoch 82/100] step 1000/2559 (3.6 it/s)
+[Epoch 82/100] step 1050/2559 (3.6 it/s)
+[Epoch 82/100] step 1100/2559 (3.6 it/s)
+[Epoch 82/100] step 1150/2559 (3.6 it/s)
+[Epoch 82/100] step 1200/2559 (3.6 it/s)
+[Epoch 82/100] step 1250/2559 (3.6 it/s)
+[Epoch 82/100] step 1300/2559 (3.6 it/s)
+[Epoch 82/100] step 1350/2559 (3.6 it/s)
+[Epoch 82/100] step 1400/2559 (3.6 it/s)
+[Epoch 82/100] step 1450/2559 (3.6 it/s)
+[Epoch 82/100] step 1500/2559 (3.6 it/s)
+[Epoch 82/100] step 1550/2559 (3.6 it/s)
+[Epoch 82/100] step 1600/2559 (3.6 it/s)
+[Epoch 82/100] step 1650/2559 (3.6 it/s)
+[Epoch 82/100] step 1700/2559 (3.6 it/s)
+[Epoch 82/100] step 1750/2559 (3.6 it/s)
+[Epoch 82/100] step 1800/2559 (3.6 it/s)
+[Epoch 82/100] step 1850/2559 (3.6 it/s)
+[Epoch 82/100] step 1900/2559 (3.6 it/s)
+[Epoch 82/100] step 1950/2559 (3.6 it/s)
+[Epoch 82/100] step 2000/2559 (3.6 it/s)
+[Epoch 82/100] step 2050/2559 (3.6 it/s)
+[Epoch 82/100] step 2100/2559 (3.6 it/s)
+[Epoch 82/100] step 2150/2559 (3.6 it/s)
+[Epoch 82/100] step 2200/2559 (3.6 it/s)
+[Epoch 82/100] step 2250/2559 (3.6 it/s)
+[Epoch 82/100] step 2300/2559 (3.6 it/s)
+[Epoch 82/100] step 2350/2559 (3.6 it/s)
+[Epoch 82/100] step 2400/2559 (3.6 it/s)
+[Epoch 82/100] step 2450/2559 (3.6 it/s)
+[Epoch 82/100] step 2500/2559 (3.6 it/s)
+[Epoch 82/100] step 2550/2559 (3.6 it/s)
+00:53:35 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23677080869674683[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08345050364732742[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.703125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m42.099998474121094[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.5696332454681396[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.4650721549987793[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.9766214489936829[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m527.6300048828125[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m34.900001525878906[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m3.5504147035680944e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27147969603538513[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27147969603538513[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11509885638952255[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11509885638952255[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.737904667854309[0m    |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.737904667854309[0m    |
++----------------------------+------------------------+
+[2026-11-14 00:53:35,495][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_83.pt 📦📦📦
+[Epoch 82/100] done in 766.4s
+00:53:35 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:53:35 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=82-step=212397.ckpt
+00:53:35 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=82-step=212397.ckpt saved (206.8 MiB, serialise=0.18s write=0.15s rename=0.6ms)
+00:53:35 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+00:53:35 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+00:53:36 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.25s rename=2.1ms)
+[Epoch 83/100] step 50/2559 (3.0 it/s)
+[Epoch 83/100] step 100/2559 (3.3 it/s)
+[Epoch 83/100] step 150/2559 (3.4 it/s)
+[Epoch 83/100] step 200/2559 (3.4 it/s)
+[Epoch 83/100] step 250/2559 (3.5 it/s)
+[Epoch 83/100] step 300/2559 (3.5 it/s)
+[Epoch 83/100] step 350/2559 (3.5 it/s)
+[Epoch 83/100] step 400/2559 (3.5 it/s)
+[Epoch 83/100] step 450/2559 (3.5 it/s)
+[Epoch 83/100] step 500/2559 (3.5 it/s)
+[Epoch 83/100] step 550/2559 (3.5 it/s)
+[Epoch 83/100] step 600/2559 (3.5 it/s)
+[Epoch 83/100] step 650/2559 (3.5 it/s)
+[Epoch 83/100] step 700/2559 (3.5 it/s)
+[Epoch 83/100] step 750/2559 (3.5 it/s)
+[Epoch 83/100] step 800/2559 (3.6 it/s)
+[Epoch 83/100] step 850/2559 (3.6 it/s)
+[Epoch 83/100] step 900/2559 (3.6 it/s)
+[Epoch 83/100] step 950/2559 (3.6 it/s)
+[Epoch 83/100] step 1000/2559 (3.6 it/s)
+[Epoch 83/100] step 1050/2559 (3.6 it/s)
+[Epoch 83/100] step 1100/2559 (3.6 it/s)
+[Epoch 83/100] step 1150/2559 (3.6 it/s)
+[Epoch 83/100] step 1200/2559 (3.6 it/s)
+[Epoch 83/100] step 1250/2559 (3.6 it/s)
+[Epoch 83/100] step 1300/2559 (3.6 it/s)
+[Epoch 83/100] step 1350/2559 (3.6 it/s)
+[Epoch 83/100] step 1400/2559 (3.6 it/s)
+[Epoch 83/100] step 1450/2559 (3.6 it/s)
+[Epoch 83/100] step 1500/2559 (3.6 it/s)
+[Epoch 83/100] step 1550/2559 (3.6 it/s)
+[Epoch 83/100] step 1600/2559 (3.6 it/s)
+[Epoch 83/100] step 1650/2559 (3.6 it/s)
+[Epoch 83/100] step 1700/2559 (3.6 it/s)
+[Epoch 83/100] step 1750/2559 (3.6 it/s)
+[Epoch 83/100] step 1800/2559 (3.6 it/s)
+[Epoch 83/100] step 1850/2559 (3.6 it/s)
+[Epoch 83/100] step 1900/2559 (3.6 it/s)
+[Epoch 83/100] step 1950/2559 (3.6 it/s)
+[Epoch 83/100] step 2000/2559 (3.6 it/s)
+[Epoch 83/100] step 2050/2559 (3.6 it/s)
+[Epoch 83/100] step 2100/2559 (3.6 it/s)
+[Epoch 83/100] step 2150/2559 (3.6 it/s)
+[Epoch 83/100] step 2200/2559 (3.6 it/s)
+[Epoch 83/100] step 2250/2559 (3.6 it/s)
+[Epoch 83/100] step 2300/2559 (3.6 it/s)
+[Epoch 83/100] step 2350/2559 (3.6 it/s)
+[Epoch 83/100] step 2400/2559 (3.6 it/s)
+[Epoch 83/100] step 2450/2559 (3.6 it/s)
+[Epoch 83/100] step 2500/2559 (3.6 it/s)
+[Epoch 83/100] step 2550/2559 (3.6 it/s)
+01:06:23 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.21972714364528656[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08105526864528656[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5390625[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |          [0;32;40m41.0[0m          |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.574172019958496[0m    |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.3140655755996704[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.8472474217414856[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |     [0;32;40m532.0009765625[0m     |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m35.20000076293945[0m    |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m3.1537656468572095e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27043843269348145[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27043843269348145[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11536302417516708[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11536302417516708[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7230561971664429[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7230561971664429[0m   |
++----------------------------+------------------------+
+[2026-11-14 01:06:24,036][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_84.pt 📦📦📦
+[Epoch 83/100] done in 767.8s
+01:06:24 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:06:24 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=83-step=214956.ckpt
+01:06:24 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=83-step=214956.ckpt saved (206.8 MiB, serialise=0.18s write=0.16s rename=0.6ms)
+01:06:24 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:06:24 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+01:06:24 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.31s rename=1.5ms)
+[Epoch 84/100] step 50/2559 (3.1 it/s)
+[Epoch 84/100] step 100/2559 (3.3 it/s)
+[Epoch 84/100] step 150/2559 (3.4 it/s)
+[Epoch 84/100] step 200/2559 (3.4 it/s)
+[Epoch 84/100] step 250/2559 (3.5 it/s)
+[Epoch 84/100] step 300/2559 (3.5 it/s)
+[Epoch 84/100] step 350/2559 (3.5 it/s)
+[Epoch 84/100] step 400/2559 (3.5 it/s)
+[Epoch 84/100] step 450/2559 (3.5 it/s)
+[Epoch 84/100] step 500/2559 (3.5 it/s)
+[Epoch 84/100] step 550/2559 (3.5 it/s)
+[Epoch 84/100] step 600/2559 (3.5 it/s)
+[Epoch 84/100] step 650/2559 (3.5 it/s)
+[Epoch 84/100] step 700/2559 (3.5 it/s)
+[Epoch 84/100] step 750/2559 (3.5 it/s)
+[Epoch 84/100] step 800/2559 (3.5 it/s)
+[Epoch 84/100] step 850/2559 (3.5 it/s)
+[Epoch 84/100] step 900/2559 (3.5 it/s)
+[Epoch 84/100] step 950/2559 (3.6 it/s)
+[Epoch 84/100] step 1000/2559 (3.6 it/s)
+[Epoch 84/100] step 1050/2559 (3.6 it/s)
+[Epoch 84/100] step 1100/2559 (3.6 it/s)
+[Epoch 84/100] step 1150/2559 (3.6 it/s)
+[Epoch 84/100] step 1200/2559 (3.6 it/s)
+[Epoch 84/100] step 1250/2559 (3.6 it/s)
+[Epoch 84/100] step 1300/2559 (3.6 it/s)
+[Epoch 84/100] step 1350/2559 (3.6 it/s)
+[Epoch 84/100] step 1400/2559 (3.6 it/s)
+[Epoch 84/100] step 1450/2559 (3.6 it/s)
+[Epoch 84/100] step 1500/2559 (3.6 it/s)
+[Epoch 84/100] step 1550/2559 (3.6 it/s)
+[Epoch 84/100] step 1600/2559 (3.6 it/s)
+[Epoch 84/100] step 1650/2559 (3.6 it/s)
+[Epoch 84/100] step 1700/2559 (3.6 it/s)
+[Epoch 84/100] step 1750/2559 (3.6 it/s)
+[Epoch 84/100] step 1800/2559 (3.6 it/s)
+[Epoch 84/100] step 1850/2559 (3.6 it/s)
+[Epoch 84/100] step 1900/2559 (3.6 it/s)
+[Epoch 84/100] step 1950/2559 (3.6 it/s)
+[Epoch 84/100] step 2000/2559 (3.6 it/s)
+[Epoch 84/100] step 2050/2559 (3.6 it/s)
+[Epoch 84/100] step 2100/2559 (3.6 it/s)
+[Epoch 84/100] step 2150/2559 (3.6 it/s)
+[Epoch 84/100] step 2200/2559 (3.6 it/s)
+[Epoch 84/100] step 2250/2559 (3.6 it/s)
+[Epoch 84/100] step 2300/2559 (3.6 it/s)
+[Epoch 84/100] step 2350/2559 (3.6 it/s)
+[Epoch 84/100] step 2400/2559 (3.6 it/s)
+[Epoch 84/100] step 2450/2559 (3.6 it/s)
+[Epoch 84/100] step 2500/2559 (3.6 it/s)
+[Epoch 84/100] step 2550/2559 (3.6 it/s)
+01:19:12 | INFO  | trainer_inf~| \n+----------------------------+----------------------+
+|           Metric           |        Value         |
++----------------------------+----------------------+
+|          [0;34;40mfit/loss[0m          | [0;32;40m0.24455001950263977[0m  |
+|       [0;34;40mfit/pred_loss[0m        | [0;32;40m0.08927658945322037[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |      [0;32;40m1.7265625[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |  [0;32;40m39.900001525878906[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |         [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |  [0;32;40m1.1798155307769775[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.6834288835525513[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.3396230936050415[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |  [0;32;40m530.9896850585938[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |  [0;32;40m35.099998474121094[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m2.77911385637708e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.2701590359210968[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.2701590359210968[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     | [0;32;40m0.11453815549612045[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  | [0;32;40m0.11453815549612045[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |  [0;32;40m1.7289804220199585[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |  [0;32;40m1.7289804220199585[0m  |
++----------------------------+----------------------+
+[2026-11-14 01:19:12,743][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_85.pt 📦📦📦
+[Epoch 84/100] done in 767.9s
+01:19:12 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:19:12 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=84-step=217515.ckpt
+01:19:13 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=84-step=217515.ckpt saved (206.8 MiB, serialise=0.19s write=0.14s rename=0.6ms)
+01:19:13 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:19:13 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+01:19:13 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.16s write=0.17s rename=1.3ms)
+[Epoch 85/100] step 50/2559 (3.1 it/s)
+[Epoch 85/100] step 100/2559 (3.3 it/s)
+[Epoch 85/100] step 150/2559 (3.4 it/s)
+[Epoch 85/100] step 200/2559 (3.5 it/s)
+[Epoch 85/100] step 250/2559 (3.5 it/s)
+[Epoch 85/100] step 300/2559 (3.5 it/s)
+[Epoch 85/100] step 350/2559 (3.5 it/s)
+[Epoch 85/100] step 400/2559 (3.5 it/s)
+[Epoch 85/100] step 450/2559 (3.5 it/s)
+[Epoch 85/100] step 500/2559 (3.5 it/s)
+[Epoch 85/100] step 550/2559 (3.5 it/s)
+[Epoch 85/100] step 600/2559 (3.5 it/s)
+[Epoch 85/100] step 650/2559 (3.5 it/s)
+[Epoch 85/100] step 700/2559 (3.6 it/s)
+[Epoch 85/100] step 750/2559 (3.6 it/s)
+[Epoch 85/100] step 800/2559 (3.6 it/s)
+[Epoch 85/100] step 850/2559 (3.6 it/s)
+[Epoch 85/100] step 900/2559 (3.6 it/s)
+[Epoch 85/100] step 950/2559 (3.6 it/s)
+[Epoch 85/100] step 1000/2559 (3.6 it/s)
+[Epoch 85/100] step 1050/2559 (3.6 it/s)
+[Epoch 85/100] step 1100/2559 (3.6 it/s)
+[Epoch 85/100] step 1150/2559 (3.6 it/s)
+[Epoch 85/100] step 1200/2559 (3.6 it/s)
+[Epoch 85/100] step 1250/2559 (3.6 it/s)
+[Epoch 85/100] step 1300/2559 (3.6 it/s)
+[Epoch 85/100] step 1350/2559 (3.6 it/s)
+[Epoch 85/100] step 1400/2559 (3.6 it/s)
+[Epoch 85/100] step 1450/2559 (3.6 it/s)
+[Epoch 85/100] step 1500/2559 (3.6 it/s)
+[Epoch 85/100] step 1550/2559 (3.6 it/s)
+[Epoch 85/100] step 1600/2559 (3.6 it/s)
+[Epoch 85/100] step 1650/2559 (3.6 it/s)
+[Epoch 85/100] step 1700/2559 (3.6 it/s)
+[Epoch 85/100] step 1750/2559 (3.6 it/s)
+[Epoch 85/100] step 1800/2559 (3.6 it/s)
+[Epoch 85/100] step 1850/2559 (3.6 it/s)
+[Epoch 85/100] step 1900/2559 (3.6 it/s)
+[Epoch 85/100] step 1950/2559 (3.6 it/s)
+[Epoch 85/100] step 2000/2559 (3.6 it/s)
+[Epoch 85/100] step 2050/2559 (3.6 it/s)
+[Epoch 85/100] step 2100/2559 (3.6 it/s)
+[Epoch 85/100] step 2150/2559 (3.6 it/s)
+[Epoch 85/100] step 2200/2559 (3.6 it/s)
+[Epoch 85/100] step 2250/2559 (3.6 it/s)
+[Epoch 85/100] step 2300/2559 (3.6 it/s)
+[Epoch 85/100] step 2350/2559 (3.6 it/s)
+[Epoch 85/100] step 2400/2559 (3.6 it/s)
+[Epoch 85/100] step 2450/2559 (3.6 it/s)
+[Epoch 85/100] step 2500/2559 (3.6 it/s)
+[Epoch 85/100] step 2550/2559 (3.6 it/s)
+01:32:00 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22580121457576752[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09005902707576752[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5078125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m34.29999923706055[0m    |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.180472731590271[0m    |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.8105161786079407[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3398946225643158[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m455.36370849609375[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m30.100000381469727[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m2.4268365450552665e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2714390456676483[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2714390456676483[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |   [0;32;40m0.1159660667181015[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |   [0;32;40m0.1159660667181015[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7275097370147705[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7275097370147705[0m   |
++----------------------------+------------------------+
+[2026-11-14 01:32:00,570][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_86.pt 📦📦📦
+[Epoch 85/100] done in 767.1s
+01:32:00 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:32:00 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=85-step=220074.ckpt
+01:32:00 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=85-step=220074.ckpt saved (206.8 MiB, serialise=0.18s write=0.13s rename=0.6ms)
+01:32:00 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:32:00 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+01:32:01 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.15s write=0.14s rename=1.2ms)
+[Epoch 86/100] step 50/2559 (3.0 it/s)
+[Epoch 86/100] step 100/2559 (3.3 it/s)
+[Epoch 86/100] step 150/2559 (3.4 it/s)
+[Epoch 86/100] step 200/2559 (3.4 it/s)
+[Epoch 86/100] step 250/2559 (3.5 it/s)
+[Epoch 86/100] step 300/2559 (3.5 it/s)
+[Epoch 86/100] step 350/2559 (3.5 it/s)
+[Epoch 86/100] step 400/2559 (3.5 it/s)
+[Epoch 86/100] step 450/2559 (3.5 it/s)
+[Epoch 86/100] step 500/2559 (3.5 it/s)
+[Epoch 86/100] step 550/2559 (3.5 it/s)
+[Epoch 86/100] step 600/2559 (3.5 it/s)
+[Epoch 86/100] step 650/2559 (3.5 it/s)
+[Epoch 86/100] step 700/2559 (3.5 it/s)
+[Epoch 86/100] step 750/2559 (3.5 it/s)
+[Epoch 86/100] step 800/2559 (3.5 it/s)
+[Epoch 86/100] step 850/2559 (3.5 it/s)
+[Epoch 86/100] step 900/2559 (3.6 it/s)
+[Epoch 86/100] step 950/2559 (3.6 it/s)
+[Epoch 86/100] step 1000/2559 (3.6 it/s)
+[Epoch 86/100] step 1050/2559 (3.6 it/s)
+[Epoch 86/100] step 1100/2559 (3.6 it/s)
+[Epoch 86/100] step 1150/2559 (3.6 it/s)
+[Epoch 86/100] step 1200/2559 (3.6 it/s)
+[Epoch 86/100] step 1250/2559 (3.6 it/s)
+[Epoch 86/100] step 1300/2559 (3.6 it/s)
+[Epoch 86/100] step 1350/2559 (3.6 it/s)
+[Epoch 86/100] step 1400/2559 (3.6 it/s)
+[Epoch 86/100] step 1450/2559 (3.6 it/s)
+[Epoch 86/100] step 1500/2559 (3.6 it/s)
+[Epoch 86/100] step 1550/2559 (3.6 it/s)
+[Epoch 86/100] step 1600/2559 (3.6 it/s)
+[Epoch 86/100] step 1650/2559 (3.6 it/s)
+[Epoch 86/100] step 1700/2559 (3.6 it/s)
+[Epoch 86/100] step 1750/2559 (3.6 it/s)
+[Epoch 86/100] step 1800/2559 (3.6 it/s)
+[Epoch 86/100] step 1850/2559 (3.6 it/s)
+[Epoch 86/100] step 1900/2559 (3.6 it/s)
+[Epoch 86/100] step 1950/2559 (3.6 it/s)
+[Epoch 86/100] step 2000/2559 (3.6 it/s)
+[Epoch 86/100] step 2050/2559 (3.6 it/s)
+[Epoch 86/100] step 2100/2559 (3.6 it/s)
+[Epoch 86/100] step 2150/2559 (3.6 it/s)
+[Epoch 86/100] step 2200/2559 (3.6 it/s)
+[Epoch 86/100] step 2250/2559 (3.6 it/s)
+[Epoch 86/100] step 2300/2559 (3.6 it/s)
+[Epoch 86/100] step 2350/2559 (3.6 it/s)
+[Epoch 86/100] step 2400/2559 (3.6 it/s)
+[Epoch 86/100] step 2450/2559 (3.6 it/s)
+[Epoch 86/100] step 2500/2559 (3.6 it/s)
+[Epoch 86/100] step 2550/2559 (3.6 it/s)
+01:44:50 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23238900303840637[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09078744053840637[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.578125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |          [0;32;40m34.5[0m          |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1798416376113892[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.880249559879303[0m    |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m1.0496801137924194[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m457.7219543457031[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m30.299999237060547[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m2.0972886431991355e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27095624804496765[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27095624804496765[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11553116142749786[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11553116142749786[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7269748449325562[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7269748449325562[0m   |
++----------------------------+------------------------+
+[2026-11-14 01:44:50,209][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_87.pt 📦📦📦
+[Epoch 86/100] done in 769.0s
+01:44:50 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:44:50 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=86-step=222633.ckpt
+01:44:50 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=86-step=222633.ckpt saved (206.8 MiB, serialise=0.20s write=0.32s rename=2.9ms)
+01:44:50 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:44:50 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+01:44:51 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.15s write=0.31s rename=17.9ms)
+[Epoch 87/100] step 50/2559 (3.1 it/s)
+[Epoch 87/100] step 100/2559 (3.3 it/s)
+[Epoch 87/100] step 150/2559 (3.4 it/s)
+[Epoch 87/100] step 200/2559 (3.5 it/s)
+[Epoch 87/100] step 250/2559 (3.5 it/s)
+[Epoch 87/100] step 300/2559 (3.5 it/s)
+[Epoch 87/100] step 350/2559 (3.5 it/s)
+[Epoch 87/100] step 400/2559 (3.5 it/s)
+[Epoch 87/100] step 450/2559 (3.5 it/s)
+[Epoch 87/100] step 500/2559 (3.5 it/s)
+[Epoch 87/100] step 550/2559 (3.5 it/s)
+[Epoch 87/100] step 600/2559 (3.5 it/s)
+[Epoch 87/100] step 650/2559 (3.5 it/s)
+[Epoch 87/100] step 700/2559 (3.5 it/s)
+[Epoch 87/100] step 750/2559 (3.6 it/s)
+[Epoch 87/100] step 800/2559 (3.6 it/s)
+[Epoch 87/100] step 850/2559 (3.6 it/s)
+[Epoch 87/100] step 900/2559 (3.6 it/s)
+[Epoch 87/100] step 950/2559 (3.6 it/s)
+[Epoch 87/100] step 1000/2559 (3.6 it/s)
+[Epoch 87/100] step 1050/2559 (3.6 it/s)
+[Epoch 87/100] step 1100/2559 (3.6 it/s)
+[Epoch 87/100] step 1150/2559 (3.6 it/s)
+[Epoch 87/100] step 1200/2559 (3.6 it/s)
+[Epoch 87/100] step 1250/2559 (3.6 it/s)
+[Epoch 87/100] step 1300/2559 (3.6 it/s)
+[Epoch 87/100] step 1350/2559 (3.6 it/s)
+[Epoch 87/100] step 1400/2559 (3.6 it/s)
+[Epoch 87/100] step 1450/2559 (3.6 it/s)
+[Epoch 87/100] step 1500/2559 (3.6 it/s)
+[Epoch 87/100] step 1550/2559 (3.6 it/s)
+[Epoch 87/100] step 1600/2559 (3.6 it/s)
+[Epoch 87/100] step 1650/2559 (3.6 it/s)
+[Epoch 87/100] step 1700/2559 (3.6 it/s)
+[Epoch 87/100] step 1750/2559 (3.6 it/s)
+[Epoch 87/100] step 1800/2559 (3.6 it/s)
+[Epoch 87/100] step 1850/2559 (3.6 it/s)
+[Epoch 87/100] step 1900/2559 (3.6 it/s)
+[Epoch 87/100] step 1950/2559 (3.6 it/s)
+[Epoch 87/100] step 2000/2559 (3.6 it/s)
+[Epoch 87/100] step 2050/2559 (3.6 it/s)
+[Epoch 87/100] step 2100/2559 (3.6 it/s)
+[Epoch 87/100] step 2150/2559 (3.6 it/s)
+[Epoch 87/100] step 2200/2559 (3.6 it/s)
+[Epoch 87/100] step 2250/2559 (3.6 it/s)
+[Epoch 87/100] step 2300/2559 (3.6 it/s)
+[Epoch 87/100] step 2350/2559 (3.6 it/s)
+[Epoch 87/100] step 2400/2559 (3.6 it/s)
+[Epoch 87/100] step 2450/2559 (3.6 it/s)
+[Epoch 87/100] step 2500/2559 (3.6 it/s)
+[Epoch 87/100] step 2550/2559 (3.6 it/s)
+01:57:37 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23777437210083008[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08836030960083008[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.65625[0m         |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m33.20000076293945[0m    |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.5718282461166382[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.15935276448726654[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3004855215549469[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m449.5325927734375[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m29.700000762939453[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.7908016616274836e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27096879482269287[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27096879482269287[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11541484296321869[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11541484296321869[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7283686399459839[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7283686399459839[0m   |
++----------------------------+------------------------+
+[2026-11-14 01:57:37,779][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_88.pt 📦📦📦
+[Epoch 87/100] done in 766.5s
+01:57:37 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:57:37 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=87-step=225192.ckpt
+01:57:38 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=87-step=225192.ckpt saved (206.8 MiB, serialise=0.42s write=0.14s rename=1.6ms)
+01:57:38 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+01:57:38 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+01:57:38 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.12s write=0.25s rename=1.9ms)
+[Epoch 88/100] step 50/2559 (3.0 it/s)
+[Epoch 88/100] step 100/2559 (3.3 it/s)
+[Epoch 88/100] step 150/2559 (3.4 it/s)
+[Epoch 88/100] step 200/2559 (3.4 it/s)
+[Epoch 88/100] step 250/2559 (3.5 it/s)
+[Epoch 88/100] step 300/2559 (3.5 it/s)
+[Epoch 88/100] step 350/2559 (3.5 it/s)
+[Epoch 88/100] step 400/2559 (3.5 it/s)
+[Epoch 88/100] step 450/2559 (3.5 it/s)
+[Epoch 88/100] step 500/2559 (3.5 it/s)
+[Epoch 88/100] step 550/2559 (3.5 it/s)
+[Epoch 88/100] step 600/2559 (3.5 it/s)
+[Epoch 88/100] step 650/2559 (3.5 it/s)
+[Epoch 88/100] step 700/2559 (3.5 it/s)
+[Epoch 88/100] step 750/2559 (3.5 it/s)
+[Epoch 88/100] step 800/2559 (3.5 it/s)
+[Epoch 88/100] step 850/2559 (3.5 it/s)
+[Epoch 88/100] step 900/2559 (3.5 it/s)
+[Epoch 88/100] step 950/2559 (3.5 it/s)
+[Epoch 88/100] step 1000/2559 (3.5 it/s)
+[Epoch 88/100] step 1050/2559 (3.5 it/s)
+[Epoch 88/100] step 1100/2559 (3.5 it/s)
+[Epoch 88/100] step 1150/2559 (3.6 it/s)
+[Epoch 88/100] step 1200/2559 (3.6 it/s)
+[Epoch 88/100] step 1250/2559 (3.6 it/s)
+[Epoch 88/100] step 1300/2559 (3.6 it/s)
+[Epoch 88/100] step 1350/2559 (3.6 it/s)
+[Epoch 88/100] step 1400/2559 (3.6 it/s)
+[Epoch 88/100] step 1450/2559 (3.6 it/s)
+[Epoch 88/100] step 1500/2559 (3.6 it/s)
+[Epoch 88/100] step 1550/2559 (3.6 it/s)
+[Epoch 88/100] step 1600/2559 (3.6 it/s)
+[Epoch 88/100] step 1650/2559 (3.6 it/s)
+[Epoch 88/100] step 1700/2559 (3.6 it/s)
+[Epoch 88/100] step 1750/2559 (3.6 it/s)
+[Epoch 88/100] step 1800/2559 (3.6 it/s)
+[Epoch 88/100] step 1850/2559 (3.6 it/s)
+[Epoch 88/100] step 1900/2559 (3.6 it/s)
+[Epoch 88/100] step 1950/2559 (3.6 it/s)
+[Epoch 88/100] step 2000/2559 (3.6 it/s)
+[Epoch 88/100] step 2050/2559 (3.6 it/s)
+[Epoch 88/100] step 2100/2559 (3.6 it/s)
+[Epoch 88/100] step 2150/2559 (3.6 it/s)
+[Epoch 88/100] step 2200/2559 (3.6 it/s)
+[Epoch 88/100] step 2250/2559 (3.6 it/s)
+[Epoch 88/100] step 2300/2559 (3.6 it/s)
+[Epoch 88/100] step 2350/2559 (3.6 it/s)
+[Epoch 88/100] step 2400/2559 (3.6 it/s)
+[Epoch 88/100] step 2450/2559 (3.6 it/s)
+[Epoch 88/100] step 2500/2559 (3.6 it/s)
+[Epoch 88/100] step 2550/2559 (3.6 it/s)
+02:10:26 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23118068277835846[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.09348537027835846[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.53125[0m         |
+|    [0;34;40mhardware/cpu_percent[0m    |          [0;32;40m34.0[0m          |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.177888035774231[0m    |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.07847486436367035[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.23150333762168884[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m450.2827453613281[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m29.799999237060547[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.5076844874784001e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2707403302192688[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2707403302192688[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11547909677028656[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11547909677028656[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7251296043395996[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7251296043395996[0m   |
++----------------------------+------------------------+
+[2026-11-14 02:10:27,028][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_89.pt 📦📦📦
+[Epoch 88/100] done in 768.3s
+02:10:27 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:10:27 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=88-step=227751.ckpt
+02:10:27 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=88-step=227751.ckpt saved (206.8 MiB, serialise=0.19s write=0.14s rename=1.3ms)
+02:10:27 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:10:27 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+02:10:27 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.24s rename=1.4ms)
+[Epoch 89/100] step 50/2559 (3.1 it/s)
+[Epoch 89/100] step 100/2559 (3.3 it/s)
+[Epoch 89/100] step 150/2559 (3.4 it/s)
+[Epoch 89/100] step 200/2559 (3.5 it/s)
+[Epoch 89/100] step 250/2559 (3.5 it/s)
+[Epoch 89/100] step 300/2559 (3.5 it/s)
+[Epoch 89/100] step 350/2559 (3.5 it/s)
+[Epoch 89/100] step 400/2559 (3.5 it/s)
+[Epoch 89/100] step 450/2559 (3.5 it/s)
+[Epoch 89/100] step 500/2559 (3.5 it/s)
+[Epoch 89/100] step 550/2559 (3.5 it/s)
+[Epoch 89/100] step 600/2559 (3.5 it/s)
+[Epoch 89/100] step 650/2559 (3.6 it/s)
+[Epoch 89/100] step 700/2559 (3.6 it/s)
+[Epoch 89/100] step 750/2559 (3.6 it/s)
+[Epoch 89/100] step 800/2559 (3.6 it/s)
+[Epoch 89/100] step 850/2559 (3.6 it/s)
+[Epoch 89/100] step 900/2559 (3.6 it/s)
+[Epoch 89/100] step 950/2559 (3.6 it/s)
+[Epoch 89/100] step 1000/2559 (3.6 it/s)
+[Epoch 89/100] step 1050/2559 (3.6 it/s)
+[Epoch 89/100] step 1100/2559 (3.6 it/s)
+[Epoch 89/100] step 1150/2559 (3.6 it/s)
+[Epoch 89/100] step 1200/2559 (3.6 it/s)
+[Epoch 89/100] step 1250/2559 (3.6 it/s)
+[Epoch 89/100] step 1300/2559 (3.6 it/s)
+[Epoch 89/100] step 1350/2559 (3.6 it/s)
+[Epoch 89/100] step 1400/2559 (3.6 it/s)
+[Epoch 89/100] step 1450/2559 (3.6 it/s)
+[Epoch 89/100] step 1500/2559 (3.6 it/s)
+[Epoch 89/100] step 1550/2559 (3.6 it/s)
+[Epoch 89/100] step 1600/2559 (3.6 it/s)
+[Epoch 89/100] step 1650/2559 (3.6 it/s)
+[Epoch 89/100] step 1700/2559 (3.6 it/s)
+[Epoch 89/100] step 1750/2559 (3.6 it/s)
+[Epoch 89/100] step 1800/2559 (3.6 it/s)
+[Epoch 89/100] step 1850/2559 (3.6 it/s)
+[Epoch 89/100] step 1900/2559 (3.6 it/s)
+[Epoch 89/100] step 1950/2559 (3.6 it/s)
+[Epoch 89/100] step 2000/2559 (3.6 it/s)
+[Epoch 89/100] step 2050/2559 (3.6 it/s)
+[Epoch 89/100] step 2100/2559 (3.6 it/s)
+[Epoch 89/100] step 2150/2559 (3.6 it/s)
+[Epoch 89/100] step 2200/2559 (3.6 it/s)
+[Epoch 89/100] step 2250/2559 (3.6 it/s)
+[Epoch 89/100] step 2300/2559 (3.6 it/s)
+[Epoch 89/100] step 2350/2559 (3.6 it/s)
+[Epoch 89/100] step 2400/2559 (3.6 it/s)
+[Epoch 89/100] step 2450/2559 (3.6 it/s)
+[Epoch 89/100] step 2500/2559 (3.6 it/s)
+[Epoch 89/100] step 2550/2559 (3.6 it/s)
+02:23:13 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2229912281036377[0m   |
+|       [0;34;40mfit/pred_loss[0m        |   [0;32;40m0.0755302906036377[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.640625[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m35.099998474121094[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1789360046386719[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.5925047397613525[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.40787672996520996[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m458.0414123535156[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m30.299999237060547[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.2482220199672156e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2704947590827942[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2704947590827942[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |   [0;32;40m0.1161140576004982[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |   [0;32;40m0.1161140576004982[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7157511711120605[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7157511711120605[0m   |
++----------------------------+------------------------+
+[2026-11-14 02:23:13,825][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_90.pt 📦📦📦
+[Epoch 89/100] done in 766.1s
+02:23:13 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:23:13 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=89-step=230310.ckpt
+02:23:14 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=89-step=230310.ckpt saved (206.8 MiB, serialise=0.19s write=0.30s rename=14.4ms)
+02:23:14 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:23:14 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+02:23:14 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.15s write=0.30s rename=2.8ms)
+[Epoch 90/100] step 50/2559 (3.0 it/s)
+[Epoch 90/100] step 100/2559 (3.3 it/s)
+[Epoch 90/100] step 150/2559 (3.4 it/s)
+[Epoch 90/100] step 200/2559 (3.4 it/s)
+[Epoch 90/100] step 250/2559 (3.5 it/s)
+[Epoch 90/100] step 300/2559 (3.5 it/s)
+[Epoch 90/100] step 350/2559 (3.5 it/s)
+[Epoch 90/100] step 400/2559 (3.5 it/s)
+[Epoch 90/100] step 450/2559 (3.5 it/s)
+[Epoch 90/100] step 500/2559 (3.5 it/s)
+[Epoch 90/100] step 550/2559 (3.5 it/s)
+[Epoch 90/100] step 600/2559 (3.5 it/s)
+[Epoch 90/100] step 650/2559 (3.5 it/s)
+[Epoch 90/100] step 700/2559 (3.5 it/s)
+[Epoch 90/100] step 750/2559 (3.5 it/s)
+[Epoch 90/100] step 800/2559 (3.5 it/s)
+[Epoch 90/100] step 850/2559 (3.5 it/s)
+[Epoch 90/100] step 900/2559 (3.6 it/s)
+[Epoch 90/100] step 950/2559 (3.6 it/s)
+[Epoch 90/100] step 1000/2559 (3.6 it/s)
+[Epoch 90/100] step 1050/2559 (3.6 it/s)
+[Epoch 90/100] step 1100/2559 (3.6 it/s)
+[Epoch 90/100] step 1150/2559 (3.6 it/s)
+[Epoch 90/100] step 1200/2559 (3.6 it/s)
+[Epoch 90/100] step 1250/2559 (3.6 it/s)
+[Epoch 90/100] step 1300/2559 (3.6 it/s)
+[Epoch 90/100] step 1350/2559 (3.6 it/s)
+[Epoch 90/100] step 1400/2559 (3.6 it/s)
+[Epoch 90/100] step 1450/2559 (3.6 it/s)
+[Epoch 90/100] step 1500/2559 (3.6 it/s)
+[Epoch 90/100] step 1550/2559 (3.6 it/s)
+[Epoch 90/100] step 1600/2559 (3.6 it/s)
+[Epoch 90/100] step 1650/2559 (3.6 it/s)
+[Epoch 90/100] step 1700/2559 (3.6 it/s)
+[Epoch 90/100] step 1750/2559 (3.6 it/s)
+[Epoch 90/100] step 1800/2559 (3.6 it/s)
+[Epoch 90/100] step 1850/2559 (3.6 it/s)
+[Epoch 90/100] step 1900/2559 (3.6 it/s)
+[Epoch 90/100] step 1950/2559 (3.6 it/s)
+[Epoch 90/100] step 2000/2559 (3.6 it/s)
+[Epoch 90/100] step 2050/2559 (3.6 it/s)
+[Epoch 90/100] step 2100/2559 (3.6 it/s)
+[Epoch 90/100] step 2150/2559 (3.6 it/s)
+[Epoch 90/100] step 2200/2559 (3.6 it/s)
+[Epoch 90/100] step 2250/2559 (3.6 it/s)
+[Epoch 90/100] step 2300/2559 (3.6 it/s)
+[Epoch 90/100] step 2350/2559 (3.6 it/s)
+[Epoch 90/100] step 2400/2559 (3.6 it/s)
+[Epoch 90/100] step 2450/2559 (3.6 it/s)
+[Epoch 90/100] step 2500/2559 (3.6 it/s)
+[Epoch 90/100] step 2550/2559 (3.6 it/s)
+02:36:02 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23294007778167725[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08840882778167725[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.6015625[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m33.70000076293945[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.181422472000122[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m1.2108973264694214[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.5783528089523315[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m448.0346984863281[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m29.600000381469727[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.012675625133852e-06[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2708170413970947[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2708170413970947[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11581457406282425[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11581457406282425[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.722289800643921[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.722289800643921[0m   |
++----------------------------+-----------------------+
+[2026-11-14 02:36:02,776][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_91.pt 📦📦📦
+[Epoch 90/100] done in 767.9s
+02:36:02 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:36:02 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=90-step=232869.ckpt
+02:36:03 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=90-step=232869.ckpt saved (206.8 MiB, serialise=0.43s write=0.17s rename=0.6ms)
+02:36:03 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:36:03 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+02:36:03 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.14s rename=1.4ms)
+[Epoch 91/100] step 50/2559 (3.0 it/s)
+[Epoch 91/100] step 100/2559 (3.2 it/s)
+[Epoch 91/100] step 150/2559 (3.3 it/s)
+[Epoch 91/100] step 200/2559 (3.4 it/s)
+[Epoch 91/100] step 250/2559 (3.4 it/s)
+[Epoch 91/100] step 300/2559 (3.5 it/s)
+[Epoch 91/100] step 350/2559 (3.5 it/s)
+[Epoch 91/100] step 400/2559 (3.5 it/s)
+[Epoch 91/100] step 450/2559 (3.5 it/s)
+[Epoch 91/100] step 500/2559 (3.5 it/s)
+[Epoch 91/100] step 550/2559 (3.5 it/s)
+[Epoch 91/100] step 600/2559 (3.5 it/s)
+[Epoch 91/100] step 650/2559 (3.5 it/s)
+[Epoch 91/100] step 700/2559 (3.5 it/s)
+[Epoch 91/100] step 750/2559 (3.5 it/s)
+[Epoch 91/100] step 800/2559 (3.5 it/s)
+[Epoch 91/100] step 850/2559 (3.5 it/s)
+[Epoch 91/100] step 900/2559 (3.5 it/s)
+[Epoch 91/100] step 950/2559 (3.5 it/s)
+[Epoch 91/100] step 1000/2559 (3.5 it/s)
+[Epoch 91/100] step 1050/2559 (3.6 it/s)
+[Epoch 91/100] step 1100/2559 (3.6 it/s)
+[Epoch 91/100] step 1150/2559 (3.6 it/s)
+[Epoch 91/100] step 1200/2559 (3.6 it/s)
+[Epoch 91/100] step 1250/2559 (3.6 it/s)
+[Epoch 91/100] step 1300/2559 (3.6 it/s)
+[Epoch 91/100] step 1350/2559 (3.6 it/s)
+[Epoch 91/100] step 1400/2559 (3.6 it/s)
+[Epoch 91/100] step 1450/2559 (3.6 it/s)
+[Epoch 91/100] step 1500/2559 (3.6 it/s)
+[Epoch 91/100] step 1550/2559 (3.6 it/s)
+[Epoch 91/100] step 1600/2559 (3.6 it/s)
+[Epoch 91/100] step 1650/2559 (3.6 it/s)
+[Epoch 91/100] step 1700/2559 (3.6 it/s)
+[Epoch 91/100] step 1750/2559 (3.6 it/s)
+[Epoch 91/100] step 1800/2559 (3.6 it/s)
+[Epoch 91/100] step 1850/2559 (3.6 it/s)
+[Epoch 91/100] step 1900/2559 (3.6 it/s)
+[Epoch 91/100] step 1950/2559 (3.6 it/s)
+[Epoch 91/100] step 2000/2559 (3.6 it/s)
+[Epoch 91/100] step 2050/2559 (3.6 it/s)
+[Epoch 91/100] step 2100/2559 (3.6 it/s)
+[Epoch 91/100] step 2150/2559 (3.6 it/s)
+[Epoch 91/100] step 2200/2559 (3.6 it/s)
+[Epoch 91/100] step 2250/2559 (3.6 it/s)
+[Epoch 91/100] step 2300/2559 (3.6 it/s)
+[Epoch 91/100] step 2350/2559 (3.6 it/s)
+[Epoch 91/100] step 2400/2559 (3.6 it/s)
+[Epoch 91/100] step 2450/2559 (3.6 it/s)
+[Epoch 91/100] step 2500/2559 (3.6 it/s)
+[Epoch 91/100] step 2550/2559 (3.6 it/s)
+02:48:56 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22533279657363892[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08275466412305832[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5859375[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m26.799999237060547[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.5716103315353394[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.7428451776504517[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.23784498870372772[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m360.9361572265625[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m23.899999618530273[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m8.012824537217966e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27087274193763733[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27087274193763733[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |   [0;32;40m0.1165439561009407[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |   [0;32;40m0.1165439561009407[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7145596742630005[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7145596742630005[0m  |
++----------------------------+-----------------------+
+[2026-11-14 02:48:56,558][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_92.pt 📦📦📦
+[Epoch 91/100] done in 772.9s
+02:48:56 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:48:56 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=91-step=235428.ckpt
+02:48:56 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=91-step=235428.ckpt saved (206.8 MiB, serialise=0.25s write=0.14s rename=28.4ms)
+02:48:57 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+02:48:57 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+02:48:57 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.29s rename=4.0ms)
+[Epoch 92/100] step 50/2559 (3.0 it/s)
+[Epoch 92/100] step 100/2559 (3.3 it/s)
+[Epoch 92/100] step 150/2559 (3.4 it/s)
+[Epoch 92/100] step 200/2559 (3.4 it/s)
+[Epoch 92/100] step 250/2559 (3.5 it/s)
+[Epoch 92/100] step 300/2559 (3.5 it/s)
+[Epoch 92/100] step 350/2559 (3.5 it/s)
+[Epoch 92/100] step 400/2559 (3.5 it/s)
+[Epoch 92/100] step 450/2559 (3.5 it/s)
+[Epoch 92/100] step 500/2559 (3.5 it/s)
+[Epoch 92/100] step 550/2559 (3.5 it/s)
+[Epoch 92/100] step 600/2559 (3.5 it/s)
+[Epoch 92/100] step 650/2559 (3.5 it/s)
+[Epoch 92/100] step 700/2559 (3.5 it/s)
+[Epoch 92/100] step 750/2559 (3.5 it/s)
+[Epoch 92/100] step 800/2559 (3.5 it/s)
+[Epoch 92/100] step 850/2559 (3.5 it/s)
+[Epoch 92/100] step 900/2559 (3.5 it/s)
+[Epoch 92/100] step 950/2559 (3.5 it/s)
+[Epoch 92/100] step 1000/2559 (3.5 it/s)
+[Epoch 92/100] step 1050/2559 (3.6 it/s)
+[Epoch 92/100] step 1100/2559 (3.6 it/s)
+[Epoch 92/100] step 1150/2559 (3.6 it/s)
+[Epoch 92/100] step 1200/2559 (3.6 it/s)
+[Epoch 92/100] step 1250/2559 (3.6 it/s)
+[Epoch 92/100] step 1300/2559 (3.6 it/s)
+[Epoch 92/100] step 1350/2559 (3.6 it/s)
+[Epoch 92/100] step 1400/2559 (3.6 it/s)
+[Epoch 92/100] step 1450/2559 (3.6 it/s)
+[Epoch 92/100] step 1500/2559 (3.6 it/s)
+[Epoch 92/100] step 1550/2559 (3.6 it/s)
+[Epoch 92/100] step 1600/2559 (3.6 it/s)
+[Epoch 92/100] step 1650/2559 (3.6 it/s)
+[Epoch 92/100] step 1700/2559 (3.6 it/s)
+[Epoch 92/100] step 1750/2559 (3.6 it/s)
+[Epoch 92/100] step 1800/2559 (3.6 it/s)
+[Epoch 92/100] step 1850/2559 (3.6 it/s)
+[Epoch 92/100] step 1900/2559 (3.6 it/s)
+[Epoch 92/100] step 1950/2559 (3.6 it/s)
+[Epoch 92/100] step 2000/2559 (3.6 it/s)
+[Epoch 92/100] step 2050/2559 (3.6 it/s)
+[Epoch 92/100] step 2100/2559 (3.6 it/s)
+[Epoch 92/100] step 2150/2559 (3.6 it/s)
+[Epoch 92/100] step 2200/2559 (3.6 it/s)
+[Epoch 92/100] step 2250/2559 (3.6 it/s)
+[Epoch 92/100] step 2300/2559 (3.6 it/s)
+[Epoch 92/100] step 2350/2559 (3.6 it/s)
+[Epoch 92/100] step 2400/2559 (3.6 it/s)
+[Epoch 92/100] step 2450/2559 (3.6 it/s)
+[Epoch 92/100] step 2500/2559 (3.6 it/s)
+[Epoch 92/100] step 2550/2559 (3.6 it/s)
+03:01:47 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2248544692993164[0m  |
+|       [0;34;40mfit/pred_loss[0m        |   [0;32;40m0.0871591567993164[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.53125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m30.100000381469727[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.574853777885437[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m0.7371532320976257[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.2597893476486206[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m363.1390075683594[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m24.0[0m         |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m6.142553274912643e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2702956199645996[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2702956199645996[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11600138992071152[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11600138992071152[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7143398523330688[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7143398523330688[0m  |
++----------------------------+-----------------------+
+[2026-11-14 03:01:48,132][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_93.pt 📦📦📦
+[Epoch 92/100] done in 770.7s
+03:01:48 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:01:48 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=92-step=237987.ckpt
+03:01:48 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=92-step=237987.ckpt saved (206.8 MiB, serialise=0.18s write=0.14s rename=2.3ms)
+03:01:48 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:01:48 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+03:01:48 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.20s rename=1.2ms)
+[Epoch 93/100] step 50/2559 (3.0 it/s)
+[Epoch 93/100] step 100/2559 (3.3 it/s)
+[Epoch 93/100] step 150/2559 (3.4 it/s)
+[Epoch 93/100] step 200/2559 (3.4 it/s)
+[Epoch 93/100] step 250/2559 (3.4 it/s)
+[Epoch 93/100] step 300/2559 (3.5 it/s)
+[Epoch 93/100] step 350/2559 (3.5 it/s)
+[Epoch 93/100] step 400/2559 (3.5 it/s)
+[Epoch 93/100] step 450/2559 (3.5 it/s)
+[Epoch 93/100] step 500/2559 (3.5 it/s)
+[Epoch 93/100] step 550/2559 (3.5 it/s)
+[Epoch 93/100] step 600/2559 (3.5 it/s)
+[Epoch 93/100] step 650/2559 (3.5 it/s)
+[Epoch 93/100] step 700/2559 (3.5 it/s)
+[Epoch 93/100] step 750/2559 (3.5 it/s)
+[Epoch 93/100] step 800/2559 (3.5 it/s)
+[Epoch 93/100] step 850/2559 (3.5 it/s)
+[Epoch 93/100] step 900/2559 (3.5 it/s)
+[Epoch 93/100] step 950/2559 (3.5 it/s)
+[Epoch 93/100] step 1000/2559 (3.5 it/s)
+[Epoch 93/100] step 1050/2559 (3.6 it/s)
+[Epoch 93/100] step 1100/2559 (3.6 it/s)
+[Epoch 93/100] step 1150/2559 (3.6 it/s)
+[Epoch 93/100] step 1200/2559 (3.6 it/s)
+[Epoch 93/100] step 1250/2559 (3.6 it/s)
+[Epoch 93/100] step 1300/2559 (3.6 it/s)
+[Epoch 93/100] step 1350/2559 (3.6 it/s)
+[Epoch 93/100] step 1400/2559 (3.6 it/s)
+[Epoch 93/100] step 1450/2559 (3.6 it/s)
+[Epoch 93/100] step 1500/2559 (3.6 it/s)
+[Epoch 93/100] step 1550/2559 (3.6 it/s)
+[Epoch 93/100] step 1600/2559 (3.6 it/s)
+[Epoch 93/100] step 1650/2559 (3.6 it/s)
+[Epoch 93/100] step 1700/2559 (3.6 it/s)
+[Epoch 93/100] step 1750/2559 (3.6 it/s)
+[Epoch 93/100] step 1800/2559 (3.6 it/s)
+[Epoch 93/100] step 1850/2559 (3.6 it/s)
+[Epoch 93/100] step 1900/2559 (3.6 it/s)
+[Epoch 93/100] step 1950/2559 (3.6 it/s)
+[Epoch 93/100] step 2000/2559 (3.6 it/s)
+[Epoch 93/100] step 2050/2559 (3.6 it/s)
+[Epoch 93/100] step 2100/2559 (3.6 it/s)
+[Epoch 93/100] step 2150/2559 (3.6 it/s)
+[Epoch 93/100] step 2200/2559 (3.6 it/s)
+[Epoch 93/100] step 2250/2559 (3.6 it/s)
+[Epoch 93/100] step 2300/2559 (3.6 it/s)
+[Epoch 93/100] step 2350/2559 (3.6 it/s)
+[Epoch 93/100] step 2400/2559 (3.6 it/s)
+[Epoch 93/100] step 2450/2559 (3.6 it/s)
+[Epoch 93/100] step 2500/2559 (3.6 it/s)
+[Epoch 93/100] step 2550/2559 (3.6 it/s)
+03:14:38 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2386258989572525[0m   |
+|       [0;34;40mfit/pred_loss[0m        |   [0;32;40m0.0843290239572525[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.7109375[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m29.799999237060547[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1805901527404785[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m0.12487377971410751[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.3064306676387787[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m364.9868469238281[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m24.100000381469727[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m4.5178256868894096e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.27026668190956116[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.27026668190956116[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11580078303813934[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11580078303813934[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7159608602523804[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7159608602523804[0m   |
++----------------------------+------------------------+
+[2026-11-14 03:14:38,309][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_94.pt 📦📦📦
+[Epoch 93/100] done in 769.5s
+03:14:38 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:14:38 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=93-step=240546.ckpt
+03:14:39 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=93-step=240546.ckpt saved (206.8 MiB, serialise=0.43s write=0.31s rename=2.0ms)
+03:14:39 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:14:39 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+03:14:39 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.30s rename=5.3ms)
+[Epoch 94/100] step 50/2559 (3.0 it/s)
+[Epoch 94/100] step 100/2559 (3.3 it/s)
+[Epoch 94/100] step 150/2559 (3.4 it/s)
+[Epoch 94/100] step 200/2559 (3.4 it/s)
+[Epoch 94/100] step 250/2559 (3.5 it/s)
+[Epoch 94/100] step 300/2559 (3.5 it/s)
+[Epoch 94/100] step 350/2559 (3.5 it/s)
+[Epoch 94/100] step 400/2559 (3.5 it/s)
+[Epoch 94/100] step 450/2559 (3.5 it/s)
+[Epoch 94/100] step 500/2559 (3.5 it/s)
+[Epoch 94/100] step 550/2559 (3.5 it/s)
+[Epoch 94/100] step 600/2559 (3.5 it/s)
+[Epoch 94/100] step 650/2559 (3.5 it/s)
+[Epoch 94/100] step 700/2559 (3.5 it/s)
+[Epoch 94/100] step 750/2559 (3.5 it/s)
+[Epoch 94/100] step 800/2559 (3.5 it/s)
+[Epoch 94/100] step 850/2559 (3.5 it/s)
+[Epoch 94/100] step 900/2559 (3.6 it/s)
+[Epoch 94/100] step 950/2559 (3.6 it/s)
+[Epoch 94/100] step 1000/2559 (3.6 it/s)
+[Epoch 94/100] step 1050/2559 (3.6 it/s)
+[Epoch 94/100] step 1100/2559 (3.6 it/s)
+[Epoch 94/100] step 1150/2559 (3.6 it/s)
+[Epoch 94/100] step 1200/2559 (3.6 it/s)
+[Epoch 94/100] step 1250/2559 (3.6 it/s)
+[Epoch 94/100] step 1300/2559 (3.6 it/s)
+[Epoch 94/100] step 1350/2559 (3.6 it/s)
+[Epoch 94/100] step 1400/2559 (3.6 it/s)
+[Epoch 94/100] step 1450/2559 (3.6 it/s)
+[Epoch 94/100] step 1500/2559 (3.6 it/s)
+[Epoch 94/100] step 1550/2559 (3.6 it/s)
+[Epoch 94/100] step 1600/2559 (3.6 it/s)
+[Epoch 94/100] step 1650/2559 (3.6 it/s)
+[Epoch 94/100] step 1700/2559 (3.6 it/s)
+[Epoch 94/100] step 1750/2559 (3.6 it/s)
+[Epoch 94/100] step 1800/2559 (3.6 it/s)
+[Epoch 94/100] step 1850/2559 (3.6 it/s)
+[Epoch 94/100] step 1900/2559 (3.6 it/s)
+[Epoch 94/100] step 1950/2559 (3.6 it/s)
+[Epoch 94/100] step 2000/2559 (3.6 it/s)
+[Epoch 94/100] step 2050/2559 (3.6 it/s)
+[Epoch 94/100] step 2100/2559 (3.6 it/s)
+[Epoch 94/100] step 2150/2559 (3.6 it/s)
+[Epoch 94/100] step 2200/2559 (3.6 it/s)
+[Epoch 94/100] step 2250/2559 (3.6 it/s)
+[Epoch 94/100] step 2300/2559 (3.6 it/s)
+[Epoch 94/100] step 2350/2559 (3.6 it/s)
+[Epoch 94/100] step 2400/2559 (3.6 it/s)
+[Epoch 94/100] step 2450/2559 (3.6 it/s)
+[Epoch 94/100] step 2500/2559 (3.6 it/s)
+[Epoch 94/100] step 2550/2559 (3.6 it/s)
+03:27:39 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |   [0;32;40m0.2278711199760437[0m  |
+|       [0;34;40mfit/pred_loss[0m        |   [0;32;40m0.0882226750254631[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5546875[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m24.399999618530273[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1824281215667725[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m223.28382873535156[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.7850252389907837[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m335.6187438964844[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m22.200000762939453[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m3.140277726743079e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2707569897174835[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2707569897174835[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |   [0;32;40m0.1163637563586235[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |   [0;32;40m0.1163637563586235[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7152913808822632[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7152913808822632[0m  |
++----------------------------+-----------------------+
+[2026-11-14 03:27:39,446][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_95.pt 📦📦📦
+[Epoch 94/100] done in 779.9s
+03:27:39 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:27:39 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=94-step=243105.ckpt
+03:27:39 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=94-step=243105.ckpt saved (206.8 MiB, serialise=0.21s write=0.30s rename=0.6ms)
+03:27:39 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:27:39 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+03:27:40 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.13s write=0.31s rename=18.2ms)
+[Epoch 95/100] step 50/2559 (2.8 it/s)
+[Epoch 95/100] step 100/2559 (3.1 it/s)
+[Epoch 95/100] step 150/2559 (3.2 it/s)
+[Epoch 95/100] step 200/2559 (3.2 it/s)
+[Epoch 95/100] step 250/2559 (3.2 it/s)
+[Epoch 95/100] step 300/2559 (3.2 it/s)
+[Epoch 95/100] step 350/2559 (3.2 it/s)
+[Epoch 95/100] step 400/2559 (3.3 it/s)
+[Epoch 95/100] step 450/2559 (3.3 it/s)
+[Epoch 95/100] step 500/2559 (3.3 it/s)
+[Epoch 95/100] step 550/2559 (3.3 it/s)
+[Epoch 95/100] step 600/2559 (3.3 it/s)
+[Epoch 95/100] step 650/2559 (3.3 it/s)
+[Epoch 95/100] step 700/2559 (3.3 it/s)
+[Epoch 95/100] step 750/2559 (3.3 it/s)
+[Epoch 95/100] step 800/2559 (3.3 it/s)
+[Epoch 95/100] step 850/2559 (3.3 it/s)
+[Epoch 95/100] step 900/2559 (3.3 it/s)
+[Epoch 95/100] step 950/2559 (3.3 it/s)
+[Epoch 95/100] step 1000/2559 (3.3 it/s)
+[Epoch 95/100] step 1050/2559 (3.3 it/s)
+[Epoch 95/100] step 1100/2559 (3.3 it/s)
+[Epoch 95/100] step 1150/2559 (3.3 it/s)
+[Epoch 95/100] step 1200/2559 (3.3 it/s)
+[Epoch 95/100] step 1250/2559 (3.3 it/s)
+[Epoch 95/100] step 1300/2559 (3.3 it/s)
+[Epoch 95/100] step 1350/2559 (3.3 it/s)
+[Epoch 95/100] step 1400/2559 (3.3 it/s)
+[Epoch 95/100] step 1450/2559 (3.3 it/s)
+[Epoch 95/100] step 1500/2559 (3.3 it/s)
+[Epoch 95/100] step 1550/2559 (3.3 it/s)
+[Epoch 95/100] step 1600/2559 (3.3 it/s)
+[Epoch 95/100] step 1650/2559 (3.3 it/s)
+[Epoch 95/100] step 1700/2559 (3.4 it/s)
+[Epoch 95/100] step 1750/2559 (3.4 it/s)
+[Epoch 95/100] step 1800/2559 (3.4 it/s)
+[Epoch 95/100] step 1850/2559 (3.4 it/s)
+[Epoch 95/100] step 1900/2559 (3.4 it/s)
+[Epoch 95/100] step 1950/2559 (3.4 it/s)
+[Epoch 95/100] step 2000/2559 (3.4 it/s)
+[Epoch 95/100] step 2050/2559 (3.4 it/s)
+[Epoch 95/100] step 2100/2559 (3.4 it/s)
+[Epoch 95/100] step 2150/2559 (3.4 it/s)
+[Epoch 95/100] step 2200/2559 (3.4 it/s)
+[Epoch 95/100] step 2250/2559 (3.4 it/s)
+[Epoch 95/100] step 2300/2559 (3.4 it/s)
+[Epoch 95/100] step 2350/2559 (3.4 it/s)
+[Epoch 95/100] step 2400/2559 (3.4 it/s)
+[Epoch 95/100] step 2450/2559 (3.4 it/s)
+[Epoch 95/100] step 2500/2559 (3.4 it/s)
+[Epoch 95/100] step 2550/2559 (3.4 it/s)
+03:41:19 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22164307534694672[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08297120034694672[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.5390625[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m20.700000762939453[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.573058009147644[0m    |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m50.29926300048828[0m    |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.7794920802116394[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m276.9007873535156[0m    |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m18.299999237060547[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m2.0112968002194975e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2700442671775818[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2700442671775818[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11501014977693558[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11501014977693558[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7230287790298462[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7230287790298462[0m   |
++----------------------------+------------------------+
+[2026-11-14 03:41:19,752][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_96.pt 📦📦📦
+[Epoch 95/100] done in 819.3s
+03:41:19 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:41:19 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=95-step=245664.ckpt
+03:41:20 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=95-step=245664.ckpt saved (206.8 MiB, serialise=0.25s write=0.33s rename=0.6ms)
+03:41:20 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:41:20 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+03:41:20 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.12s write=0.35s rename=2.9ms)
+[Epoch 96/100] step 50/2559 (2.8 it/s)
+[Epoch 96/100] step 100/2559 (3.0 it/s)
+[Epoch 96/100] step 150/2559 (3.1 it/s)
+[Epoch 96/100] step 200/2559 (3.1 it/s)
+[Epoch 96/100] step 250/2559 (3.2 it/s)
+[Epoch 96/100] step 300/2559 (3.2 it/s)
+[Epoch 96/100] step 350/2559 (3.2 it/s)
+[Epoch 96/100] step 400/2559 (3.3 it/s)
+[Epoch 96/100] step 450/2559 (3.3 it/s)
+[Epoch 96/100] step 500/2559 (3.3 it/s)
+[Epoch 96/100] step 550/2559 (3.3 it/s)
+[Epoch 96/100] step 600/2559 (3.3 it/s)
+[Epoch 96/100] step 650/2559 (3.3 it/s)
+[Epoch 96/100] step 700/2559 (3.3 it/s)
+[Epoch 96/100] step 750/2559 (3.3 it/s)
+[Epoch 96/100] step 800/2559 (3.3 it/s)
+[Epoch 96/100] step 850/2559 (3.3 it/s)
+[Epoch 96/100] step 900/2559 (3.3 it/s)
+[Epoch 96/100] step 950/2559 (3.3 it/s)
+[Epoch 96/100] step 1000/2559 (3.4 it/s)
+[Epoch 96/100] step 1050/2559 (3.4 it/s)
+[Epoch 96/100] step 1100/2559 (3.4 it/s)
+[Epoch 96/100] step 1150/2559 (3.4 it/s)
+[Epoch 96/100] step 1200/2559 (3.4 it/s)
+[Epoch 96/100] step 1250/2559 (3.4 it/s)
+[Epoch 96/100] step 1300/2559 (3.4 it/s)
+[Epoch 96/100] step 1350/2559 (3.4 it/s)
+[Epoch 96/100] step 1400/2559 (3.4 it/s)
+[Epoch 96/100] step 1450/2559 (3.4 it/s)
+[Epoch 96/100] step 1500/2559 (3.4 it/s)
+[Epoch 96/100] step 1550/2559 (3.4 it/s)
+[Epoch 96/100] step 1600/2559 (3.4 it/s)
+[Epoch 96/100] step 1650/2559 (3.4 it/s)
+[Epoch 96/100] step 1700/2559 (3.4 it/s)
+[Epoch 96/100] step 1750/2559 (3.4 it/s)
+[Epoch 96/100] step 1800/2559 (3.4 it/s)
+[Epoch 96/100] step 1850/2559 (3.4 it/s)
+[Epoch 96/100] step 1900/2559 (3.4 it/s)
+[Epoch 96/100] step 1950/2559 (3.4 it/s)
+[Epoch 96/100] step 2000/2559 (3.4 it/s)
+[Epoch 96/100] step 2050/2559 (3.4 it/s)
+[Epoch 96/100] step 2100/2559 (3.4 it/s)
+[Epoch 96/100] step 2150/2559 (3.4 it/s)
+[Epoch 96/100] step 2200/2559 (3.4 it/s)
+[Epoch 96/100] step 2250/2559 (3.4 it/s)
+[Epoch 96/100] step 2300/2559 (3.4 it/s)
+[Epoch 96/100] step 2350/2559 (3.4 it/s)
+[Epoch 96/100] step 2400/2559 (3.4 it/s)
+[Epoch 96/100] step 2450/2559 (3.4 it/s)
+[Epoch 96/100] step 2500/2559 (3.4 it/s)
+[Epoch 96/100] step 2550/2559 (3.4 it/s)
+03:54:50 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22554422914981842[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08394266664981842[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.578125[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m22.899999618530273[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1800220012664795[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m45.00628662109375[0m    |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.4591107666492462[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m279.33343505859375[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |          [0;32;40m18.5[0m          |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.1320193493702391e-07[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2705756425857544[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2705756425857544[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11578244715929031[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11578244715929031[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7199691534042358[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7199691534042358[0m   |
++----------------------------+------------------------+
+[2026-11-14 03:54:51,188][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_97.pt 📦📦📦
+[Epoch 96/100] done in 810.3s
+03:54:51 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:54:51 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=96-step=248223.ckpt
+03:54:51 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=96-step=248223.ckpt saved (206.8 MiB, serialise=0.25s write=0.14s rename=0.6ms)
+03:54:51 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+03:54:51 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+03:54:51 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.12s write=0.15s rename=8.4ms)
+[Epoch 97/100] step 50/2559 (2.8 it/s)
+[Epoch 97/100] step 100/2559 (3.0 it/s)
+[Epoch 97/100] step 150/2559 (3.1 it/s)
+[Epoch 97/100] step 200/2559 (3.2 it/s)
+[Epoch 97/100] step 250/2559 (3.2 it/s)
+[Epoch 97/100] step 300/2559 (3.3 it/s)
+[Epoch 97/100] step 350/2559 (3.3 it/s)
+[Epoch 97/100] step 400/2559 (3.3 it/s)
+[Epoch 97/100] step 450/2559 (3.3 it/s)
+[Epoch 97/100] step 500/2559 (3.3 it/s)
+[Epoch 97/100] step 550/2559 (3.3 it/s)
+[Epoch 97/100] step 600/2559 (3.3 it/s)
+[Epoch 97/100] step 650/2559 (3.3 it/s)
+[Epoch 97/100] step 700/2559 (3.4 it/s)
+[Epoch 97/100] step 750/2559 (3.4 it/s)
+[Epoch 97/100] step 800/2559 (3.4 it/s)
+[Epoch 97/100] step 850/2559 (3.4 it/s)
+[Epoch 97/100] step 900/2559 (3.4 it/s)
+[Epoch 97/100] step 950/2559 (3.4 it/s)
+[Epoch 97/100] step 1000/2559 (3.4 it/s)
+[Epoch 97/100] step 1050/2559 (3.4 it/s)
+[Epoch 97/100] step 1100/2559 (3.4 it/s)
+[Epoch 97/100] step 1150/2559 (3.4 it/s)
+[Epoch 97/100] step 1200/2559 (3.4 it/s)
+[Epoch 97/100] step 1250/2559 (3.4 it/s)
+[Epoch 97/100] step 1300/2559 (3.4 it/s)
+[Epoch 97/100] step 1350/2559 (3.4 it/s)
+[Epoch 97/100] step 1400/2559 (3.4 it/s)
+[Epoch 97/100] step 1450/2559 (3.4 it/s)
+[Epoch 97/100] step 1500/2559 (3.4 it/s)
+[Epoch 97/100] step 1550/2559 (3.4 it/s)
+[Epoch 97/100] step 1600/2559 (3.4 it/s)
+[Epoch 97/100] step 1650/2559 (3.4 it/s)
+[Epoch 97/100] step 1700/2559 (3.4 it/s)
+[Epoch 97/100] step 1750/2559 (3.4 it/s)
+[Epoch 97/100] step 1800/2559 (3.4 it/s)
+[Epoch 97/100] step 1850/2559 (3.4 it/s)
+[Epoch 97/100] step 1900/2559 (3.4 it/s)
+[Epoch 97/100] step 1950/2559 (3.4 it/s)
+[Epoch 97/100] step 2000/2559 (3.4 it/s)
+[Epoch 97/100] step 2050/2559 (3.4 it/s)
+[Epoch 97/100] step 2100/2559 (3.4 it/s)
+[Epoch 97/100] step 2150/2559 (3.4 it/s)
+[Epoch 97/100] step 2200/2559 (3.4 it/s)
+[Epoch 97/100] step 2250/2559 (3.4 it/s)
+[Epoch 97/100] step 2300/2559 (3.4 it/s)
+[Epoch 97/100] step 2350/2559 (3.4 it/s)
+[Epoch 97/100] step 2400/2559 (3.4 it/s)
+[Epoch 97/100] step 2450/2559 (3.4 it/s)
+[Epoch 97/100] step 2500/2559 (3.4 it/s)
+[Epoch 97/100] step 2550/2559 (3.4 it/s)
+04:08:20 | INFO  | trainer_inf~| \n+----------------------------+-----------------------+
+|           Metric           |         Value         |
++----------------------------+-----------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.23396819829940796[0m  |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.08553069084882736[0m  |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.6484375[0m       |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m23.100000381469727[0m  |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m          |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1802195310592651[0m  |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |   [0;32;40m47.14179611206055[0m   |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |   [0;32;40m0.4529650807380676[0m  |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m282.9531555175781[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m18.700000762939453[0m  |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m5.033308880797449e-08[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2709738612174988[0m  |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2709738612174988[0m  |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11674071103334427[0m  |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11674071103334427[0m  |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7135807275772095[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7135807275772095[0m  |
++----------------------------+-----------------------+
+[2026-11-14 04:08:20,700][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_98.pt 📦📦📦
+[Epoch 97/100] done in 808.8s
+04:08:20 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:08:20 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=97-step=250782.ckpt
+04:08:21 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=97-step=250782.ckpt saved (206.8 MiB, serialise=0.23s write=0.27s rename=0.6ms)
+04:08:21 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:08:21 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+04:08:21 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.14s write=0.30s rename=2.1ms)
+[Epoch 98/100] step 50/2559 (2.9 it/s)
+[Epoch 98/100] step 100/2559 (3.1 it/s)
+[Epoch 98/100] step 150/2559 (3.2 it/s)
+[Epoch 98/100] step 200/2559 (3.3 it/s)
+[Epoch 98/100] step 250/2559 (3.3 it/s)
+[Epoch 98/100] step 300/2559 (3.3 it/s)
+[Epoch 98/100] step 350/2559 (3.3 it/s)
+[Epoch 98/100] step 400/2559 (3.4 it/s)
+[Epoch 98/100] step 450/2559 (3.4 it/s)
+[Epoch 98/100] step 500/2559 (3.4 it/s)
+[Epoch 98/100] step 550/2559 (3.4 it/s)
+[Epoch 98/100] step 600/2559 (3.4 it/s)
+[Epoch 98/100] step 650/2559 (3.4 it/s)
+[Epoch 98/100] step 700/2559 (3.4 it/s)
+[Epoch 98/100] step 750/2559 (3.4 it/s)
+[Epoch 98/100] step 800/2559 (3.4 it/s)
+[Epoch 98/100] step 850/2559 (3.4 it/s)
+[Epoch 98/100] step 900/2559 (3.4 it/s)
+[Epoch 98/100] step 950/2559 (3.4 it/s)
+[Epoch 98/100] step 1000/2559 (3.4 it/s)
+[Epoch 98/100] step 1050/2559 (3.4 it/s)
+[Epoch 98/100] step 1100/2559 (3.4 it/s)
+[Epoch 98/100] step 1150/2559 (3.4 it/s)
+[Epoch 98/100] step 1200/2559 (3.4 it/s)
+[Epoch 98/100] step 1250/2559 (3.4 it/s)
+[Epoch 98/100] step 1300/2559 (3.4 it/s)
+[Epoch 98/100] step 1350/2559 (3.4 it/s)
+[Epoch 98/100] step 1400/2559 (3.4 it/s)
+[Epoch 98/100] step 1450/2559 (3.4 it/s)
+[Epoch 98/100] step 1500/2559 (3.4 it/s)
+[Epoch 98/100] step 1550/2559 (3.4 it/s)
+[Epoch 98/100] step 1600/2559 (3.4 it/s)
+[Epoch 98/100] step 1650/2559 (3.4 it/s)
+[Epoch 98/100] step 1700/2559 (3.4 it/s)
+[Epoch 98/100] step 1750/2559 (3.4 it/s)
+[Epoch 98/100] step 1800/2559 (3.4 it/s)
+[Epoch 98/100] step 1850/2559 (3.4 it/s)
+[Epoch 98/100] step 1900/2559 (3.4 it/s)
+[Epoch 98/100] step 1950/2559 (3.4 it/s)
+[Epoch 98/100] step 2000/2559 (3.4 it/s)
+[Epoch 98/100] step 2050/2559 (3.4 it/s)
+[Epoch 98/100] step 2100/2559 (3.4 it/s)
+[Epoch 98/100] step 2150/2559 (3.4 it/s)
+[Epoch 98/100] step 2200/2559 (3.4 it/s)
+[Epoch 98/100] step 2250/2559 (3.4 it/s)
+[Epoch 98/100] step 2300/2559 (3.4 it/s)
+[Epoch 98/100] step 2350/2559 (3.4 it/s)
+[Epoch 98/100] step 2400/2559 (3.4 it/s)
+[Epoch 98/100] step 2450/2559 (3.4 it/s)
+[Epoch 98/100] step 2500/2559 (3.4 it/s)
+[Epoch 98/100] step 2550/2559 (3.4 it/s)
+04:22:01 | INFO  | trainer_inf~| \n+----------------------------+------------------------+
+|           Metric           |         Value          |
++----------------------------+------------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.22103220224380493[0m   |
+|       [0;34;40mfit/pred_loss[0m        |  [0;32;40m0.06966500729322433[0m   |
+|      [0;34;40mfit/sigreg_loss[0m       |       [0;32;40m1.6796875[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |   [0;32;40m21.700000762939453[0m   |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |          [0;32;40m0.0[0m           |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |   [0;32;40m1.1811378002166748[0m   |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |    [0;32;40m50.7743034362793[0m    |
+|   [0;34;40mhardware/net_sent_mb_s[0m   |  [0;32;40m0.46934232115745544[0m   |
+|    [0;34;40mhardware/ram_used_gb[0m    |   [0;32;40m278.07489013671875[0m   |
+|   [0;34;40mhardware/ram_used_pct[0m    |   [0;32;40m18.399999618530273[0m   |
+|    [0;34;40mhparams/lr_model_opt[0m    | [0;32;40m1.2586440334416693e-08[0m |
+|       [0;34;40mvalidate/loss[0m        |   [0;32;40m0.2704523801803589[0m   |
+|    [0;34;40mvalidate/loss_epoch[0m     |   [0;32;40m0.2704523801803589[0m   |
+|     [0;34;40mvalidate/pred_loss[0m     |  [0;32;40m0.11607233434915543[0m   |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  |  [0;32;40m0.11607233434915543[0m   |
+|    [0;34;40mvalidate/sigreg_loss[0m    |   [0;32;40m1.7153289318084717[0m   |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |   [0;32;40m1.7153289318084717[0m   |
++----------------------------+------------------------+
+[2026-11-14 04:22:01,761][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_99.pt 📦📦📦
+[Epoch 98/100] done in 820.0s
+04:22:01 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:22:01 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=98-step=253341.ckpt
+04:22:02 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=98-step=253341.ckpt saved (206.8 MiB, serialise=0.44s write=0.15s rename=0.6ms)
+04:22:02 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:22:02 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+04:22:02 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.28s write=0.21s rename=31.9ms)
+[Epoch 99/100] step 50/2559 (2.8 it/s)
+[Epoch 99/100] step 100/2559 (3.0 it/s)
+[Epoch 99/100] step 150/2559 (3.2 it/s)
+[Epoch 99/100] step 200/2559 (3.2 it/s)
+[Epoch 99/100] step 250/2559 (3.2 it/s)
+[Epoch 99/100] step 300/2559 (3.3 it/s)
+[Epoch 99/100] step 350/2559 (3.3 it/s)
+[Epoch 99/100] step 400/2559 (3.3 it/s)
+[Epoch 99/100] step 450/2559 (3.3 it/s)
+[Epoch 99/100] step 500/2559 (3.3 it/s)
+[Epoch 99/100] step 550/2559 (3.3 it/s)
+[Epoch 99/100] step 600/2559 (3.3 it/s)
+[Epoch 99/100] step 650/2559 (3.3 it/s)
+[Epoch 99/100] step 700/2559 (3.3 it/s)
+[Epoch 99/100] step 750/2559 (3.4 it/s)
+[Epoch 99/100] step 800/2559 (3.4 it/s)
+[Epoch 99/100] step 850/2559 (3.4 it/s)
+[Epoch 99/100] step 900/2559 (3.4 it/s)
+[Epoch 99/100] step 950/2559 (3.4 it/s)
+[Epoch 99/100] step 1000/2559 (3.4 it/s)
+[Epoch 99/100] step 1050/2559 (3.4 it/s)
+[Epoch 99/100] step 1100/2559 (3.4 it/s)
+[Epoch 99/100] step 1150/2559 (3.4 it/s)
+[Epoch 99/100] step 1200/2559 (3.4 it/s)
+[Epoch 99/100] step 1250/2559 (3.4 it/s)
+[Epoch 99/100] step 1300/2559 (3.4 it/s)
+[Epoch 99/100] step 1350/2559 (3.4 it/s)
+[Epoch 99/100] step 1400/2559 (3.4 it/s)
+[Epoch 99/100] step 1450/2559 (3.4 it/s)
+[Epoch 99/100] step 1500/2559 (3.4 it/s)
+[Epoch 99/100] step 1550/2559 (3.4 it/s)
+[Epoch 99/100] step 1600/2559 (3.4 it/s)
+[Epoch 99/100] step 1650/2559 (3.4 it/s)
+[Epoch 99/100] step 1700/2559 (3.4 it/s)
+[Epoch 99/100] step 1750/2559 (3.4 it/s)
+[Epoch 99/100] step 1800/2559 (3.4 it/s)
+[Epoch 99/100] step 1850/2559 (3.4 it/s)
+[Epoch 99/100] step 1900/2559 (3.4 it/s)
+[Epoch 99/100] step 1950/2559 (3.4 it/s)
+[Epoch 99/100] step 2000/2559 (3.4 it/s)
+[Epoch 99/100] step 2050/2559 (3.4 it/s)
+[Epoch 99/100] step 2100/2559 (3.4 it/s)
+[Epoch 99/100] step 2150/2559 (3.4 it/s)
+[Epoch 99/100] step 2200/2559 (3.4 it/s)
+[Epoch 99/100] step 2250/2559 (3.4 it/s)
+[Epoch 99/100] step 2300/2559 (3.4 it/s)
+[Epoch 99/100] step 2350/2559 (3.4 it/s)
+[Epoch 99/100] step 2400/2559 (3.4 it/s)
+[Epoch 99/100] step 2450/2559 (3.4 it/s)
+[Epoch 99/100] step 2500/2559 (3.4 it/s)
+[Epoch 99/100] step 2550/2559 (3.4 it/s)
+04:35:31 | INFO  | trainer_inf~| \n+----------------------------+---------------------+
+|           Metric           |        Value        |
++----------------------------+---------------------+
+|          [0;34;40mfit/loss[0m          |  [0;32;40m0.2306869626045227[0m |
+|       [0;34;40mfit/pred_loss[0m        | [0;32;40m0.08420258015394211[0m |
+|      [0;34;40mfit/sigreg_loss[0m       |        [0;32;40m1.625[0m        |
+|    [0;34;40mhardware/cpu_percent[0m    |  [0;32;40m26.100000381469727[0m |
+|  [0;34;40mhardware/disk_read_mb_s[0m   |         [0;32;40m0.0[0m         |
+|  [0;34;40mhardware/disk_write_mb_s[0m  |  [0;32;40m1.1746522188186646[0m |
+|   [0;34;40mhardware/net_recv_mb_s[0m   |  [0;32;40m55.32707214355469[0m  |
+|   [0;34;40mhardware/net_sent_mb_s[0m   | [0;32;40m0.49249202013015747[0m |
+|    [0;34;40mhardware/ram_used_gb[0m    |  [0;32;40m278.4942626953125[0m  |
+|   [0;34;40mhardware/ram_used_pct[0m    |  [0;32;40m18.399999618530273[0m |
+|    [0;34;40mhparams/lr_model_opt[0m    |         [0;32;40m0.0[0m         |
+|       [0;34;40mvalidate/loss[0m        |  [0;32;40m0.2703997492790222[0m |
+|    [0;34;40mvalidate/loss_epoch[0m     |  [0;32;40m0.2703997492790222[0m |
+|     [0;34;40mvalidate/pred_loss[0m     | [0;32;40m0.11583322286605835[0m |
+|  [0;34;40mvalidate/pred_loss_epoch[0m  | [0;32;40m0.11583322286605835[0m |
+|    [0;34;40mvalidate/sigreg_loss[0m    |  [0;32;40m1.717276692390442[0m  |
+| [0;34;40mvalidate/sigreg_loss_epoch[0m |  [0;32;40m1.717276692390442[0m  |
++----------------------------+---------------------+
+[2026-11-14 04:35:31,100][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_100.pt 📦📦📦
+[2026-11-14 04:35:31,198][stable_worldmodel.wm.utils][INFO] - 📦📦📦 Model saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm_dmc_ballincup/weights_epoch_100.pt 📦📦📦
+[Epoch 99/100] done in 808.2s
+04:35:31 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:35:31 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/epoch=99-step=255900.ckpt
+04:35:31 | INFO  | atomic_chec~| [atomic_save] ✓ epoch=99-step=255900.ckpt saved (206.8 MiB, serialise=0.25s write=0.15s rename=0.6ms)
+04:35:31 | INFO  | checkpoint_~|   Checking for non PyTorch modules to save
+04:35:31 | INFO  | atomic_chec~| [atomic_save] → /sfs/weka/scratch/qxe3fj/.cache/stable-pretraining/runs/20261113/071200/9368118deed6/checkpoints/last.ckpt
+04:35:31 | INFO  | atomic_chec~| [atomic_save] ✓ last.ckpt saved (206.8 MiB, serialise=0.12s write=0.13s rename=2.0ms)
+`Trainer.fit` stopped: `max_epochs=100` reached.
+Epoch 99/99 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2559/2559 0:12:35 • 0:00:00 3.31it/s 
+04:35:33 | INFO  | utils.py    | ── SignalHandlers (after Trainer.fit() returned) ──
+04:35:33 | INFO  | manager.py  |   SIGUSR1  → <None>
+04:35:33 | INFO  | manager.py  |   SIGUSR2  → <None>
+04:35:33 | INFO  | manager.py  |   SIGCONT  → SIG_DFL (default OS action — terminate process)
+04:35:33 | INFO  | manager.py  |   SIGTERM  → <stable_pretraining.manager._install_sigterm_preempt_handler.<locals>._handler> [spt]

@@ -1,0 +1,68 @@
+{
+  "n_videos": 60,
+  "frame_step": 10,
+  "per_context": {
+    "12": {
+      "all": 45.0,
+      "n_pairs": 60,
+      "mean_surprise_acc": 50.0,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 45.0,
+      "cond=permanence": 45.833333333333336,
+      "cond=solidity": 44.44444444444444,
+      "Camera=Fixed": 45.0
+    },
+    "18": {
+      "all": 50.0,
+      "n_pairs": 60,
+      "mean_surprise_acc": 53.333333333333336,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 50.0,
+      "cond=permanence": 45.833333333333336,
+      "cond=solidity": 52.77777777777778,
+      "Camera=Fixed": 50.0
+    },
+    "24": {
+      "all": 50.0,
+      "n_pairs": 60,
+      "mean_surprise_acc": 48.333333333333336,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 50.0,
+      "cond=permanence": 58.333333333333336,
+      "cond=solidity": 44.44444444444444,
+      "Camera=Fixed": 50.0
+    },
+    "30": {
+      "all": 53.333333333333336,
+      "n_pairs": 60,
+      "mean_surprise_acc": 53.333333333333336,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 53.333333333333336,
+      "cond=permanence": 62.5,
+      "cond=solidity": 47.22222222222222,
+      "Camera=Fixed": 53.333333333333336
+    },
+    "36": {
+      "all": 48.333333333333336,
+      "n_pairs": 60,
+      "mean_surprise_acc": 46.666666666666664,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 48.333333333333336,
+      "cond=permanence": 62.5,
+      "cond=solidity": 38.888888888888886,
+      "Camera=Fixed": 48.333333333333336
+    },
+    "42": {
+      "all": 53.333333333333336,
+      "n_pairs": 60,
+      "mean_surprise_acc": 51.666666666666664,
+      "tie_rate": 0.0,
+      "Difficulty=Easy": 53.333333333333336,
+      "cond=permanence": 62.5,
+      "cond=solidity": 47.22222222222222,
+      "Camera=Fixed": 53.333333333333336
+    }
+  },
+  "best_context": 30,
+  "note": "best_context is chosen on the same data (optimistic); report per-context numbers or a fixed context for fair comparison."
+}

@@ -7,6 +7,7 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G
 #SBATCH --time=01:00:00
+# Timing: debug (60 videos) took 25 min; main (1012 videos) needs ~7 h -> submit main with --time=10:00:00
 #SBATCH --output=/sfs/weka/scratch/qxe3fj/JEPA/logs/%x_%j.out
 #
 # INFERENCE ONLY: V-JEPA 2 ViT-L (native checkpoint incl. predictor) surprise on
