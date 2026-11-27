@@ -66,5 +66,73 @@
       "best_layer": "enc_12",
       "best_r2": 0.989013671875
     }
+  },
+  "dinowm": {
+    "agent_acc": {
+      "largest_gain_layer": "pred_00",
+      "largest_gain": 0.27590638399124146,
+      "best_layer": "pred_01",
+      "best_r2": 0.7783558368682861
+    },
+    "agent_pos": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.0456886887550354,
+      "best_layer": "pred_00",
+      "best_r2": 0.9999986290931702
+    },
+    "agent_vel": {
+      "largest_gain_layer": "pred_00",
+      "largest_gain": 0.6089239418506622,
+      "best_layer": "pred_00",
+      "best_r2": 0.9999838471412659
+    },
+    "block_acc": {
+      "largest_gain_layer": "pred_01",
+      "largest_gain": 0.09970426559448242,
+      "best_layer": "pred_02",
+      "best_r2": 0.3924744129180908
+    },
+    "block_angle": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.3714565336704254,
+      "best_layer": "pred_04",
+      "best_r2": 0.9706106781959534
+    },
+    "block_angvel": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.24932873249053955,
+      "best_layer": "pred_03",
+      "best_r2": 0.7676341533660889
+    },
+    "block_pos": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.042838871479034424,
+      "best_layer": "enc_09",
+      "best_r2": 0.995048999786377
+    },
+    "block_vel": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.2042750120162964,
+      "best_layer": "pred_02",
+      "best_r2": 0.8185693025588989
+    },
+    "next_agent_pos": {
+      "largest_gain_layer": "pred_00",
+      "largest_gain": 0.0772479772567749,
+      "best_layer": "pred_00",
+      "best_r2": 0.9999983310699463
+    },
+    "next_block_angle": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.3552614450454712,
+      "best_layer": "pred_04",
+      "best_r2": 0.971086859703064
+    },
+    "next_block_pos": {
+      "largest_gain_layer": "enc_01",
+      "largest_gain": 0.046628355979919434,
+      "best_layer": "pred_04",
+      "best_r2": 0.99518883228302
+    }
   }
 }

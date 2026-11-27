@@ -21,7 +21,7 @@ Models used:
 | 5. LeWM trained on 15 new environments | trained, **not yet evaluated** | checkpoints off-repo |
 | 6. Failure mode 1: velocity/acceleration retention probes | done | `results/motion_probes/`, `figures/motion_probes/` |
 | 7. Distillation LeWM 18M → 2.8M student (PushT, TwoRoom) | done | `results/lewm/*student*`, `logs/distill_*` |
-| 8. **Layer-wise probing, DINO-WM vs LeWM on PushT** | **LeWM done; DINO-WM rerunning** | see [In-progress run](#in-progress-run-layer-wise-probing) |
+| 8. Layer-wise probing, DINO-WM vs LeWM on PushT | done | [`docs/layerwise_probing.md`](docs/layerwise_probing.md), `results/layerwise/`, `figures/layerwise/` |
 
 Research direction (distillation and its three failure modes): [`docs/distillation_direction.md`](docs/distillation_direction.md).
 
@@ -108,42 +108,31 @@ Both are trained for 40k steps; evaluation uses the same planner as the teacher.
 
 ---
 
-## In-progress run: layer-wise probing
+## Layer-wise probing (done)
 
 **Question:** at which layer does each model gain the most information about the scene state?
+Full write-up: [`docs/layerwise_probing.md`](docs/layerwise_probing.md).
 
 **Data:**
 - DINO-WM's and LeWM's PushT training sets are the same 18,685 trajectories (identical states and frames).
 - Split: 60/40 by episode, with 8 samples per episode, for 149,480 samples in total (index: `results/layerwise/index.npz`).
 
-**Method:** each frozen model runs once per sample, and every layer's output is cached (CLS token + 4×4 pooled
-patch map; predictor tokens for predictor layers). Then each layer gets its own ridge and MLP probe.
-Results are R² on the 40% validation episodes.
+**Method:** each frozen model runs once per sample, and every layer's output is cached. Then each layer gets
+its own ridge and MLP probe. Results are R² on the 40% validation episodes.
 
-**Targets:**
-- position: agent and block position, block angle
-- velocity: agent, block, and block angular velocity
-- acceleration: agent and block
-- the next model step (t+5): agent position, block position, block angle
+**Findings:**
+- Both encoders extract static state; DINOv2 does it faster (mostly in its first block).
+- Motion information is created in the predictors. DINO-WM's peaks mid-predictor and falls back by its last block;
+  LeWM keeps it through all six blocks.
+- LeWM encodes block acceleration much better (0.57 vs 0.39 linear; 0.91 vs 0.64 MLP).
 
-**LeWM: done.** Results, figures and interpretation are in
-[`docs/layerwise_probing_lewm.md`](docs/layerwise_probing_lewm.md) (probes: `results/layerwise/probes_lewm.json`).
-In short, the encoder extracts static state (positions immediately; block angle gradually across its 12 blocks), and
-velocity and acceleration are acquired in the predictor.
+**Cautions for reruns:**
+- **Do not read cache files while a cache job is still writing them.** On this filesystem that silently
+  discarded the later writes (see the doc's "Run history").
+- The ~50 GB caches in `results/layerwise/cache/` are git-ignored and can be deleted; they regenerate in about 25 min.
 
-**DINO-WM: rerunning.** Its first cache lost writes in three layers, so those results were deleted (see the doc's
-"Run history"). Jobs, in `logs/layerwise_jobs.txt`:
+**If you rerun:**
 
-| job | id | expected |
-|---|---|---|
-| DINO-WM cache v2 | 23503799 | ~15–45 min once started (contiguous reads) |
-| DINO-WM probe fit v2 | 23503800 | ~40 min, starts after the cache (`afterok`) |
-
-When both finish, run the plot script (step 3 below); it then draws both models side by side.
-**Do not read the cache files while a cache job is still writing them.** On this filesystem that silently
-discarded the later writes.
-
-**How to finish:**
 1. **Check:** `sacct -j 23503799,23503800 -X -o JobName%30,State,Elapsed`
 2. **If a cache job times out:** find the first unwritten row (all-zero rows at the end of
    `results/layerwise/cache/<model>/enc_00.npy`; restart at a multiple of the batch size, 128 for DINO-WM and 256 for LeWM), then
@@ -153,8 +142,8 @@ discarded the later writes.
 4. **Sanity:** the first batch of each cache job writes `encode_max_abs_diff` / `enc12_vs_encode_obs_max_abs_diff`
    to `results/layerwise/cache/<model>/meta.json`; these should be ~0. They show the per-layer extraction reproduces the model.
 
-**Throughput:** caching runs at ~16 samples/s, limited by decompressing 100-frame HDF5 chunks to read 3 frames.
-Reading whole episodes sequentially would be several times faster if this is rerun.
+**Throughput:** with contiguous HDF5 block reads, caching runs at ~580 samples/s for LeWM (~5 min) and
+~127 samples/s for DINO-WM (~20 min). The first attempt used scattered reads at ~16 samples/s (~2.5 h).
 
 **Caveat:** DINO-WM's predictor receives the agent's position *and velocity* as an input (proprio), so agent
 quantities are partly given in its predictor layers; the block quantities are the clean comparison.
@@ -203,8 +192,8 @@ All paths are on the UVA HPC cluster.
 - **SLURM:** fair-share for account `raiselab` is low, so queue waits range from minutes to hours.
 
 ## Suggested next steps
-1. Finish and plot the layer-wise probing (above).
-2. Evaluate the 15 newly trained LeWM models; this needs eval configs per env.
-3. Failure-mode-1 probes on the velocity-critical new envs (DMC pendulum, cartpole, acrobot) and on the distilled students.
-4. Repeat the distillation comparison with more episodes or seeds; the current gaps are within noise.
-5. Failure modes 2 (action sensitivity) and 3 (embedding collapse), per `docs/distillation_direction.md`.
+1. Evaluate the 15 newly trained LeWM models; this needs eval configs per env.
+2. Failure-mode-1 probes on the velocity-critical new envs (DMC pendulum, cartpole, acrobot) and on the distilled students.
+3. Repeat the distillation comparison with more episodes or seeds; the current gaps are within noise.
+4. Failure modes 2 (action sensitivity) and 3 (embedding collapse), per `docs/distillation_direction.md`.
+5. Layer-wise probing of the distilled student versus its teacher, to see where distillation loses or keeps information.
