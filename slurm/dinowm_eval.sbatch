@@ -23,6 +23,9 @@ REPO=/sfs/weka/scratch/qxe3fj/temporal-straightening
 E=/scratch/qxe3fj/.conda/envs/ts310
 CKPT=/sfs/weka/scratch/qxe3fj/JEPA/checkpoints/dino_wm/outputs/$MODEL
 OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/dinowm/$MODEL
+# Runs with a non-default episode count go to the paper eval-protocol folder,
+# so they never overwrite the original n=50 results.
+[ "$N_EVALS" != 50 ] && OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/eval_protocol/dinowm_$MODEL/n$N_EVALS
 
 unset VIRTUAL_ENV
 export PATH="$E/bin:$PATH" PYTHONNOUSERSITE=1 WANDB_MODE=disabled HYDRA_FULL_ERROR=1

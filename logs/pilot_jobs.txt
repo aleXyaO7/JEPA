@@ -1,0 +1,24 @@
+# ICML pilot, started 2026-11-26: 3-seed protocol (eval seeds 42/43/44 x 100 eps x offsets 25/50)
+train pusht distill seed3073: 23516798 -> eval 23516799
+train pusht distill seed3074: 23516800 -> eval 23516801
+train pusht scratch seed3073: 23516802 -> eval 23516803
+train pusht scratch seed3074: 23516804 -> eval 23516805
+train tworoom distill seed3073: 23516806 -> eval 23516807
+train tworoom distill seed3074: 23516808 -> eval 23516809
+train tworoom scratch seed3073: 23516810 -> eval 23516811
+train tworoom scratch seed3074: 23516812 -> eval 23516813
+eval pusht lewm-pusht (existing ckpt; student = training seed 3072): 23516814
+eval tworoom lewm-tworooms (existing ckpt; student = training seed 3072): 23516815
+eval pusht lewm_pusht_student_distill (existing ckpt; student = training seed 3072): 23516816
+eval pusht lewm_pusht_student_scratch (existing ckpt; student = training seed 3072): 23516817
+eval tworoom lewm_tworoom_student_distill (existing ckpt; student = training seed 3072): 23516818
+eval tworoom lewm_tworoom_student_scratch (existing ckpt; student = training seed 3072): 23516819
+DINO-WM pusht teacher eval seed 100 (100 evals, goal_H 25+50) [CANCELLED: would overwrite original results]: 23516820
+DINO-WM pusht teacher eval seed 101 (100 evals, goal_H 25+50) [CANCELLED: would overwrite original results]: 23516821
+DINO-WM pusht teacher eval seed 102 (100 evals, goal_H 25+50) [CANCELLED: would overwrite original results]: 23516822
+DINO-WM pusht teacher eval seed 100 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100 [CANCELLED: script edit had failed; resubmitted]: 23516824
+DINO-WM pusht teacher eval seed 101 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100 [CANCELLED: script edit had failed; resubmitted]: 23516825
+DINO-WM pusht teacher eval seed 102 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100 [CANCELLED: script edit had failed; resubmitted]: 23516826
+DINO-WM pusht teacher eval seed 100 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100: 23516834
+DINO-WM pusht teacher eval seed 101 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100: 23516835
+DINO-WM pusht teacher eval seed 102 (100 evals, goal_H 25+50) -> results/eval_protocol/dinowm_pusht/n100: 23516836

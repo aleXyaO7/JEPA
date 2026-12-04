@@ -1,0 +1,129 @@
+Tesla V100-SXM2-32GB
+[cache-raw] 512/149480 464 samples/s
+[cache-raw] 26112/149480 446 samples/s
+[cache-raw] 51712/149480 372 samples/s
+[cache-raw] 77312/149480 359 samples/s
+[cache-raw] 102912/149480 345 samples/s
+[cache-raw] 128512/149480 342 samples/s
+[cache-raw] done {"model": "raw-pixels", "N": 149480, "grid": 16, "seconds": 439.2678508758545, "dims": {"raw_frame": 768, "raw_window": 2304}}
+[probe] raw raw_frame d=  768 (17s)  agent_acc:0.11  agent_pos:0.98  agent_vel:0.10  block_acc:0.04  block_angle:0.31  block_angvel:0.08  block_pos:0.92  block_vel:0.18  next_agent_pos:0.88  next_block_angle:0.31  next_block_pos:0.91
+[probe] raw raw_window d= 2304 (6s)  agent_acc:0.61  agent_pos:0.98  agent_vel:0.57  block_acc:0.72  block_angle:0.41  block_angvel:0.21  block_pos:0.93  block_vel:0.85  next_agent_pos:0.90  next_block_angle:0.40  next_block_pos:0.92
+[probe] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/probes_raw_602020.json
+[probe] lewm enc_00    d= 3264 (19s)  agent_acc:0.08  agent_pos:0.93  agent_vel:0.10  block_acc:0.03  block_angle:0.35  block_angvel:0.04  block_pos:0.92  block_vel:0.13  next_agent_pos:0.85  next_block_angle:0.35  next_block_pos:0.91
+[probe] lewm enc_01    d= 3264 (8s)  agent_acc:0.08  agent_pos:0.93  agent_vel:0.14  block_acc:0.06  block_angle:0.49  block_angvel:0.13  block_pos:0.94  block_vel:0.24  next_agent_pos:0.86  next_block_angle:0.49  next_block_pos:0.93
+[probe] lewm enc_02    d= 3264 (8s)  agent_acc:0.09  agent_pos:0.94  agent_vel:0.18  block_acc:0.10  block_angle:0.66  block_angvel:0.23  block_pos:0.96  block_vel:0.40  next_agent_pos:0.87  next_block_angle:0.65  next_block_pos:0.95
+[probe] lewm enc_03    d= 3264 (8s)  agent_acc:0.10  agent_pos:0.95  agent_vel:0.20  block_acc:0.11  block_angle:0.75  block_angvel:0.30  block_pos:0.97  block_vel:0.43  next_agent_pos:0.88  next_block_angle:0.74  next_block_pos:0.96
+[probe] lewm enc_04    d= 3264 (8s)  agent_acc:0.12  agent_pos:0.97  agent_vel:0.23  block_acc:0.12  block_angle:0.81  block_angvel:0.35  block_pos:0.98  block_vel:0.47  next_agent_pos:0.89  next_block_angle:0.79  next_block_pos:0.97
+[probe] lewm enc_05    d= 3264 (8s)  agent_acc:0.13  agent_pos:0.97  agent_vel:0.24  block_acc:0.14  block_angle:0.83  block_angvel:0.40  block_pos:0.98  block_vel:0.50  next_agent_pos:0.90  next_block_angle:0.82  next_block_pos:0.97
+[probe] lewm enc_06    d= 3264 (8s)  agent_acc:0.14  agent_pos:0.97  agent_vel:0.26  block_acc:0.15  block_angle:0.88  block_angvel:0.43  block_pos:0.99  block_vel:0.52  next_agent_pos:0.90  next_block_angle:0.86  next_block_pos:0.98
+[probe] lewm enc_07    d= 3264 (8s)  agent_acc:0.16  agent_pos:0.97  agent_vel:0.28  block_acc:0.16  block_angle:0.90  block_angvel:0.48  block_pos:0.99  block_vel:0.55  next_agent_pos:0.90  next_block_angle:0.88  next_block_pos:0.98
+[probe] lewm enc_08    d= 3264 (8s)  agent_acc:0.16  agent_pos:0.97  agent_vel:0.29  block_acc:0.17  block_angle:0.94  block_angvel:0.51  block_pos:0.99  block_vel:0.56  next_agent_pos:0.90  next_block_angle:0.93  next_block_pos:0.98
+[probe] lewm enc_09    d= 3264 (8s)  agent_acc:0.17  agent_pos:0.97  agent_vel:0.30  block_acc:0.17  block_angle:0.97  block_angvel:0.53  block_pos:1.00  block_vel:0.57  next_agent_pos:0.90  next_block_angle:0.95  next_block_pos:0.99
+[probe] lewm enc_10    d= 3264 (8s)  agent_acc:0.17  agent_pos:0.98  agent_vel:0.30  block_acc:0.18  block_angle:0.98  block_angvel:0.54  block_pos:1.00  block_vel:0.58  next_agent_pos:0.90  next_block_angle:0.96  next_block_pos:0.99
+[probe] lewm enc_11    d= 3264 (8s)  agent_acc:0.19  agent_pos:0.99  agent_vel:0.34  block_acc:0.19  block_angle:0.98  block_angvel:0.57  block_pos:1.00  block_vel:0.60  next_agent_pos:0.92  next_block_angle:0.96  next_block_pos:0.99
+[probe] lewm enc_12    d= 3264 (8s)  agent_acc:0.20  agent_pos:0.99  agent_vel:0.34  block_acc:0.19  block_angle:0.98  block_angvel:0.58  block_pos:1.00  block_vel:0.61  next_agent_pos:0.92  next_block_angle:0.96  next_block_pos:0.99
+[probe] lewm proj      d=  192 (4s)  agent_acc:0.10  agent_pos:0.96  agent_vel:0.20  block_acc:0.10  block_angle:0.89  block_angvel:0.38  block_pos:0.97  block_vel:0.46  next_agent_pos:0.88  next_block_angle:0.87  next_block_pos:0.96
+[probe] lewm pred_00   d=  576 (4s)  agent_acc:0.77  agent_pos:0.97  agent_vel:0.67  block_acc:0.50  block_angle:0.92  block_angvel:0.59  block_pos:0.98  block_vel:0.83  next_agent_pos:0.91  next_block_angle:0.90  next_block_pos:0.97
+[probe] lewm pred_01   d=  576 (4s)  agent_acc:0.86  agent_pos:0.98  agent_vel:0.80  block_acc:0.52  block_angle:0.94  block_angvel:0.62  block_pos:0.98  block_vel:0.84  next_agent_pos:0.97  next_block_angle:0.92  next_block_pos:0.97
+[probe] lewm pred_02   d=  576 (4s)  agent_acc:0.87  agent_pos:0.98  agent_vel:0.81  block_acc:0.53  block_angle:0.94  block_angvel:0.65  block_pos:0.98  block_vel:0.84  next_agent_pos:0.97  next_block_angle:0.92  next_block_pos:0.97
+[probe] lewm pred_03   d=  576 (4s)  agent_acc:0.87  agent_pos:0.98  agent_vel:0.80  block_acc:0.53  block_angle:0.94  block_angvel:0.69  block_pos:0.98  block_vel:0.84  next_agent_pos:0.97  next_block_angle:0.93  next_block_pos:0.97
+[probe] lewm pred_04   d=  576 (4s)  agent_acc:0.85  agent_pos:0.98  agent_vel:0.80  block_acc:0.54  block_angle:0.94  block_angvel:0.73  block_pos:0.98  block_vel:0.84  next_agent_pos:0.97  next_block_angle:0.93  next_block_pos:0.97
+[probe] lewm pred_05   d=  576 (4s)  agent_acc:0.84  agent_pos:0.98  agent_vel:0.79  block_acc:0.55  block_angle:0.94  block_angvel:0.75  block_pos:0.98  block_vel:0.85  next_agent_pos:0.97  next_block_angle:0.93  next_block_pos:0.97
+[probe] lewm pred_06   d=  576 (4s)  agent_acc:0.83  agent_pos:0.97  agent_vel:0.78  block_acc:0.57  block_angle:0.94  block_angvel:0.73  block_pos:0.98  block_vel:0.84  next_agent_pos:0.97  next_block_angle:0.93  next_block_pos:0.97
+[probe] lewm pred_out  d=  192 (4s)  agent_acc:0.08  agent_pos:0.90  agent_vel:0.29  block_acc:0.07  block_angle:0.88  block_angvel:0.31  block_pos:0.96  block_vel:0.34  next_agent_pos:0.96  next_block_angle:0.89  next_block_pos:0.97
+[probe] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/probes_lewm_602020.json
+[probe] dinowm enc_00    d= 6528 (27s)  agent_acc:0.07  agent_pos:0.91  agent_vel:0.11  block_acc:0.03  block_angle:0.38  block_angvel:0.06  block_pos:0.92  block_vel:0.15  next_agent_pos:0.84  next_block_angle:0.38  next_block_pos:0.91
+[probe] dinowm enc_01    d= 6528 (15s)  agent_acc:0.11  agent_pos:0.96  agent_vel:0.20  block_acc:0.09  block_angle:0.75  block_angvel:0.31  block_pos:0.96  block_vel:0.36  next_agent_pos:0.88  next_block_angle:0.73  next_block_pos:0.95
+[probe] dinowm enc_02    d= 6528 (15s)  agent_acc:0.14  agent_pos:0.96  agent_vel:0.24  block_acc:0.13  block_angle:0.84  block_angvel:0.40  block_pos:0.98  block_vel:0.43  next_agent_pos:0.89  next_block_angle:0.82  next_block_pos:0.97
+[probe] dinowm enc_03    d= 6528 (15s)  agent_acc:0.18  agent_pos:0.97  agent_vel:0.27  block_acc:0.16  block_angle:0.89  block_angvel:0.44  block_pos:0.98  block_vel:0.48  next_agent_pos:0.90  next_block_angle:0.87  next_block_pos:0.98
+[probe] dinowm enc_04    d= 6528 (15s)  agent_acc:0.22  agent_pos:0.98  agent_vel:0.33  block_acc:0.19  block_angle:0.92  block_angvel:0.51  block_pos:0.99  block_vel:0.54  next_agent_pos:0.91  next_block_angle:0.91  next_block_pos:0.98
+[probe] dinowm enc_05    d= 6528 (15s)  agent_acc:0.25  agent_pos:0.98  agent_vel:0.36  block_acc:0.21  block_angle:0.94  block_angvel:0.55  block_pos:0.99  block_vel:0.58  next_agent_pos:0.92  next_block_angle:0.92  next_block_pos:0.98
+[probe] dinowm enc_06    d= 6528 (15s)  agent_acc:0.27  agent_pos:0.99  agent_vel:0.38  block_acc:0.22  block_angle:0.96  block_angvel:0.57  block_pos:0.99  block_vel:0.59  next_agent_pos:0.92  next_block_angle:0.94  next_block_pos:0.99
+[probe] dinowm enc_07    d= 6528 (15s)  agent_acc:0.27  agent_pos:0.99  agent_vel:0.40  block_acc:0.23  block_angle:0.96  block_angvel:0.58  block_pos:0.99  block_vel:0.61  next_agent_pos:0.92  next_block_angle:0.95  next_block_pos:0.99
+[probe] dinowm enc_08    d= 6528 (15s)  agent_acc:0.29  agent_pos:0.99  agent_vel:0.40  block_acc:0.24  block_angle:0.97  block_angvel:0.60  block_pos:1.00  block_vel:0.62  next_agent_pos:0.93  next_block_angle:0.95  next_block_pos:0.99
+[probe] dinowm enc_09    d= 6528 (15s)  agent_acc:0.29  agent_pos:0.99  agent_vel:0.41  block_acc:0.25  block_angle:0.97  block_angvel:0.60  block_pos:1.00  block_vel:0.62  next_agent_pos:0.93  next_block_angle:0.96  next_block_pos:0.99
+[probe] dinowm enc_10    d= 6528 (15s)  agent_acc:0.30  agent_pos:0.99  agent_vel:0.42  block_acc:0.25  block_angle:0.97  block_angvel:0.60  block_pos:1.00  block_vel:0.63  next_agent_pos:0.93  next_block_angle:0.95  next_block_pos:0.99
+[probe] dinowm enc_11    d= 6528 (15s)  agent_acc:0.30  agent_pos:0.99  agent_vel:0.42  block_acc:0.25  block_angle:0.97  block_angvel:0.60  block_pos:0.99  block_vel:0.63  next_agent_pos:0.93  next_block_angle:0.95  next_block_pos:0.99
+[probe] dinowm enc_12    d= 6528 (15s)  agent_acc:0.28  agent_pos:0.99  agent_vel:0.40  block_acc:0.24  block_angle:0.96  block_angvel:0.57  block_pos:0.99  block_vel:0.62  next_agent_pos:0.92  next_block_angle:0.94  next_block_pos:0.99
+[probe] dinowm pred_00   d= 6464 (15s)  agent_acc:0.55  agent_pos:1.00  agent_vel:1.00  block_acc:0.25  block_angle:0.95  block_angvel:0.57  block_pos:0.99  block_vel:0.61  next_agent_pos:1.00  next_block_angle:0.94  next_block_pos:0.99
+[probe] dinowm pred_01   d= 6464 (15s)  agent_acc:0.78  agent_pos:1.00  agent_vel:1.00  block_acc:0.34  block_angle:0.96  block_angvel:0.70  block_pos:0.99  block_vel:0.78  next_agent_pos:1.00  next_block_angle:0.95  next_block_pos:0.99
+[probe] dinowm pred_02   d= 6464 (15s)  agent_acc:0.75  agent_pos:1.00  agent_vel:0.99  block_acc:0.39  block_angle:0.97  block_angvel:0.77  block_pos:0.99  block_vel:0.82  next_agent_pos:1.00  next_block_angle:0.96  next_block_pos:0.99
+[probe] dinowm pred_03   d= 6464 (15s)  agent_acc:0.70  agent_pos:1.00  agent_vel:0.96  block_acc:0.38  block_angle:0.97  block_angvel:0.77  block_pos:1.00  block_vel:0.81  next_agent_pos:1.00  next_block_angle:0.97  next_block_pos:0.99
+[probe] dinowm pred_04   d= 6464 (15s)  agent_acc:0.62  agent_pos:1.00  agent_vel:0.91  block_acc:0.35  block_angle:0.97  block_angvel:0.72  block_pos:0.99  block_vel:0.76  next_agent_pos:1.00  next_block_angle:0.97  next_block_pos:1.00
+[probe] dinowm pred_05   d= 6464 (15s)  agent_acc:0.53  agent_pos:0.99  agent_vel:0.83  block_acc:0.29  block_angle:0.97  block_angvel:0.64  block_pos:0.99  block_vel:0.68  next_agent_pos:1.00  next_block_angle:0.97  next_block_pos:0.99
+[probe] dinowm pred_06   d= 6464 (15s)  agent_acc:0.42  agent_pos:0.99  agent_vel:0.72  block_acc:0.24  block_angle:0.96  block_angvel:0.56  block_pos:0.99  block_vel:0.61  next_agent_pos:1.00  next_block_angle:0.96  next_block_pos:0.99
+[probe] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/probes_dinowm_602020.json
+== LeWM (18M, end-to-end)
+  agent_acc         layer(val) pred_02    val 0.87  TEST 0.87  (MLP test 0.98)
+  agent_pos         layer(val) enc_11     val 0.99  TEST 0.99  (MLP test 0.99)
+  agent_vel         layer(val) pred_02    val 0.81  TEST 0.80  (MLP test 0.91)
+  block_acc         layer(val) pred_06    val 0.57  TEST 0.57  (MLP test 0.91)
+  block_angle       layer(val) enc_12     val 0.98  TEST 0.98  (MLP test 0.99)
+  block_angvel      layer(val) pred_05    val 0.75  TEST 0.75  (MLP test 0.96)
+  block_pos         layer(val) enc_12     val 1.00  TEST 1.00  (MLP test 0.99)
+  block_vel         layer(val) pred_05    val 0.85  TEST 0.85  (MLP test 0.97)
+  next_agent_pos    layer(val) pred_04    val 0.97  TEST 0.97  (MLP test 0.99)
+  next_block_angle  layer(val) enc_12     val 0.96  TEST 0.96  (MLP test 0.98)
+  next_block_pos    layer(val) enc_12     val 0.99  TEST 0.99  (MLP test 0.99)
+== DINO-WM (frozen DINOv2 + predictor)
+  agent_acc         layer(val) pred_01    val 0.78  TEST 0.78  (MLP test 0.86)
+  agent_pos         layer(val) pred_00    val 1.00  TEST 1.00  (MLP test 1.00)
+  agent_vel         layer(val) pred_00    val 1.00  TEST 1.00  (MLP test 0.99)
+  block_acc         layer(val) pred_02    val 0.39  TEST 0.39  (MLP test 0.66)
+  block_angle       layer(val) pred_04    val 0.97  TEST 0.97  (MLP test 0.99)
+  block_angvel      layer(val) pred_03    val 0.77  TEST 0.77  (MLP test 0.92)
+  block_pos         layer(val) enc_09     val 1.00  TEST 0.99  (MLP test 0.99)
+  block_vel         layer(val) pred_02    val 0.82  TEST 0.82  (MLP test 0.92)
+  next_agent_pos    layer(val) pred_00    val 1.00  TEST 1.00  (MLP test 1.00)
+  next_block_angle  layer(val) pred_04    val 0.97  TEST 0.97  (MLP test 0.99)
+  next_block_pos    layer(val) pred_04    val 1.00  TEST 0.99  (MLP test 0.99)
+== raw pixels (frame t / 3-frame window)
+  agent_acc         layer(val) raw_window val 0.61  TEST 0.61  (MLP test 0.88)
+  agent_pos         layer(val) raw_window val 0.98  TEST 0.97  (MLP test 0.97)
+  agent_vel         layer(val) raw_window val 0.57  TEST 0.56  (MLP test 0.76)
+  block_acc         layer(val) raw_window val 0.72  TEST 0.71  (MLP test 0.87)
+  block_angle       layer(val) raw_window val 0.41  TEST 0.38  (MLP test 0.90)
+  block_angvel      layer(val) raw_window val 0.21  TEST 0.22  (MLP test 0.89)
+  block_pos         layer(val) raw_window val 0.93  TEST 0.93  (MLP test 0.98)
+  block_vel         layer(val) raw_window val 0.85  TEST 0.84  (MLP test 0.95)
+  next_agent_pos    layer(val) raw_window val 0.90  TEST 0.90  (MLP test 0.94)
+  next_block_angle  layer(val) raw_window val 0.40  TEST 0.36  (MLP test 0.89)
+  next_block_pos    layer(val) raw_window val 0.92  TEST 0.92  (MLP test 0.98)
+[subspace] raw raw_frame d=  768 | test R2 pos 0.73 vel 0.13 acc 0.07 | cos(pos,vel) max 0.76 | remove pos (114 dims): vel 0.07 (rand 0.13) acc 0.03 (rand 0.07) | remove pos+vel: acc 0.02  (2s)
+[subspace] raw raw_window d= 2304 | test R2 pos 0.76 vel 0.60 acc 0.66 | cos(pos,vel) max 0.64 | remove pos (180 dims): vel 0.13 (rand 0.60) acc 0.22 (rand 0.64) | remove pos+vel: acc 0.10  (12s)
+[subspace] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/subspace_raw_602020.json
+[subspace] lewm enc_00    d= 3264 | test R2 pos 0.73 vel 0.10 acc 0.06 | cos(pos,vel) max 0.37 | remove pos (180 dims): vel 0.08 (rand 0.10) acc 0.03 (rand 0.06) | remove pos+vel: acc 0.03  (21s)
+[subspace] lewm enc_01    d= 3264 | test R2 pos 0.78 vel 0.17 acc 0.07 | cos(pos,vel) max 0.55 | remove pos (180 dims): vel 0.14 (rand 0.17) acc 0.04 (rand 0.07) | remove pos+vel: acc 0.03  (27s)
+[subspace] lewm enc_02    d= 3264 | test R2 pos 0.85 vel 0.27 acc 0.09 | cos(pos,vel) max 0.62 | remove pos (180 dims): vel 0.23 (rand 0.27) acc 0.07 (rand 0.09) | remove pos+vel: acc 0.04  (33s)
+[subspace] lewm enc_03    d= 3264 | test R2 pos 0.88 vel 0.31 acc 0.10 | cos(pos,vel) max 0.55 | remove pos (180 dims): vel 0.26 (rand 0.31) acc 0.07 (rand 0.10) | remove pos+vel: acc 0.05  (33s)
+[subspace] lewm enc_04    d= 3264 | test R2 pos 0.91 vel 0.35 acc 0.12 | cos(pos,vel) max 0.50 | remove pos (180 dims): vel 0.29 (rand 0.34) acc 0.09 (rand 0.12) | remove pos+vel: acc 0.06  (32s)
+[subspace] lewm enc_05    d= 3264 | test R2 pos 0.92 vel 0.37 acc 0.13 | cos(pos,vel) max 0.50 | remove pos (180 dims): vel 0.29 (rand 0.37) acc 0.10 (rand 0.13) | remove pos+vel: acc 0.07  (28s)
+[subspace] lewm enc_06    d= 3264 | test R2 pos 0.94 vel 0.40 acc 0.14 | cos(pos,vel) max 0.43 | remove pos (180 dims): vel 0.31 (rand 0.39) acc 0.11 (rand 0.14) | remove pos+vel: acc 0.07  (27s)
+[subspace] lewm enc_07    d= 3264 | test R2 pos 0.95 vel 0.43 acc 0.16 | cos(pos,vel) max 0.32 | remove pos (180 dims): vel 0.35 (rand 0.43) acc 0.12 (rand 0.15) | remove pos+vel: acc 0.08  (33s)
+[subspace] lewm enc_08    d= 3264 | test R2 pos 0.97 vel 0.44 acc 0.16 | cos(pos,vel) max 0.23 | remove pos (180 dims): vel 0.36 (rand 0.44) acc 0.13 (rand 0.16) | remove pos+vel: acc 0.08  (33s)
+[subspace] lewm enc_09    d= 3264 | test R2 pos 0.98 vel 0.45 acc 0.17 | cos(pos,vel) max 0.16 | remove pos (180 dims): vel 0.37 (rand 0.45) acc 0.13 (rand 0.17) | remove pos+vel: acc 0.08  (33s)
+[subspace] lewm enc_10    d= 3264 | test R2 pos 0.98 vel 0.46 acc 0.17 | cos(pos,vel) max 0.14 | remove pos (180 dims): vel 0.38 (rand 0.46) acc 0.14 (rand 0.17) | remove pos+vel: acc 0.09  (33s)
+[subspace] lewm enc_11    d= 3264 | test R2 pos 0.99 vel 0.49 acc 0.19 | cos(pos,vel) max 0.16 | remove pos (180 dims): vel 0.41 (rand 0.49) acc 0.15 (rand 0.19) | remove pos+vel: acc 0.10  (33s)
+[subspace] lewm enc_12    d= 3264 | test R2 pos 0.99 vel 0.50 acc 0.19 | cos(pos,vel) max 0.16 | remove pos (180 dims): vel 0.43 (rand 0.49) acc 0.15 (rand 0.19) | remove pos+vel: acc 0.10  (33s)
+[subspace] lewm proj      d=  192 | test R2 pos 0.94 vel 0.34 acc 0.10 | cos(pos,vel) max 0.33 | remove pos (54 dims): vel 0.22 (rand 0.32) acc 0.05 (rand 0.09) | remove pos+vel: acc 0.03  (1s)
+[subspace] lewm pred_00   d=  576 | test R2 pos 0.95 vel 0.71 acc 0.64 | cos(pos,vel) max 0.44 | remove pos (120 dims): vel 0.40 (rand 0.69) acc 0.44 (rand 0.59) | remove pos+vel: acc 0.15  (2s)
+[subspace] lewm pred_01   d=  576 | test R2 pos 0.96 vel 0.77 acc 0.69 | cos(pos,vel) max 0.39 | remove pos (144 dims): vel 0.44 (rand 0.74) acc 0.47 (rand 0.62) | remove pos+vel: acc 0.18  (3s)
+[subspace] lewm pred_02   d=  576 | test R2 pos 0.96 vel 0.79 acc 0.70 | cos(pos,vel) max 0.37 | remove pos (156 dims): vel 0.50 (rand 0.75) acc 0.48 (rand 0.62) | remove pos+vel: acc 0.19  (3s)
+[subspace] lewm pred_03   d=  576 | test R2 pos 0.96 vel 0.79 acc 0.70 | cos(pos,vel) max 0.33 | remove pos (168 dims): vel 0.55 (rand 0.75) acc 0.48 (rand 0.61) | remove pos+vel: acc 0.19  (3s)
+[subspace] lewm pred_04   d=  576 | test R2 pos 0.96 vel 0.80 acc 0.70 | cos(pos,vel) max 0.26 | remove pos (168 dims): vel 0.58 (rand 0.76) acc 0.48 (rand 0.61) | remove pos+vel: acc 0.20  (3s)
+[subspace] lewm pred_05   d=  576 | test R2 pos 0.96 vel 0.80 acc 0.70 | cos(pos,vel) max 0.22 | remove pos (168 dims): vel 0.59 (rand 0.76) acc 0.48 (rand 0.60) | remove pos+vel: acc 0.21  (3s)
+[subspace] lewm pred_06   d=  576 | test R2 pos 0.96 vel 0.79 acc 0.70 | cos(pos,vel) max 0.18 | remove pos (174 dims): vel 0.56 (rand 0.75) acc 0.47 (rand 0.61) | remove pos+vel: acc 0.22  (3s)
+[subspace] lewm pred_out  d=  192 | test R2 pos 0.91 vel 0.31 acc 0.07 | cos(pos,vel) max 0.39 | remove pos (60 dims): vel 0.20 (rand 0.28) acc 0.05 (rand 0.06) | remove pos+vel: acc 0.02  (1s)
+[subspace] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/subspace_lewm_602020.json
+[subspace] dinowm enc_00    d= 6528 | test R2 pos 0.73 vel 0.12 acc 0.05 | cos(pos,vel) max 0.46 | remove pos (360 dims): vel 0.07 (rand 0.12) acc 0.02 (rand 0.05) | remove pos+vel: acc 0.02  (143s)
+[subspace] dinowm enc_02    d= 6528 | test R2 pos 0.92 vel 0.34 acc 0.13 | cos(pos,vel) max 0.47 | remove pos (360 dims): vel 0.26 (rand 0.34) acc 0.10 (rand 0.13) | remove pos+vel: acc 0.07  (166s)
+[subspace] dinowm enc_04    d= 6528 | test R2 pos 0.96 vel 0.44 acc 0.20 | cos(pos,vel) max 0.34 | remove pos (360 dims): vel 0.34 (rand 0.44) acc 0.16 (rand 0.20) | remove pos+vel: acc 0.11  (180s)
+[subspace] dinowm enc_06    d= 6528 | test R2 pos 0.98 vel 0.50 acc 0.24 | cos(pos,vel) max 0.25 | remove pos (360 dims): vel 0.39 (rand 0.50) acc 0.20 (rand 0.24) | remove pos+vel: acc 0.14  (197s)
+[subspace] dinowm enc_08    d= 6528 | test R2 pos 0.98 vel 0.52 acc 0.26 | cos(pos,vel) max 0.19 | remove pos (360 dims): vel 0.41 (rand 0.52) acc 0.21 (rand 0.25) | remove pos+vel: acc 0.14  (219s)
+[subspace] dinowm enc_10    d= 6528 | test R2 pos 0.98 vel 0.54 acc 0.26 | cos(pos,vel) max 0.21 | remove pos (360 dims): vel 0.42 (rand 0.53) acc 0.22 (rand 0.26) | remove pos+vel: acc 0.15  (225s)
+[subspace] dinowm enc_12    d= 6528 | test R2 pos 0.98 vel 0.52 acc 0.25 | cos(pos,vel) max 0.19 | remove pos (360 dims): vel 0.42 (rand 0.51) acc 0.20 (rand 0.25) | remove pos+vel: acc 0.13  (238s)
+[subspace] dinowm pred_00   d= 6464 | test R2 pos 0.98 vel 0.76 acc 0.39 | cos(pos,vel) max 0.19 | remove pos (360 dims): vel 0.67 (rand 0.76) acc 0.35 (rand 0.39) | remove pos+vel: acc 0.13  (248s)
+[subspace] dinowm pred_02   d= 6464 | test R2 pos 0.99 vel 0.87 acc 0.57 | cos(pos,vel) max 0.31 | remove pos (360 dims): vel 0.67 (rand 0.87) acc 0.43 (rand 0.57) | remove pos+vel: acc 0.26  (248s)
+[subspace] dinowm pred_04   d= 6464 | test R2 pos 0.99 vel 0.81 acc 0.48 | cos(pos,vel) max 0.44 | remove pos (360 dims): vel 0.48 (rand 0.80) acc 0.29 (rand 0.48) | remove pos+vel: acc 0.20  (234s)
+[subspace] dinowm pred_06   d= 6464 | test R2 pos 0.98 vel 0.64 acc 0.32 | cos(pos,vel) max 0.82 | remove pos (360 dims): vel 0.34 (rand 0.63) acc 0.16 (rand 0.32) | remove pos+vel: acc 0.12  (229s)
+[subspace] wrote /sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/subspace_dinowm_602020.json

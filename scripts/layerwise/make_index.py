@@ -36,6 +36,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--per-ep', type=int, default=8)
     ap.add_argument('--train-frac', type=float, default=0.6)
+    ap.add_argument('--val-frac', type=float, default=0.0,
+                    help='split this fraction of episodes off the held-out part as validation '
+                         '(0.2 -> 60/20/20 train/val/test). Samples are identical for any value, '
+                         'so feature caches built for one split stay valid for the other.')
     ap.add_argument('--seed', type=int, default=0)
     ap.add_argument('--out', default='/sfs/weka/scratch/qxe3fj/JEPA/results/layerwise/index.npz')
     args = ap.parse_args()
@@ -48,7 +52,12 @@ def main():
     n_ep = len(lens)
     perm = rng.permutation(n_ep)
     train_eps = np.zeros(n_ep, bool)
-    train_eps[perm[: int(round(args.train_frac * n_ep))]] = True
+    n_tr = int(round(args.train_frac * n_ep))
+    n_va = int(round(args.val_frac * n_ep))
+    train_eps[perm[:n_tr]] = True
+    split_ep = np.full(n_ep, 2, np.int8)          # 0 train, 1 val, 2 test
+    split_ep[perm[:n_tr]] = 0
+    split_ep[perm[n_tr:n_tr + n_va]] = 1
 
     ep, t = [], []
     for e in range(n_ep):
@@ -80,12 +89,14 @@ def main():
     act_blocks = action[act_rows].reshape(len(ep), 3, FS * action.shape[1])
 
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-    np.savez(args.out, episode=ep, t=t, rows=rows, is_train=train_eps[ep],
+    np.savez(args.out, episode=ep, t=t, rows=rows, is_train=train_eps[ep], split=split_ep[ep],
              act_blocks=act_blocks.astype(np.float32),
              action_mean=action.mean(0), action_std=action.std(0),
              **{f'y_{k}': v.astype(np.float32) for k, v in tg.items()})
-    print(f'[index] episodes {n_ep} (train {train_eps.sum()}, val {n_ep - train_eps.sum()}); '
-          f'samples {len(ep)} (train {train_eps[ep].sum()}, val {(~train_eps[ep]).sum()}) -> {args.out}')
+    sp = split_ep[ep]
+    print(f'[index] episodes {n_ep}: train {(split_ep == 0).sum()} / val {(split_ep == 1).sum()} / '
+          f'test {(split_ep == 2).sum()}; samples train {(sp == 0).sum()} / val {(sp == 1).sum()} / '
+          f'test {(sp == 2).sum()} -> {args.out}')
 
 
 if __name__ == '__main__':

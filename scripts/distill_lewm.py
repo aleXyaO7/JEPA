@@ -86,6 +86,8 @@ def main():
     tcfg = json.loads((ckroot / tname / 'config.json').read_text())
     scfg = student_config(tcfg)
     run = f'lewm_{args.env}_student_{args.mode}'
+    if args.seed != 3072:  # first seed keeps the original name; others get a suffix
+        run += f'_s{args.seed}'
     out = ckroot / run
     out.mkdir(parents=True, exist_ok=True)
     (out / 'intermediate').mkdir(exist_ok=True)
