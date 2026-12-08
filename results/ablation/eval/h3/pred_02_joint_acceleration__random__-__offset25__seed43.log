@@ -1,10 +1,10 @@
-[2026-12-07 21:21:42,061][datasets][INFO] - JAX version 0.10.2 available.
-21:21:43 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
-[2026-12-07 21:21:43,953][root][INFO] - Cached 'action' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
-[2026-12-07 21:21:43,979][root][INFO] - Cached 'proprio' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
-[2026-12-07 21:21:44,014][root][INFO] - Cached 'state' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
-[2026-12-07 21:21:45,067][stable_worldmodel.wm.utils][INFO] - Loading checkpoint from folder /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm-pusht...
-21:21:45 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[2026-12-07 22:46:55,274][datasets][INFO] - JAX version 0.10.2 available.
+22:46:57 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-07 22:46:57,226][root][INFO] - Cached 'action' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 22:46:57,253][root][INFO] - Cached 'proprio' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 22:46:57,287][root][INFO] - Cached 'state' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 22:46:58,401][stable_worldmodel.wm.utils][INFO] - Loading checkpoint from folder /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm-pusht...
+22:46:58 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
 [ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
 /scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/gymnasium/spaces/box.py:486: UserWarning: [33mWARN: Casting input x to numpy array.[0m
   gym.logger.warn("Casting input x to numpy array.")
@@ -22,304 +22,232 @@
  2079916 2087398 2177118 2200672 2206241 2221198 2229292 2249837 2312180
  2331575]
 [eval] saving videos to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints (one env_{i}.mp4 per env)
-Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__random__-__offset25__seed43.txt', '+plan_config.history_len=3']
-21:22:09 | ERROR | richuru.py  | Exception:
-Traceback (most recent call last):
-
-> File "/sfs/weka/scratch/qxe3fj/JEPA/scripts/layerwise/eval_ablation.py", line 111, in <module>
-    runpy.run_path(sys.argv[0], run_name='__main__')
-    │     │        │   └ ['/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py', '--config-name', 'pusht', 'policy=lewm-pusht'...
-    │     │        └ <module 'sys' (built-in)>
-    │     └ <function run_path at 0x7f5ef045b4c0>
-    └ <module 'runpy' (frozen)>
-
-  File "<frozen runpy>", line 291, in run_path
-  File "<frozen runpy>", line 98, in _run_module_code
-  File "<frozen runpy>", line 88, in _run_code
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py", line 253, in <module>
-    run()
-    └ <function run at 0x7f5da0bcba60>
-
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/main.py", line 94, in decorated_main
-    _run_hydra(
-    └ <function _run_hydra at 0x7f5dba92dd00>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 394, in _run_hydra
-    _run_app(
-    └ <function _run_app at 0x7f5dba92dda0>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 457, in _run_app
-    run_and_report(
-    └ <function run_and_report at 0x7f5dba92dc60>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 223, in run_and_report
-    raise ex
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 220, in run_and_report
-    return func()
-           └ <function _run_app.<locals>.<lambda> at 0x7f5da0976520>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 458, in <lambda>
-    lambda: hydra.run(
-            │     └ <function Hydra.run at 0x7f5dba640fe0>
-            └ <hydra._internal.hydra.Hydra object at 0x7f5da0bf0050>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/hydra.py", line 132, in run
-    _ = ret.return_value
-        │   └ <property object at 0x7f5dba8d7e20>
-        └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50',...
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/core/utils.py", line 263, in return_value
-    raise self._return_value
-          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
-          └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50',...
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/core/utils.py", line 189, in run_job
-    ret.return_value = task_function(task_cfg)
-    │   │              │             └ {'cache_dir': None, 'solver': {'_target_': 'stable_worldmodel.planning.solver.CEMSolver', 'cost': '???', 'batch_size': 1, 'nu...
-    │   │              └ <function run at 0x7f5da0bcb880>
-    │   └ <property object at 0x7f5dba8d7e20>
-    └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50',...
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py", line 221, in run
-    metrics = world.evaluate(
-              │     └ <function World.evaluate at 0x7f5da09360c0>
-              └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 244, in evaluate
-    return self._evaluate_from_dataset(
-           │    └ <function World._evaluate_from_dataset at 0x7f5da0936480>
-           └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 626, in _evaluate_from_dataset
-    self._run(max_steps=eval_budget, mode=mode, on_step=on_step)
-    │    │              │                 │             └ <function World._evaluate_from_dataset.<locals>.on_step at 0x7f5d200e2b60>
-    │    │              │                 └ 'wait'
-    │    │              └ 50
-    │    └ <function World._run at 0x7f5da0936200>
-    └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 388, in _run
-    for env_idx, ep_count in self._run_iter(
-                             │    └ <function World._run_iter at 0x7f5da09362a0>
-                             └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 435, in _run_iter
-    actions = self._get_actions()
-              │    └ <function World._get_actions at 0x7f5da0936340>
-              └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 482, in _get_actions
-    return self.policy.get_action(self.infos)
-           │    │      │          │    └ {'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], [...
-           │    │      │          └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-           │    │      └ <function WorldModelPolicy.get_action at 0x7f5da09345e0>
-           │    └ <stable_worldmodel.policy.WorldModelPolicy object at 0x7f5d2a1f9650>
-           └ <stable_worldmodel.world.world.World object at 0x7f5ed59b9b10>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/policy.py", line 497, in get_action
-    outputs = self.solver(sliced, init_action=sliced_init)
-              │    │      │                   └ None
-              │    │      └ {'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], [...
-              │    └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f5d2a20ab90>
-              └ <stable_worldmodel.policy.WorldModelPolicy object at 0x7f5d2a1f9650>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/solver/cem.py", line 95, in __call__
-    return self.solve(*args, **kwargs)
-           │    │      │       └ {'init_action': None}
-           │    │      └ ({'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ...
-           │    └ <function CEMSolver.solve at 0x7f5da0910cc0>
-           └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f5d2a20ab90>
-
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
-    return func(*args, **kwargs)
-           │     │       └ {'init_action': None}
-           │     └ (<stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f5d2a20ab90>, {'env_name': [['PushT'], ['PushT'], ['PushT'], [...
-           └ <function CEMSolver.solve at 0x7f5da0910c20>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/solver/cem.py", line 215, in solve
-    costs = self.cost.get_cost(expanded_infos, candidates)
-            │    │    │        │               └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
-            │    │    │        │                           [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
-            │    │    │        └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[176.2973, 153.4713]],
-            │    │    │          
-            │    │    │                   [[176.2973, 153.4713]],
-            │    │    │          
-            │    │    │                   [[176.297...
-            │    │    └ <function ShootingCostEvaluator.get_cost at 0x7f5da08e5ee0>
-            │    └ ShootingCostEvaluator(
-            │        (model): LeWM(
-            │          (encoder): ViTModel(
-            │            (embeddings): ViTEmbeddings(
-            │              (patch_embeddings...
-            └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f5d2a20ab90>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/evaluator.py", line 174, in get_cost
-    info_dict = self._rollout(info_dict, action_candidates)
-                │    │        │          └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
-                │    │        │                      [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
-                │    │        └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[176.2973, 153.4713]],
-                │    │          
-                │    │                   [[176.2973, 153.4713]],
-                │    │          
-                │    │                   [[176.297...
-                │    └ <function ShootingCostEvaluator._rollout at 0x7f5da08e5da0>
-                └ ShootingCostEvaluator(
-                    (model): LeWM(
-                      (encoder): ViTModel(
-                        (embeddings): ViTEmbeddings(
-                          (patch_embeddings...
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/evaluator.py", line 156, in _rollout
-    info_dict = self.model.rollout(info_dict, action_candidates)
-                │                  │          └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
-                │                  │                      [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
-                │                  └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[176.2973, 153.4713]],
-                │                    
-                │                             [[176.2973, 153.4713]],
-                │                    
-                │                             [[176.297...
-                └ ShootingCostEvaluator(
-                    (model): LeWM(
-                      (encoder): ViTModel(
-                        (embeddings): ViTEmbeddings(
-                          (patch_embeddings...
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/lewm.py", line 114, in rollout
-    emb_list.append(self.predict(emb_trunc, act_trunc)[:, -1])
-    │        │      │    │       │          └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
-    │        │      │    │       │            
-    │        │      │    │       │                    [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
-    │        │      │    │       └ tensor([[[-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0.0536, -0.3076]],
-    │        │      │    │         
-    │        │      │    │                 [[-0.4700,  0.1558, -0.1403,  ..., -0.4092, ...
-    │        │      │    └ <function LeWM.predict at 0x7f5dbabcca40>
-    │        │      └ LeWM(
-    │        │          (encoder): ViTModel(
-    │        │            (embeddings): ViTEmbeddings(
-    │        │              (patch_embeddings): ViTPatchEmbeddings(
-    │        │                (projecti...
-    │        └ <method 'append' of 'list' objects>
-    └ [tensor([[-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0.0536, -0.3076],
-              [-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0....
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/lewm.py", line 48, in predict
-    preds = self.predictor(emb, act_emb)
-            │              │    └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
-            │              │      
-            │              │              [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
-            │              └ tensor([[[-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0.0536, -0.3076]],
-            │                
-            │                        [[-0.4700,  0.1558, -0.1403,  ..., -0.4092, ...
-            └ LeWM(
-                (encoder): ViTModel(
-                  (embeddings): ViTEmbeddings(
-                    (patch_embeddings): ViTPatchEmbeddings(
-                      (projecti...
-
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           │    │           │       └ {}
-           │    │           └ (tensor([[[-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0.0536, -0.3076]],
-           │    │             
-           │    │                     [[-0.4700,  0.1558, -0.1403,  ..., -0.4092,...
-           │    └ <function Module._call_impl at 0x7f5df8850e00>
-           └ Predictor(
-               (dropout): Dropout(p=0.0, inplace=False)
-               (transformer): Transformer(
-                 (norm): LayerNorm((192,), eps=1e-05, ...
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
-    return forward_call(*args, **kwargs)
-           │             │       └ {}
-           │             └ (tensor([[[-0.4700,  0.1558, -0.1403,  ..., -0.4092, -0.0536, -0.3076]],
-           │               
-           │                       [[-0.4700,  0.1558, -0.1403,  ..., -0.4092,...
-           └ <bound method Predictor.forward of Predictor(
-               (dropout): Dropout(p=0.0, inplace=False)
-               (transformer): Transformer(
-                 (n...
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/module.py", line 293, in forward
-    x = self.transformer(x, c)
-        │                │  └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
-        │                │    
-        │                │            [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
-        │                └ tensor([[[ 0.3658,  0.2197,  3.1062,  ..., -1.1430,  0.8594,  1.1835]],
-        │                  
-        │                          [[ 0.3658,  0.2197,  3.1062,  ..., -1.1430, ...
-        └ Predictor(
-            (dropout): Dropout(p=0.0, inplace=False)
-            (transformer): Transformer(
-              (norm): LayerNorm((192,), eps=1e-05, ...
-
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           │    │           │       └ {}
-           │    │           └ (tensor([[[ 0.3658,  0.2197,  3.1062,  ..., -1.1430,  0.8594,  1.1835]],
-           │    │             
-           │    │                     [[ 0.3658,  0.2197,  3.1062,  ..., -1.1430,...
-           │    └ <function Module._call_impl at 0x7f5df8850e00>
-           └ Transformer(
-               (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-               (layers): ModuleList(
-                 (0-5): 6 x Condition...
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
-    return forward_call(*args, **kwargs)
-           │             │       └ {}
-           │             └ (tensor([[[ 0.3658,  0.2197,  3.1062,  ..., -1.1430,  0.8594,  1.1835]],
-           │               
-           │                       [[ 0.3658,  0.2197,  3.1062,  ..., -1.1430,...
-           └ <bound method Transformer.forward of Transformer(
-               (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-               (layers):...
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/module.py", line 172, in forward
-    x = block(x) if isinstance(block, Block) else block(x, c)
-        │     │                │      │           │     │  └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
-        │     │                │      │           │     │    
-        │     │                │      │           │     │            [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
-        │     │                │      │           │     └ tensor([[[ 0.3842,  0.2202,  3.5111,  ..., -1.2518,  1.0491,  1.2156]],
-        │     │                │      │           │       
-        │     │                │      │           │               [[ 0.4170,  0.2022,  3.7064,  ..., -1.3013, ...
-        │     │                │      │           └ ConditionalBlock(
-        │     │                │      │               (attn): Attention(
-        │     │                │      │                 (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-        │     │                │      │                 (attend): Softma...
-        │     │                │      └ <class 'stable_worldmodel.wm.lewm.module.Block'>
-        │     │                └ ConditionalBlock(
-        │     │                    (attn): Attention(
-        │     │                      (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-        │     │                      (attend): Softma...
-        │     └ tensor([[[ 0.3842,  0.2202,  3.5111,  ..., -1.2518,  1.0491,  1.2156]],
-        │       
-        │               [[ 0.4170,  0.2022,  3.7064,  ..., -1.3013, ...
-        └ ConditionalBlock(
-            (attn): Attention(
-              (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-              (attend): Softma...
-
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           │    │           │       └ {}
-           │    │           └ (tensor([[[ 0.3842,  0.2202,  3.5111,  ..., -1.2518,  1.0491,  1.2156]],
-           │    │             
-           │    │                     [[ 0.4170,  0.2022,  3.7064,  ..., -1.3013,...
-           │    └ <function Module._call_impl at 0x7f5df8850e00>
-           └ ConditionalBlock(
-               (attn): Attention(
-                 (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-                 (attend): Softma...
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1879, in _call_impl
-    return inner()
-           └ <function Module._call_impl.<locals>.inner at 0x7f5d201063e0>
-  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1840, in inner
-    hook_result = hook(self, args, result)
-                  │    │     │     └ tensor([[[ 0.3161,  0.2469,  3.9311,  ..., -1.2711,  1.1996,  1.2234]],
-                  │    │     │       
-                  │    │     │               [[ 0.3740,  0.0997,  4.1522,  ..., -1.3257, ...
-                  │    │     └ (tensor([[[ 0.3842,  0.2202,  3.5111,  ..., -1.2518,  1.0491,  1.2156]],
-                  │    │       
-                  │    │               [[ 0.4170,  0.2022,  3.7064,  ..., -1.3013,...
-                  │    └ ConditionalBlock(
-                  │        (attn): Attention(
-                  │          (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
-                  │          (attend): Softma...
-                  └ <__main__.TokenEdit object at 0x7f5d2a2062d0>
-
-  File "/sfs/weka/scratch/qxe3fj/JEPA/scripts/layerwise/eval_ablation.py", line 63, in __call__
-    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
-
-RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:243: UserWarning: [33mWARN: The infos returned by `reset` and the following `step` share an object, therefore, modifying one will modify the other. Environments should return new info data on every call as users commonly keep the data returned to them.[0m
+  logger.warn(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:243: UserWarning: [33mWARN: The infos returned by `step` and the following `step` share an object, therefore, modifying one will modify the other. Environments should return new info data on every call as users commonly keep the data returned to them.[0m
+  logger.warn(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/lance/__init__.py:358: UserWarning: lance is not fork-safe. If you are using multiprocessing, use spawn or forkserver instead.
+  warnings.warn(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/subprocess.py:1885: RuntimeWarning: lancedb fork support is experimental: the internal async runtime has been reset in the forked child, but a small chance of deadlock remains if other state was mid-operation at fork time. The 'forkserver' or 'spawn' multiprocessing start method is likely a safer alternative.
+  self.pid = _fork_exec(
+CEM solve time: 57.9181 seconds
+CEM solve time: 44.5594 seconds
+{'success_rate': 33.0, 'episode_successes': array([False,  True, False, False, False, False, False, False, False,
+       False, False, False,  True, False,  True, False, False,  True,
+       False, False,  True, False,  True, False,  True, False,  True,
+       False, False,  True, False,  True,  True, False, False,  True,
+       False,  True, False, False, False, False,  True, False, False,
+       False,  True, False, False,  True,  True, False, False,  True,
+        True,  True,  True, False, False, False, False, False,  True,
+        True, False,  True, False,  True, False, False, False,  True,
+       False,  True, False, False, False,  True,  True, False, False,
+       False, False, False,  True, False, False, False, False, False,
+       False,  True,  True, False, False, False,  True, False, False,
+       False]), 'seeds': None}
+[eval] videos saved to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints

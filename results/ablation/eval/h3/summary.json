@@ -16,5 +16,77 @@
       31.0,
       47.0
     ]
+  },
+  "pred_02_joint_acceleration__property__-__offset25": {
+    "mean": 35.666666666666664,
+    "std": 3.299831645537222,
+    "per_seed": [
+      38.0,
+      31.0,
+      38.0
+    ]
+  },
+  "pred_02_joint_acceleration__property__-__offset50": {
+    "mean": 16.666666666666668,
+    "std": 3.299831645537222,
+    "per_seed": [
+      19.0,
+      12.0,
+      19.0
+    ]
+  },
+  "pred_02_joint_acceleration__random__-__offset25": {
+    "mean": 38.666666666666664,
+    "std": 4.027681991198191,
+    "per_seed": [
+      42.0,
+      33.0,
+      41.0
+    ]
+  },
+  "pred_02_joint_acceleration__random__-__offset50": {
+    "mean": 11.666666666666666,
+    "std": 2.624669291337271,
+    "per_seed": [
+      14.000000000000002,
+      13.0,
+      8.0
+    ]
+  },
+  "pred_05_joint_velocity__property__-__offset25": {
+    "mean": 32.333333333333336,
+    "std": 3.299831645537222,
+    "per_seed": [
+      37.0,
+      30.0,
+      30.0
+    ]
+  },
+  "pred_05_joint_velocity__property__-__offset50": {
+    "mean": 10.0,
+    "std": 3.265986323710905,
+    "per_seed": [
+      6.0,
+      10.0,
+      14.000000000000002
+    ]
+  },
+  "pred_05_joint_velocity__random__-__offset25": {
+    "mean": 32.0,
+    "std": 3.559026084010437,
+    "per_seed": [
+      34.0,
+      27.0,
+      35.0
+    ]
+  },
+  "pred_05_joint_velocity__random__-__offset50": {
+    "mean": 9.666666666666666,
+    "std": 2.8674417556808756,
+    "per_seed": [
+      10.0,
+      6.0,
+      13.0
+    ]
   }
 }
