@@ -1,0 +1,7 @@
+- policy=lewm-pusht
+- seed=43
+- eval.num_eval=100
+- eval.goal_offset_steps=25
+- eval.eval_budget=50
+- output.filename=ablation_h3_pred_05_joint_velocity__random__-__offset25__seed43.txt
+- +plan_config.history_len=3

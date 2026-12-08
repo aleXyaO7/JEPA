@@ -9,11 +9,110 @@
     ]
   },
   "baseline__offset50": {
-    "mean": 35.0,
-    "std": 2.0,
+    "mean": 38.0,
+    "std": 4.546060565661952,
     "per_seed": [
       37.0,
-      33.0
+      33.0,
+      44.0
+    ]
+  },
+  "pred_02_acceleration__property__-__offset25": {
+    "mean": 48.0,
+    "std": 5.0,
+    "per_seed": [
+      53.0,
+      43.0
+    ]
+  },
+  "pred_05_velocity__property__-__offset25": {
+    "mean": 24.666666666666668,
+    "std": 2.3570226039551603,
+    "per_seed": [
+      28.000000000000004,
+      23.0,
+      23.0
+    ]
+  },
+  "pred_05_velocity__property__-__offset50": {
+    "mean": 6.666666666666667,
+    "std": 2.0548046676563256,
+    "per_seed": [
+      4.0,
+      7.000000000000001,
+      9.0
+    ]
+  },
+  "pred_05_velocity__random__-__offset25": {
+    "mean": 14.0,
+    "std": 1.632993161855452,
+    "per_seed": [
+      12.0,
+      16.0,
+      14.000000000000002
+    ]
+  },
+  "pred_05_velocity__random__-__offset50": {
+    "mean": 3.3333333333333335,
+    "std": 0.4714045207910317,
+    "per_seed": [
+      3.0,
+      4.0,
+      3.0
+    ]
+  },
+  "proj_position__property__encode+pred__offset25": {
+    "mean": 20.333333333333332,
+    "std": 4.784233364802441,
+    "per_seed": [
+      27.0,
+      16.0,
+      18.0
+    ]
+  },
+  "proj_position__property__encode+pred__offset50": {
+    "mean": 5.0,
+    "std": 1.4142135623730956,
+    "per_seed": [
+      4.0,
+      4.0,
+      7.000000000000001
+    ]
+  },
+  "proj_position__property__encode__offset25": {
+    "mean": 31.666666666666668,
+    "std": 2.624669291337269,
+    "per_seed": [
+      33.0,
+      28.000000000000004,
+      34.0
+    ]
+  },
+  "proj_position__property__encode__offset50": {
+    "mean": 12.666666666666666,
+    "std": 3.2998316455372216,
+    "per_seed": [
+      15.0,
+      8.0,
+      15.0
+    ]
+  },
+  "proj_position__random__encode+pred__offset25": {
+    "mean": 7.333333333333333,
+    "std": 1.247219128924647,
+    "per_seed": [
+      7.000000000000001,
+      9.0,
+      6.0
+    ]
+  },
+  "proj_position__random__encode+pred__offset50": {
+    "mean": 3.0,
+    "std": 1.632993161855452,
+    "per_seed": [
+      5.0,
+      1.0,
+      3.0
     ]
   }
 }

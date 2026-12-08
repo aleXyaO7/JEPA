@@ -53,20 +53,28 @@ class TokenEdit:
     def __init__(self, mu, sd, Q, joint, dev):
         f = lambda a: torch.as_tensor(np.asarray(a), dtype=torch.float32, device=dev)
         self.mu, self.sd, self.Q, self.joint = f(mu), f(sd), f(Q), joint
-        self.calls = 0
+        self.calls = self.edited = 0
 
     def __call__(self, module, inputs, x):
         B, T, D = x.shape
         self.calls += 1
+        if self.mu.device != x.device:            # model is moved to cuda after loading
+            self.mu, self.sd, self.Q = self.mu.to(x.device), self.sd.to(x.device), self.Q.to(x.device)
         if self.joint:
             if T != 3:
-                raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+                # history warm-up: the first plans of an episode see < 3 real frames, so
+                # the first rollout windows are shorter; leave those unedited (counted)
+                if self.calls % 2000 == 1:
+                    print(f'[ablation] joint edit: {self.edited}/{self.calls} predictor calls edited '
+                          f'(windows with T<3 skipped)', flush=True)
+                return x
             z = x.float().reshape(B, 1, T * D)
             mu, sd = self.mu.reshape(1, 1, -1), self.sd.reshape(1, 1, -1)
         else:
             z, mu, sd = x.float(), self.mu.reshape(-1, D)[:T], self.sd.reshape(-1, D)[:T]
         zs = (z - mu) / sd
         z = z - sd * ((zs @ self.Q) @ self.Q.T)
+        self.edited += 1
         return z.reshape(B, T, D).to(x.dtype)
 
 

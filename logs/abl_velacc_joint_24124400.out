@@ -14,3 +14,157 @@ CONDS=-/none/- pred_05_joint_velocity/property/- pred_05_joint_velocity/random/-
 [ablation] none (baseline)
 {'success_rate': 37.0, 'episode_successes': array([False,  True, False, False, False, False, False, False,  True,
 ===== baseline__offset50__seed43 =====
+[ablation] none (baseline)
+{'success_rate': 31.0, 'episode_successes': array([False,  True, False, False, False, False, False,  True,  True,
+===== baseline__offset50__seed44 =====
+[ablation] none (baseline)
+{'success_rate': 47.0, 'episode_successes': array([ True, False,  True, False, False, False, False, False, False,
+===== pred_05_joint_velocity__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__prope
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__prope
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__prope
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__prop
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__prop
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__prop
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__rando
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__rando
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_05_joint_velocity__rando
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__rand
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__rand
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_05_joint_velocity__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_05_joint_velocity__rand
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__p
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__p
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__p
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__r
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__r
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h3_pred_02_joint_acceleration__r
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+===== pred_02_joint_acceleration__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h3_pred_02_joint_acceleration__
+          │    └ RuntimeError('joint basis needs 3-token windows, got T=1: plan with history_len=3')
+    raise RuntimeError(f'joint basis needs 3-token windows, got T={T}: plan with history_len=3')
+RuntimeError: joint basis needs 3-token windows, got T=1: plan with history_len=3
+## /sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h3
+| condition | offset | success % (mean ± std over seeds) | seeds |
+|---|---|---|---|
+| baseline | 25 | 88.0 ± 2.4 | 3 |
+| baseline | 50 | 38.3 ± 6.6 | 3 |

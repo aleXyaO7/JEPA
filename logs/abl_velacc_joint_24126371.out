@@ -1,0 +1,208 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+CONDS=-/none/- pred_05_joint_velocity/property/- pred_05_joint_velocity/random/- pred_02_joint_acceleration/property/- pred_02_joint_acceleration/random/-  EXTRA=+plan_config.history_len=3  OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h3
+skip baseline__offset25__seed42 (done)
+skip baseline__offset25__seed43 (done)
+skip baseline__offset25__seed44 (done)
+skip baseline__offset50__seed42 (done)
+skip baseline__offset50__seed43 (done)
+skip baseline__offset50__seed44 (done)
+===== pred_05_joint_velocity__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 37.0, 'episode_successes': array([False, False, False, False, False,  True, False, False, False,
+===== pred_05_joint_velocity__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 30.0, 'episode_successes': array([ True, False,  True, False,  True, False, False, False, False,
+===== pred_05_joint_velocity__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 30.0, 'episode_successes': array([False,  True,  True, False,  True,  True, False,  True,  True,
+===== pred_05_joint_velocity__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 6.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_joint_velocity__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 10.0, 'episode_successes': array([False, False, False, False, False, False, False, False,  True,
+===== pred_05_joint_velocity__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 14.000000000000002, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_joint_velocity__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 34.0, 'episode_successes': array([False,  True, False, False,  True, False, False, False, False,
+===== pred_05_joint_velocity__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 27.0, 'episode_successes': array([ True, False, False, False,  True, False, False,  True, False,
+===== pred_05_joint_velocity__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 35.0, 'episode_successes': array([ True, False,  True, False,  True,  True, False,  True, False,
+===== pred_05_joint_velocity__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 10.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_joint_velocity__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 6.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_joint_velocity__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_05 joint=True removed_dims=205 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_joint_velocity.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 13.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_02_joint_acceleration__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 38.0, 'episode_successes': array([False,  True, False, False,  True, False, False, False, False,
+===== pred_02_joint_acceleration__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 31.0, 'episode_successes': array([False, False,  True, False, False,  True, False, False, False,
+===== pred_02_joint_acceleration__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 38.0, 'episode_successes': array([ True,  True,  True, False,  True, False, False, False,  True,
+===== pred_02_joint_acceleration__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 19.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_02_joint_acceleration__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 12.0, 'episode_successes': array([ True,  True, False, False, False,  True, False, False, False,
+===== pred_02_joint_acceleration__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_02 joint=True removed_dims=132 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_joint_acceleration.npz
+[ablation] joint edit: 0/1 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 1200/2001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 2400/4001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 3600/6001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 4800/8001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 6000/10001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 7200/12001 predictor calls edited (windows with T<3 skipped)
+[ablation] joint edit: 8400/14001 predictor calls edited (windows with T<3 skipped)
+{'success_rate': 19.0, 'episode_successes': array([False, False, False, False, False, False, False,  True, False,
+===== pred_02_joint_acceleration__random__-__offset25__seed42 =====

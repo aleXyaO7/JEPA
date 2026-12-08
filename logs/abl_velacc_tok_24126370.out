@@ -1,0 +1,58 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+CONDS=pred_05_velocity/property/- pred_05_velocity/random/- pred_02_acceleration/property/- pred_02_acceleration/random/-  EXTRA=  OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h1
+===== pred_05_velocity__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 28.000000000000004, 'episode_successes': array([ True,  True, False,  True, False, False, False, False, False,
+===== pred_05_velocity__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 23.0, 'episode_successes': array([ True, False, False, False, False, False, False,  True, False,
+===== pred_05_velocity__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 23.0, 'episode_successes': array([ True, False, False, False, False, False, False, False,  True,
+===== pred_05_velocity__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 4.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_velocity__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 7.000000000000001, 'episode_successes': array([False, False, False, False, False, False, False,  True,  True,
+===== pred_05_velocity__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 9.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_velocity__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 12.0, 'episode_successes': array([ True, False, False, False, False, False, False, False, False,
+===== pred_05_velocity__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 16.0, 'episode_successes': array([ True, False, False, False, False, False, False,  True, False,
+===== pred_05_velocity__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 14.000000000000002, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_velocity__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 3.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_05_velocity__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 4.0, 'episode_successes': array([False, False, False, False, False, False, False,  True, False,
+===== pred_05_velocity__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+{'success_rate': 3.0, 'episode_successes': array([False, False, False, False, False, False, False, False, False,
+===== pred_02_acceleration__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 53.0, 'episode_successes': array([False,  True,  True,  True,  True,  True, False, False, False,
+===== pred_02_acceleration__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 43.0, 'episode_successes': array([ True, False,  True,  True,  True,  True, False,  True, False,
+===== pred_02_acceleration__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 51.0, 'episode_successes': array([ True,  True, False, False, False,  True, False,  True, False,
+===== pred_02_acceleration__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 20.0, 'episode_successes': array([ True, False, False, False, False, False, False, False, False,
+===== pred_02_acceleration__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 21.0, 'episode_successes': array([False, False, False, False, False, False, False, False,  True,
+===== pred_02_acceleration__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+{'success_rate': 30.0, 'episode_successes': array([False, False,  True, False, False, False, False, False, False,
+===== pred_02_acceleration__random__-__offset25__seed42 =====

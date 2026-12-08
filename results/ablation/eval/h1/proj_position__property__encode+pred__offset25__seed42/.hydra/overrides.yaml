@@ -1,0 +1,6 @@
+- policy=lewm-pusht
+- seed=42
+- eval.num_eval=100
+- eval.goal_offset_steps=25
+- eval.eval_budget=50
+- output.filename=ablation_h1_proj_position__property__encode+pred__offset25__seed42.txt
