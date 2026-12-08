@@ -1,0 +1,6 @@
+- policy=lewm-pusht
+- seed=44
+- eval.num_eval=100
+- eval.goal_offset_steps=50
+- eval.eval_budget=100
+- output.filename=ablation_h1_pred_02_acceleration__random__-__offset50__seed44.txt

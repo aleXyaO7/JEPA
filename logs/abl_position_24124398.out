@@ -1,0 +1,19 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+CONDS=-/none/- proj_position/property/encode+pred proj_position/random/encode+pred proj_position/property/encode  EXTRA=  OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h1
+===== baseline__offset25__seed42 =====
+[ablation] none (baseline)
+{'success_rate': 89.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True, False,  True,
+===== baseline__offset25__seed43 =====
+[ablation] none (baseline)
+{'success_rate': 84.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True,  True,  True,  True,
+===== baseline__offset25__seed44 =====
+[ablation] none (baseline)
+{'success_rate': 89.0, 'episode_successes': array([ True,  True,  True,  True,  True,  True, False,  True,  True,
+===== baseline__offset50__seed42 =====
+[ablation] none (baseline)
+{'success_rate': 37.0, 'episode_successes': array([False,  True, False, False, False,  True, False, False,  True,
+===== baseline__offset50__seed43 =====
+[ablation] none (baseline)
+{'success_rate': 33.0, 'episode_successes': array([False,  True, False, False, False, False, False, False,  True,
+===== baseline__offset50__seed44 =====

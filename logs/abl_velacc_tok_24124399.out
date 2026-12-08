@@ -1,0 +1,128 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 81920 MiB
+CONDS=pred_05_velocity/property/- pred_05_velocity/random/- pred_02_acceleration/property/- pred_02_acceleration/random/-  EXTRA=  OUT=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h1
+===== pred_05_velocity__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__property__-
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__property__-
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__property__-
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__property__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__property__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__property__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__random__-__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__random__-__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_05_velocity__random__-__
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__random__-_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__random__-_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_05_velocity__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__random__-_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset25__seed42 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__propert
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset25__seed43 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__propert
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset25__seed44 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__propert
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset50__seed42 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__proper
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset50__seed43 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__proper
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__property__-__offset50__seed44 =====
+[ablation] mode=property site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__proper
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset25__seed42 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__random_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset25__seed43 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__random_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset25__seed44 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=25', 'eval.eval_budget=50', 'output.filename=ablation_h1_pred_02_acceleration__random_
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset50__seed42 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=42', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__random
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset50__seed43 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__random
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+===== pred_02_acceleration__random__-__offset50__seed44 =====
+[ablation] mode=random site=pred_02 joint=False removed_dims=48 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_02_acceleration.npz
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=44', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_02_acceleration__random
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!
+## /sfs/weka/scratch/qxe3fj/JEPA/results/ablation/eval/h1
+| condition | offset | success % (mean ± std over seeds) | seeds |
+|---|---|---|---|
+| baseline | 25 | 87.3 ± 2.4 | 3 |
+| baseline | 50 | 35.0 ± 2.0 | 2 |

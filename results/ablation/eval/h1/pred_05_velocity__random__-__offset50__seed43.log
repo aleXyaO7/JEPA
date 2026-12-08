@@ -1,0 +1,332 @@
+[2026-12-07 20:53:10,086][datasets][INFO] - JAX version 0.10.2 available.
+20:53:12 | INFO  | atomic_chec~| [atomic_save] installed crash-safe checkpoint plugin (write to sibling .tmp + fsync + atomic rename)
+[2026-12-07 20:53:12,254][root][INFO] - Cached 'action' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 20:53:12,279][root][INFO] - Cached 'proprio' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 20:53:12,312][root][INFO] - Cached 'state' from '/sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/datasets/pusht_expert_train.h5'
+[2026-12-07 20:53:13,418][stable_worldmodel.wm.utils][INFO] - Loading checkpoint from folder /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints/lewm-pusht...
+20:53:13 | INFO  | utils.py    | Created ViT-tiny from scratch with config: {'hidden_size': 192, 'num_hidden_layers': 12, 'num_attention_heads': 3, 'intermediate_size': 768, 'image_size': 224, 'patch_size': 14}
+[ablation] mode=random site=pred_05 joint=False removed_dims=85 basis=/sfs/weka/scratch/qxe3fj/JEPA/results/ablation/basis_pred_05_velocity.npz
+/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/gymnasium/spaces/box.py:486: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+1402587 valid starting points found for evaluation.
+[  10519   36106   53391   82440   83206  104444  109993  118646  174168
+  195906  196183  222329  252622  288386  289993  310513  311220  324566
+  342088  355522  449230  526748  580078  618279  625065  638272  643545
+  647298  647486  669011  695941  710380  722972  758763  765858  798669
+  800400  893990  914498  914688  938124  941378  980100  987393  992071
+  996711  997747 1059210 1059324 1074315 1093885 1105141 1146561 1186434
+ 1197465 1199210 1254799 1264331 1272814 1290599 1296668 1309453 1326498
+ 1357701 1365623 1365953 1379666 1381657 1392946 1412401 1424837 1495647
+ 1523792 1561706 1577161 1623563 1631957 1641800 1751239 1752437 1770014
+ 1806494 1875174 1920901 1960053 1961891 1972644 1977261 1988924 2014961
+ 2071751 2080259 2173810 2195854 2201918 2217005 2224686 2243914 2310045
+ 2331315]
+[eval] saving videos to /sfs/weka/scratch/qxe3fj/JEPA/stablewm_home/checkpoints (one env_{i}.mp4 per env)
+Error executing job with overrides: ['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100', 'output.filename=ablation_h1_pred_05_velocity__random__-__offset50__seed43.txt']
+20:53:38 | ERROR | richuru.py  | Exception:
+Traceback (most recent call last):
+
+> File "/sfs/weka/scratch/qxe3fj/JEPA/scripts/layerwise/eval_ablation.py", line 111, in <module>
+    runpy.run_path(sys.argv[0], run_name='__main__')
+    │     │        │   └ ['/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py', '--config-name', 'pusht', 'policy=lewm-pusht'...
+    │     │        └ <module 'sys' (built-in)>
+    │     └ <function run_path at 0x7f90eebe7560>
+    └ <module 'runpy' (frozen)>
+
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py", line 253, in <module>
+    run()
+    └ <function run at 0x7f8f9f167b00>
+
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/main.py", line 94, in decorated_main
+    _run_hydra(
+    └ <function _run_hydra at 0x7f8fb8f51da0>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 394, in _run_hydra
+    _run_app(
+    └ <function _run_app at 0x7f8fb8f51e40>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 457, in _run_app
+    run_and_report(
+    └ <function run_and_report at 0x7f8fb8f51d00>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 223, in run_and_report
+    raise ex
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 220, in run_and_report
+    return func()
+           └ <function _run_app.<locals>.<lambda> at 0x7f8f9f1ba480>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/utils.py", line 458, in <lambda>
+    lambda: hydra.run(
+            │     └ <function Hydra.run at 0x7f8fb8e65080>
+            └ <hydra._internal.hydra.Hydra object at 0x7f8fa08ff6d0>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/_internal/hydra.py", line 132, in run
+    _ = ret.return_value
+        │   └ <property object at 0x7f8fb8effa60>
+        └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100'...
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/core/utils.py", line 263, in return_value
+    raise self._return_value
+          │    └ RuntimeError('Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!')
+          └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100'...
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/hydra/core/utils.py", line 189, in run_job
+    ret.return_value = task_function(task_cfg)
+    │   │              │             └ {'cache_dir': None, 'solver': {'_target_': 'stable_worldmodel.planning.solver.CEMSolver', 'cost': '???', 'batch_size': 1, 'nu...
+    │   │              └ <function run at 0x7f8f9f167920>
+    │   └ <property object at 0x7f8fb8effa60>
+    └ JobReturn(overrides=['policy=lewm-pusht', 'seed=43', 'eval.num_eval=100', 'eval.goal_offset_steps=50', 'eval.eval_budget=100'...
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/scripts/plan/eval_wm.py", line 221, in run
+    metrics = world.evaluate(
+              │     └ <function World.evaluate at 0x7f8f9ef7a480>
+              └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 244, in evaluate
+    return self._evaluate_from_dataset(
+           │    └ <function World._evaluate_from_dataset at 0x7f8f9ef7a840>
+           └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 626, in _evaluate_from_dataset
+    self._run(max_steps=eval_budget, mode=mode, on_step=on_step)
+    │    │              │                 │             └ <function World._evaluate_from_dataset.<locals>.on_step at 0x7f8f201bd260>
+    │    │              │                 └ 'wait'
+    │    │              └ 100
+    │    └ <function World._run at 0x7f8f9ef7a5c0>
+    └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 388, in _run
+    for env_idx, ep_count in self._run_iter(
+                             │    └ <function World._run_iter at 0x7f8f9ef7a660>
+                             └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 435, in _run_iter
+    actions = self._get_actions()
+              │    └ <function World._get_actions at 0x7f8f9ef7a700>
+              └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/world/world.py", line 482, in _get_actions
+    return self.policy.get_action(self.infos)
+           │    │      │          │    └ {'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], [...
+           │    │      │          └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+           │    │      └ <function WorldModelPolicy.get_action at 0x7f8f9ef789a0>
+           │    └ <stable_worldmodel.policy.WorldModelPolicy object at 0x7f8f288b0190>
+           └ <stable_worldmodel.world.world.World object at 0x7f90d413db90>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/policy.py", line 497, in get_action
+    outputs = self.solver(sliced, init_action=sliced_init)
+              │    │      │                   └ None
+              │    │      └ {'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], [...
+              │    └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f8f288b9810>
+              └ <stable_worldmodel.policy.WorldModelPolicy object at 0x7f8f288b0190>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/solver/cem.py", line 95, in __call__
+    return self.solve(*args, **kwargs)
+           │    │      │       └ {'init_action': None}
+           │    │      └ ({'env_name': [['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ['PushT'], ...
+           │    └ <function CEMSolver.solve at 0x7f8f9ef59080>
+           └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f8f288b9810>
+
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           │     │       └ {'init_action': None}
+           │     └ (<stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f8f288b9810>, {'env_name': [['PushT'], ['PushT'], ['PushT'], [...
+           └ <function CEMSolver.solve at 0x7f8f9ef58fe0>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/solver/cem.py", line 215, in solve
+    costs = self.cost.get_cost(expanded_infos, candidates)
+            │    │    │        │               └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
+            │    │    │        │                           [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
+            │    │    │        └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[310.5498, 379.0590]],
+            │    │    │          
+            │    │    │                   [[310.5498, 379.0590]],
+            │    │    │          
+            │    │    │                   [[310.549...
+            │    │    └ <function ShootingCostEvaluator.get_cost at 0x7f8f9f072340>
+            │    └ ShootingCostEvaluator(
+            │        (model): LeWM(
+            │          (encoder): ViTModel(
+            │            (embeddings): ViTEmbeddings(
+            │              (patch_embeddings...
+            └ <stable_worldmodel.planning.solver.cem.CEMSolver object at 0x7f8f288b9810>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/evaluator.py", line 174, in get_cost
+    info_dict = self._rollout(info_dict, action_candidates)
+                │    │        │          └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
+                │    │        │                      [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
+                │    │        └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[310.5498, 379.0590]],
+                │    │          
+                │    │                   [[310.5498, 379.0590]],
+                │    │          
+                │    │                   [[310.549...
+                │    └ <function ShootingCostEvaluator._rollout at 0x7f8f9f072200>
+                └ ShootingCostEvaluator(
+                    (model): LeWM(
+                      (encoder): ViTModel(
+                        (embeddings): ViTEmbeddings(
+                          (patch_embeddings...
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/planning/evaluator.py", line 156, in _rollout
+    info_dict = self.model.rollout(info_dict, action_candidates)
+                │                  │          └ tensor([[[[ 0.0000,  0.0000,  0.0000,  ...,  0.0000,  0.0000,  0.0000],
+                │                  │                      [ 0.0000,  0.0000,  0.0000,  ...,  0.0000, ...
+                │                  └ {'env_name': [['PushT']], 'pos_agent': tensor([[[[310.5498, 379.0590]],
+                │                    
+                │                             [[310.5498, 379.0590]],
+                │                    
+                │                             [[310.549...
+                └ ShootingCostEvaluator(
+                    (model): LeWM(
+                      (encoder): ViTModel(
+                        (embeddings): ViTEmbeddings(
+                          (patch_embeddings...
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/lewm.py", line 114, in rollout
+    emb_list.append(self.predict(emb_trunc, act_trunc)[:, -1])
+    │        │      │    │       │          └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
+    │        │      │    │       │            
+    │        │      │    │       │                    [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
+    │        │      │    │       └ tensor([[[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1.0133, -0.1627]],
+    │        │      │    │         
+    │        │      │    │                 [[ 0.6754,  0.6366, -0.1016,  ...,  0.4075, ...
+    │        │      │    └ <function LeWM.predict at 0x7f8fb95b4ae0>
+    │        │      └ LeWM(
+    │        │          (encoder): ViTModel(
+    │        │            (embeddings): ViTEmbeddings(
+    │        │              (patch_embeddings): ViTPatchEmbeddings(
+    │        │                (projecti...
+    │        └ <method 'append' of 'list' objects>
+    └ [tensor([[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1.0133, -0.1627],
+              [ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1....
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/lewm.py", line 48, in predict
+    preds = self.predictor(emb, act_emb)
+            │              │    └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
+            │              │      
+            │              │              [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
+            │              └ tensor([[[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1.0133, -0.1627]],
+            │                
+            │                        [[ 0.6754,  0.6366, -0.1016,  ...,  0.4075, ...
+            └ LeWM(
+                (encoder): ViTModel(
+                  (embeddings): ViTEmbeddings(
+                    (patch_embeddings): ViTPatchEmbeddings(
+                      (projecti...
+
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {}
+           │    │           └ (tensor([[[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1.0133, -0.1627]],
+           │    │             
+           │    │                     [[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,...
+           │    └ <function Module._call_impl at 0x7f8ff6e04ea0>
+           └ Predictor(
+               (dropout): Dropout(p=0.0, inplace=False)
+               (transformer): Transformer(
+                 (norm): LayerNorm((192,), eps=1e-05, ...
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {}
+           │             └ (tensor([[[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,  1.0133, -0.1627]],
+           │               
+           │                       [[ 0.6754,  0.6366, -0.1016,  ...,  0.4075,...
+           └ <bound method Predictor.forward of Predictor(
+               (dropout): Dropout(p=0.0, inplace=False)
+               (transformer): Transformer(
+                 (n...
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/module.py", line 293, in forward
+    x = self.transformer(x, c)
+        │                │  └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
+        │                │    
+        │                │            [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
+        │                └ tensor([[[ 1.5112,  0.7005,  3.1450,  ..., -0.3263,  1.9263,  1.3284]],
+        │                  
+        │                          [[ 1.5112,  0.7005,  3.1450,  ..., -0.3263, ...
+        └ Predictor(
+            (dropout): Dropout(p=0.0, inplace=False)
+            (transformer): Transformer(
+              (norm): LayerNorm((192,), eps=1e-05, ...
+
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {}
+           │    │           └ (tensor([[[ 1.5112,  0.7005,  3.1450,  ..., -0.3263,  1.9263,  1.3284]],
+           │    │             
+           │    │                     [[ 1.5112,  0.7005,  3.1450,  ..., -0.3263,...
+           │    └ <function Module._call_impl at 0x7f8ff6e04ea0>
+           └ Transformer(
+               (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+               (layers): ModuleList(
+                 (0-5): 6 x Condition...
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           │             │       └ {}
+           │             └ (tensor([[[ 1.5112,  0.7005,  3.1450,  ..., -0.3263,  1.9263,  1.3284]],
+           │               
+           │                       [[ 1.5112,  0.7005,  3.1450,  ..., -0.3263,...
+           └ <bound method Transformer.forward of Transformer(
+               (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+               (layers):...
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/src/stable-worldmodel/stable_worldmodel/wm/lewm/module.py", line 172, in forward
+    x = block(x) if isinstance(block, Block) else block(x, c)
+        │     │                │      │           │     │  └ tensor([[[-0.4978,  0.6384, -0.9676,  ...,  0.0888,  0.6091,  0.3068]],
+        │     │                │      │           │     │    
+        │     │                │      │           │     │            [[-1.3759,  1.0078, -0.9465,  ...,  0.5732, ...
+        │     │                │      │           │     └ tensor([[[ 1.5685,  0.8279,  3.9929,  ..., -0.4246,  2.0588,  1.3684]],
+        │     │                │      │           │       
+        │     │                │      │           │               [[ 1.6256,  0.5857,  4.6447,  ..., -0.5381, ...
+        │     │                │      │           └ ConditionalBlock(
+        │     │                │      │               (attn): Attention(
+        │     │                │      │                 (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+        │     │                │      │                 (attend): Softma...
+        │     │                │      └ <class 'stable_worldmodel.wm.lewm.module.Block'>
+        │     │                └ ConditionalBlock(
+        │     │                    (attn): Attention(
+        │     │                      (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+        │     │                      (attend): Softma...
+        │     └ tensor([[[ 1.5685,  0.8279,  3.9929,  ..., -0.4246,  2.0588,  1.3684]],
+        │       
+        │               [[ 1.6256,  0.5857,  4.6447,  ..., -0.5381, ...
+        └ ConditionalBlock(
+            (attn): Attention(
+              (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+              (attend): Softma...
+
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           │    │           │       └ {}
+           │    │           └ (tensor([[[ 1.5685,  0.8279,  3.9929,  ..., -0.4246,  2.0588,  1.3684]],
+           │    │             
+           │    │                     [[ 1.6256,  0.5857,  4.6447,  ..., -0.5381,...
+           │    └ <function Module._call_impl at 0x7f8ff6e04ea0>
+           └ ConditionalBlock(
+               (attn): Attention(
+                 (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+                 (attend): Softma...
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1879, in _call_impl
+    return inner()
+           └ <function Module._call_impl.<locals>.inner at 0x7f8f201be200>
+  File "/scratch/qxe3fj/.conda/envs/swm/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1840, in inner
+    hook_result = hook(self, args, result)
+                  │    │     │     └ tensor([[[ 1.4971,  0.8100,  3.9243,  ..., -0.4078,  2.2427,  1.3563]],
+                  │    │     │       
+                  │    │     │               [[ 1.4948,  0.4789,  4.8553,  ..., -0.5036, ...
+                  │    │     └ (tensor([[[ 1.5685,  0.8279,  3.9929,  ..., -0.4246,  2.0588,  1.3684]],
+                  │    │       
+                  │    │               [[ 1.6256,  0.5857,  4.6447,  ..., -0.5381,...
+                  │    └ ConditionalBlock(
+                  │        (attn): Attention(
+                  │          (norm): LayerNorm((192,), eps=1e-05, elementwise_affine=True)
+                  │          (attend): Softma...
+                  └ <__main__.TokenEdit object at 0x7f8f288baed0>
+
+  File "/sfs/weka/scratch/qxe3fj/JEPA/scripts/layerwise/eval_ablation.py", line 68, in __call__
+    zs = (z - mu) / sd
+          │   │     └ tensor([[1.0097, 1.0363, 1.2025, 1.2244, 1.1873, 1.1551, 1.0646, 1.3607, 1.0958,
+          │   │                1.1449, 1.0542, 1.1595, 1.1385, 1.2...
+          │   └ tensor([[ 7.6447e-01,  6.6633e-02,  3.1076e+00, -7.8606e-01,  1.9360e+00,
+          │               2.3247e-01,  7.8342e-01,  1.1961e+00, -5....
+          └ tensor([[[ 1.4971,  0.8100,  3.9243,  ..., -0.4078,  2.2427,  1.3563]],
+            
+                    [[ 1.4948,  0.4789,  4.8553,  ..., -0.5036, ...
+
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!

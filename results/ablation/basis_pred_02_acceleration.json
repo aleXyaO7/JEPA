@@ -1,0 +1,40 @@
+{
+  "site": "pred_02",
+  "property": "acceleration",
+  "fit_tokens": "2",
+  "removed_dims": 48,
+  "dim": 192,
+  "converged": true,
+  "val_r2_history": [
+    0.20016023516654968,
+    0.13887791335582733,
+    0.10024575889110565,
+    0.07442021369934082,
+    0.06016993522644043,
+    0.05000711977481842,
+    0.04032681882381439,
+    0.03251121938228607,
+    0.024669185280799866,
+    0.01905757188796997,
+    0.013507381081581116,
+    0.010163426399230957,
+    0.008339852094650269
+  ],
+  "test": {
+    "original": {
+      "position_linear": 0.9550385475158691,
+      "velocity_linear": 0.5262186527252197,
+      "acceleration_linear": 0.19645600020885468
+    },
+    "property_removed": {
+      "position_linear": 0.8505292534828186,
+      "velocity_linear": 0.259443998336792,
+      "acceleration_linear": 0.007166087627410889
+    },
+    "random_removed_same_dim": {
+      "position_linear": 0.9417765140533447,
+      "velocity_linear": 0.48153766989707947,
+      "acceleration_linear": 0.1678003966808319
+    }
+  }
+}

@@ -6,3 +6,6 @@ dinowm v2 (rerun: mid-run reads from login node left zero rows in enc_00/enc_12/
 layerwise 60/20/20 + raw baseline: 23819004
 layerwise 60/20/20 + raw baseline + Gram-Schmidt subspace (replaces held 23819004): 23819937
 layerwise 60/20/20 + raw + Gram-Schmidt on bii-gpu/V100 (account nssac_students; replaces 23819937): 23924718
+24124398 ablation position h1 (proj, 84/192 dims)
+24124399 ablation vel(pred_05)/acc(pred_02) per-token h1
+24124400 ablation vel/acc joint 3-token, history_len=3
